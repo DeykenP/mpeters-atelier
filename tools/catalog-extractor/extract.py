@@ -683,6 +683,9 @@ MAX_SOURCE = 1600  # cap for very large renders; catalog photos are ~450 px
 LARGE, SMALL = 1200, 600  # published sizes: product page, grids and thumbnails
 UPSCALE_BELOW = 1000  # photos already this large are only resized
 AI_INPUT = 600  # largest side handed to Real-ESRGAN (4x -> 2400 px)
+UPSCALE_BATCH = 40  # photos per Real-ESRGAN process: a GPU reset spoils one batch at most
+UPSCALE_TRIES = 3  # attempts per photo before it keeps its original resolution
+UPSCALE_RETRY_TILE = 64  # Real-ESRGAN tile size (px) for retries; the default is chosen by GPU memory
 
 
 def same_photo(a: Image.Image, b: Image.Image) -> bool:
@@ -700,13 +703,23 @@ def upscale(png_dir: Path, items: dict[str, str], binary: Path, models: Path | N
     kept as work/done/<name>.webp (LARGE px) and found again by name, not by
     file content, so a run stopped on one computer can be finished on
     another: copy the work folder into the other computer's --out folder.
+
+    Photos go to Real-ESRGAN in batches of UPSCALE_BATCH, one process each.
+    If Windows resets the GPU mid-run (driver timeout), the process keeps
+    going but writes black images: every result is checked against its
+    source, and the rejected ones are retried in a new process with smaller
+    tiles.
     """
     src_dir, raw_dir, done_dir = work / "in", work / "out", work / "done"
     raw_dir.mkdir(parents=True, exist_ok=True)
     done_dir.mkdir(parents=True, exist_ok=True)
 
-    def collect() -> None:
-        """Keep a compact copy of each 4x result (the raw PNGs are ~2.5 MB each)."""
+    def collect() -> int:
+        """
+        Keep a compact copy of each 4x result (the raw PNGs are ~2.5 MB each)
+        that still shows its source photo. Returns how many were rejected.
+        """
+        rejected = 0
         for raw in raw_dir.glob("*.png"):
             try:
                 with Image.open(raw) as im:
@@ -714,9 +727,16 @@ def upscale(png_dir: Path, items: dict[str, str], binary: Path, models: Path | N
             except Exception:  # written halfway when the run stopped
                 raw.unlink()
                 continue
+            raw.unlink()
+            source = src_dir / raw.name
+            if source.exists():
+                with Image.open(source) as im:
+                    if not same_photo(ai, im):
+                        rejected += 1
+                        continue
             ai.thumbnail((LARGE, LARGE), Image.LANCZOS)
             ai.save(done_dir / f"{raw.stem}.webp", "WEBP", quality=95, method=4)
-            raw.unlink()
+        return rejected
 
     collect()
     stems = {src: Path(name).stem for src, name in items.items()}
@@ -731,32 +751,52 @@ def upscale(png_dir: Path, items: dict[str, str], binary: Path, models: Path | N
         pending.append(src)
 
     if pending:
-        shutil.rmtree(src_dir, ignore_errors=True)
-        src_dir.mkdir(parents=True)
-        for src in pending:
-            # 4x of AI_INPUT already exceeds the published size: larger
-            # sources are reduced first, which bounds the time per photo
-            with Image.open(png_dir / src) as im:
-                photo = im.convert("RGB")
-            photo.thumbnail((AI_INPUT, AI_INPUT), Image.LANCZOS)
-            photo.save(src_dir / f"{stems[src]}.png", "PNG")
         cmd = [str(binary), "-i", str(src_dir), "-o", str(raw_dir), "-n", "realesrgan-x4plus", "-s", "4", "-f", "png"]
         if models:
             cmd += ["-m", str(models)]
         total, already = len(pending), len(stems) - len(pending)
         print(f"· Real-ESRGAN: {total} photos to enlarge ({already} already done)", file=sys.stderr)
-        started = time.time()
+        started, finished = time.time(), 0
+        queue, failed, tries = list(pending), [], Counter()
         with open(work / "upscale.log", "w") as log:
-            proc = subprocess.Popen(cmd, stdout=log, stderr=log)
-            while proc.poll() is None:
-                time.sleep(3)
-                n = sum(1 for _ in raw_dir.glob("*.png"))
-                eta = (time.time() - started) / n * (total - n) if n else 0
-                print(f"\r  {n}/{total} · about {eta / 60:.0f} min left   ", end="", file=sys.stderr, flush=True)
+            while queue:
+                batch, queue = queue[:UPSCALE_BATCH], queue[UPSCALE_BATCH:]
+                shutil.rmtree(src_dir, ignore_errors=True)
+                src_dir.mkdir(parents=True)
+                for src in batch:
+                    # 4x of AI_INPUT already exceeds the published size: larger
+                    # sources are reduced first, which bounds the time per photo
+                    with Image.open(png_dir / src) as im:
+                        photo = im.convert("RGB")
+                    photo.thumbnail((AI_INPUT, AI_INPUT), Image.LANCZOS)
+                    photo.save(src_dir / f"{stems[src]}.png", "PNG")
+                # retries use small tiles: some photos (wide tennis bracelets on
+                # a GTX 1650) reset the GPU with the default tile size
+                retry = any(tries[src] for src in batch)
+                proc = subprocess.Popen(cmd + (["-t", str(UPSCALE_RETRY_TILE)] if retry else []), stdout=log, stderr=log)
+                while proc.poll() is None:
+                    time.sleep(3)
+                    n = finished + sum(1 for _ in raw_dir.glob("*.png"))
+                    eta = (time.time() - started) / n * (total - n) if n else 0
+                    print(f"\r  {n}/{total} · about {eta / 60:.0f} min left   ", end="", file=sys.stderr, flush=True)
+                rejected = collect()
+                good = [src for src in batch if (done_dir / f"{stems[src]}.webp").exists()]
+                if proc.returncode and not good:
+                    raise SystemExit(f"Real-ESRGAN stopped with code {proc.returncode}; see {work / 'upscale.log'}")
+                finished += len(good)
+                for src in batch:
+                    if src not in good:
+                        tries[src] += 1
+                        (queue if tries[src] < UPSCALE_TRIES else failed).append(src)
+                if rejected:
+                    time.sleep(10)  # give the driver time to bring the GPU back
         print(file=sys.stderr)
-        collect()
-        if proc.returncode:
-            raise SystemExit(f"Real-ESRGAN stopped with code {proc.returncode}; see {work / 'upscale.log'}")
+        if failed:
+            print(
+                f"· Real-ESRGAN: {len(failed)} photos came out wrong {UPSCALE_TRIES} times and keep their original "
+                f"resolution; run the same command again to retry them",
+                file=sys.stderr,
+            )
     return {src: done_dir / f"{stem}.webp" for src, stem in stems.items() if (done_dir / f"{stem}.webp").exists()}
 
 
@@ -1348,14 +1388,15 @@ def main() -> int:
         json.dumps(
             {"format": "mpeters-catalog/v1", "images": image_meta, "products": products},
             ensure_ascii=False, indent=1,
-        )
+        ),
+        encoding="utf-8", newline="\n",
     )
-    (args.out / "report.txt").write_text("\n".join(ex.report) + "\n")
+    (args.out / "report.txt").write_text("\n".join(ex.report) + "\n", encoding="utf-8", newline="\n")
     (args.out / "groups.json").write_text(json.dumps([
         dict(pdf=g.pdf, page=g.page, section=g.section, name=g.name, image=g.image_file,
              details=g.details, rows=[[v.code, v.price, v.size, v.row_name] for v in g.variants])
         for g in ex.groups
-    ], ensure_ascii=False, indent=1))
+    ], ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     n_var = sum(len(p["variants"]) for p in products)
     print(
         f"groups={len(ex.groups)} products={len(products)} variants={n_var} "

@@ -23,7 +23,9 @@ python3 -m venv .venv
 .venv/bin/pip install -r tools/catalog-extractor/requirements.txt
 ```
 
-Para mejorar las fotos, descarga Real-ESRGAN de la [versión v0.2.5.0](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) (`realesrgan-ncnn-vulkan-20220424-macos.zip`, `-windows.zip` o `-ubuntu.zip`) y descomprímelo fuera del repositorio, por ejemplo en `~/tools/realesrgan`. Usa la GPU: en una Mac con Apple Silicon tarda unos 6 s por foto (cerca de 1 h 45 min para todo el catálogo); con una tarjeta gráfica dedicada, bastante menos. Mientras corre muestra el avance (`412/997 · about 30 min left`).
+Para mejorar las fotos, descarga Real-ESRGAN de la [versión v0.2.5.0](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) (`realesrgan-ncnn-vulkan-20220424-macos.zip`, `-windows.zip` o `-ubuntu.zip`) y descomprímelo fuera del repositorio, por ejemplo en `~/tools/realesrgan`. Usa la GPU: en una Mac con Apple Silicon tarda unos 6 s por foto (cerca de 1 h 45 min para todo el catálogo); con una GeForce GTX 1650 en Windows, entre 3,5 y 4,5 s (cerca de 1 h 10 min). Mientras corre muestra el avance (`412/997 · about 30 min left`).
+
+Si Windows reinicia la tarjeta gráfica a mitad de la corrida, Real-ESRGAN sigue pero entrega fotos negras sin avisar (en su registro, `_upscale/upscale.log`, aparece `vkQueueSubmit failed -4`). Por eso el extractor le pasa las fotos de a 40, compara cada resultado con su original y repite en un proceso nuevo, con bloques de 64 px (`-t 64`), las que salieron mal. En una GTX 1650 algunas fotos anchas de pulseras tennis reinician la tarjeta con el tamaño de bloque por defecto y salen bien con bloques de 64 px, a la misma velocidad. Si una foto falla 3 veces, se publica con su resolución original y el extractor lo avisa al final; vuelve a correr el mismo comando para reintentarla.
 
 ```bash
 .venv/bin/python -I tools/catalog-extractor/extract.py --out ~/mpeters-catalogo --upscaler ~/tools/realesrgan/realesrgan-ncnn-vulkan ~/Downloads/01_Cadenas_y_Pulseras.pdf ~/Downloads/02_Tennis_y_Circonias.pdf ~/Downloads/MP_03_Aretes_Moissanita.pdf ~/Downloads/MP_04_Anillos_Moissanita.pdf ~/Downloads/MP_05_Collares_Moissanita.pdf ~/Downloads/MP_06_Aretes_Accesorios.pdf
@@ -31,7 +33,7 @@ Para mejorar las fotos, descarga Real-ESRGAN de la [versión v0.2.5.0](https://g
 
 En Windows el ejecutable es `realesrgan-ncnn-vulkan.exe` y Python está en `.venv\Scripts\python`.
 
-Las fotos ya mejoradas quedan en `~/mpeters-catalogo/_upscale/done/`. Si la corrida se corta, al volver a lanzarla continúa donde quedó; para terminarla en otra computadora, copia esa carpeta `_upscale` dentro de la carpeta `--out` de la otra. Usa una carpeta fuera de iCloud: si sincroniza mientras se escriben miles de archivos, aparecen copias duplicadas ("… 2.webp").
+Las fotos ya mejoradas quedan en `~/mpeters-catalogo/_upscale/done/`. Si la corrida se corta, al volver a lanzarla continúa donde quedó; para terminarla en otra computadora, copia esa carpeta `_upscale` dentro de la carpeta `--out` de la otra. Usa una carpeta fuera de iCloud y OneDrive: si sincroniza mientras se escriben miles de archivos, aparecen copias duplicadas ("… 2.webp").
 
 Sin `--upscaler` corre en un par de minutos y publica las fotos en su tamaño original.
 
