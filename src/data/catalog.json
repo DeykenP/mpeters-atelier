@@ -2,73 +2,73 @@
  "format": "mpeters-catalog/v1",
  "images": {
   "3-claw-stud-0213-1.webp": {
-   "w": 438,
-   "h": 496,
+   "w": 1060,
+   "h": 1200,
    "tone": "light"
   },
   "3-claw-stud-0213-2.webp": {
-   "w": 446,
-   "h": 506,
+   "w": 1058,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0174-1.webp": {
-   "w": 238,
-   "h": 407,
+   "w": 702,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0174-2.webp": {
-   "w": 280,
-   "h": 430,
+   "w": 781,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0178-1.webp": {
-   "w": 252,
-   "h": 497,
+   "w": 608,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0178-2.webp": {
-   "w": 278,
-   "h": 497,
+   "w": 671,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0188-1.webp": {
-   "w": 428,
-   "h": 242,
+   "w": 1200,
+   "h": 679,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0189-1.webp": {
-   "w": 434,
-   "h": 240,
+   "w": 1200,
+   "h": 664,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0194-1.webp": {
-   "w": 435,
-   "h": 234,
+   "w": 1200,
+   "h": 646,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0230-1.webp": {
-   "w": 722,
-   "h": 402,
+   "w": 1200,
+   "h": 668,
    "tone": "light"
   },
   "4-claw-moissanite-ring-white-gold-0230-2.webp": {
-   "w": 728,
-   "h": 374,
+   "w": 1200,
+   "h": 616,
    "tone": "light"
   },
   "4-claw-necklace-0296-1.webp": {
-   "w": 679,
-   "h": 774,
+   "w": 1052,
+   "h": 1200,
    "tone": "dark"
   },
   "4-claw-necklace-0296-2.webp": {
-   "w": 577,
-   "h": 993,
+   "w": 698,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-necklace-0407-1.webp": {
-   "w": 587,
-   "h": 844,
+   "w": 834,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-necklace-0407-2.webp": {
@@ -77,8 +77,8 @@
    "tone": "light"
   },
   "4-claw-necklace-white-gold-0413-1.webp": {
-   "w": 449,
-   "h": 844,
+   "w": 638,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-necklace-white-gold-0451-1.webp": {
@@ -87,193 +87,193 @@
    "tone": "light"
   },
   "4-claw-stud-0143-1.webp": {
-   "w": 400,
-   "h": 437,
+   "w": 1098,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0143-2.webp": {
-   "w": 423,
-   "h": 486,
+   "w": 1044,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0201-1.webp": {
-   "w": 436,
-   "h": 480,
+   "w": 1090,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0201-2.webp": {
-   "w": 423,
-   "h": 470,
+   "w": 1080,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0314-1.webp": {
-   "w": 444,
-   "h": 460,
+   "w": 1158,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0314-2.webp": {
-   "w": 440,
-   "h": 451,
+   "w": 1171,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0317-1.webp": {
-   "w": 435,
-   "h": 454,
+   "w": 1150,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0317-2.webp": {
-   "w": 436,
-   "h": 440,
+   "w": 1189,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0319-1.webp": {
-   "w": 434,
-   "h": 456,
+   "w": 1142,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0319-2.webp": {
-   "w": 430,
-   "h": 456,
+   "w": 1132,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0327-1.webp": {
-   "w": 413,
-   "h": 456,
+   "w": 1087,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0327-2.webp": {
-   "w": 414,
-   "h": 457,
+   "w": 1087,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0327-3.webp": {
-   "w": 392,
-   "h": 437,
+   "w": 1076,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0331-1.webp": {
-   "w": 315,
-   "h": 361,
+   "w": 1047,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0331-2.webp": {
-   "w": 333,
-   "h": 374,
+   "w": 1068,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0333-1.webp": {
-   "w": 330,
-   "h": 370,
+   "w": 1070,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0333-2.webp": {
-   "w": 330,
-   "h": 370,
+   "w": 1070,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0334-1.webp": {
-   "w": 363,
-   "h": 366,
+   "w": 1190,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0334-2.webp": {
-   "w": 365,
-   "h": 376,
+   "w": 1165,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0335-1.webp": {
-   "w": 350,
-   "h": 354,
+   "w": 1186,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-0335-2.webp": {
-   "w": 356,
-   "h": 362,
+   "w": 1180,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-rose-gold-0332-1.webp": {
-   "w": 330,
-   "h": 342,
+   "w": 1158,
+   "h": 1200,
    "tone": "light"
   },
   "4-claw-stud-rose-gold-0332-2-1.webp": {
-   "w": 355,
-   "h": 370,
+   "w": 1151,
+   "h": 1200,
    "tone": "light"
   },
   "4-prong-necklace-0458-1.webp": {
-   "w": 610,
-   "h": 913,
+   "w": 802,
+   "h": 1200,
    "tone": "light"
   },
   "4-prong-necklace-0458-2.webp": {
-   "w": 594,
-   "h": 933,
+   "w": 764,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0175-1.webp": {
-   "w": 268,
-   "h": 507,
+   "w": 634,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0185-1.webp": {
-   "w": 420,
-   "h": 173,
+   "w": 1200,
+   "h": 494,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0185-2.webp": {
-   "w": 428,
-   "h": 206,
+   "w": 1200,
+   "h": 578,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0186-1.webp": {
-   "w": 445,
-   "h": 172,
+   "w": 1200,
+   "h": 464,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0186-2.webp": {
-   "w": 435,
-   "h": 167,
+   "w": 1200,
+   "h": 461,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0187-1.webp": {
-   "w": 442,
-   "h": 176,
+   "w": 1200,
+   "h": 478,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0187-2.webp": {
-   "w": 420,
-   "h": 165,
+   "w": 1200,
+   "h": 471,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0231-1.webp": {
-   "w": 724,
-   "h": 365,
+   "w": 1200,
+   "h": 604,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0231-2.webp": {
-   "w": 762,
-   "h": 390,
+   "w": 1200,
+   "h": 614,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0232-1.webp": {
-   "w": 755,
-   "h": 351,
+   "w": 1200,
+   "h": 558,
    "tone": "light"
   },
   "6-claw-moissanite-ring-white-gold-0232-2.webp": {
-   "w": 756,
-   "h": 374,
+   "w": 1200,
+   "h": 594,
    "tone": "light"
   },
   "6-claw-necklace-0414-1.webp": {
-   "w": 468,
-   "h": 997,
+   "w": 564,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-necklace-0414-2.webp": {
-   "w": 485,
-   "h": 958,
+   "w": 608,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-necklace-white-gold-0394-1.webp": {
@@ -282,2433 +282,2433 @@
    "tone": "light"
   },
   "6-claw-necklace-white-gold-0420-1.webp": {
-   "w": 488,
-   "h": 741,
+   "w": 790,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-stud-0204-1.webp": {
-   "w": 424,
-   "h": 469,
+   "w": 1085,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-stud-0204-2.webp": {
-   "w": 439,
-   "h": 483,
+   "w": 1091,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-stud-0315-1.webp": {
-   "w": 443,
-   "h": 478,
+   "w": 1112,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-stud-0315-2.webp": {
-   "w": 440,
-   "h": 475,
+   "w": 1112,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-stud-0318-1.webp": {
-   "w": 433,
-   "h": 481,
+   "w": 1080,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-stud-0318-2.webp": {
-   "w": 432,
-   "h": 478,
+   "w": 1085,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-stud-0320-1.webp": {
-   "w": 436,
-   "h": 473,
+   "w": 1106,
+   "h": 1200,
    "tone": "light"
   },
   "6-claw-stud-0320-2.webp": {
-   "w": 416,
-   "h": 441,
+   "w": 1132,
+   "h": 1200,
    "tone": "light"
   },
   "adjustable-size-cz-tennis-bracelet-0160-1.webp": {
-   "w": 806,
-   "h": 423,
+   "w": 1200,
+   "h": 630,
    "tone": "light"
   },
   "adjustable-size-cz-tennis-bracelet-0160-2.webp": {
-   "w": 797,
-   "h": 446,
+   "w": 1200,
+   "h": 672,
    "tone": "light"
   },
   "adjustable-size-cz-tennis-bracelet-0160-3.webp": {
-   "w": 806,
-   "h": 417,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0160-4.webp": {
-   "w": 791,
-   "h": 463,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0160-5.webp": {
-   "w": 759,
-   "h": 401,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0160-6.webp": {
-   "w": 805,
-   "h": 447,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0160-7.webp": {
-   "w": 802,
-   "h": 414,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0160-8.webp": {
-   "w": 806,
-   "h": 466,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0161-1.webp": {
-   "w": 624,
-   "h": 343,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0161-2.webp": {
-   "w": 624,
-   "h": 343,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0161-3.webp": {
-   "w": 624,
-   "h": 354,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0161-4.webp": {
-   "w": 624,
-   "h": 354,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0161-5.webp": {
-   "w": 624,
-   "h": 370,
-   "tone": "light"
-  },
-  "adjustable-size-cz-tennis-bracelet-0161-6.webp": {
-   "w": 624,
-   "h": 370,
-   "tone": "light"
-  },
-  "adjustable-size-men-s-ring-white-gold-0234-1.webp": {
-   "w": 736,
-   "h": 267,
-   "tone": "light"
-  },
-  "adjustable-size-men-s-ring-white-gold-0236-1.webp": {
-   "w": 724,
-   "h": 280,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-ring-white-gold-0233-1.webp": {
-   "w": 737,
-   "h": 211,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-ring-white-gold-0235-1.webp": {
-   "w": 746,
-   "h": 290,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-ring-white-gold-0237-1.webp": {
-   "w": 493,
-   "h": 600,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-ring-white-gold-0238-1.webp": {
-   "w": 524,
-   "h": 628,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-1.webp": {
-   "w": 682,
-   "h": 358,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-10.webp": {
-   "w": 663,
-   "h": 358,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-11.webp": {
-   "w": 697,
-   "h": 345,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-2.webp": {
-   "w": 682,
-   "h": 340,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-3.webp": {
-   "w": 663,
-   "h": 365,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-4.webp": {
-   "w": 658,
-   "h": 355,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-5.webp": {
-   "w": 658,
-   "h": 340,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-6.webp": {
-   "w": 663,
-   "h": 365,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-7.webp": {
-   "w": 663,
-   "h": 358,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-8.webp": {
-   "w": 646,
-   "h": 341,
-   "tone": "light"
-  },
-  "adjustable-size-moissanite-tennis-bracelet-0162-9.webp": {
-   "w": 682,
-   "h": 362,
-   "tone": "light"
-  },
-  "birthstones-tennis-bracelet-silver-0155-1.webp": {
-   "w": 806,
-   "h": 348,
-   "tone": "light"
-  },
-  "black-crystal-pearl-earrings-clip-white-gold-0302-1.webp": {
-   "w": 289,
-   "h": 232,
-   "tone": "light"
-  },
-  "black-cuban-bracelet-curb-black-0042-1.webp": {
-   "w": 398,
-   "h": 341,
-   "tone": "dark"
-  },
-  "black-cuban-curb-necklace-black-0057-1.webp": {
-   "w": 462,
-   "h": 438,
-   "tone": "dark"
-  },
-  "black-moissanite-earrings-black-0106-1.webp": {
-   "w": 326,
-   "h": 349,
-   "tone": "light"
-  },
-  "black-moissanite-earrings-black-0204-1.webp": {
-   "w": 371,
-   "h": 394,
-   "tone": "light"
-  },
-  "black-moissanite-stud-black-0143-1.webp": {
-   "w": 372,
-   "h": 403,
-   "tone": "light"
-  },
-  "black-moissanite-stud-black-0201-1.webp": {
-   "w": 357,
-   "h": 376,
-   "tone": "light"
-  },
-  "black-moissanite-stud-black-0318-1.webp": {
-   "w": 387,
-   "h": 425,
-   "tone": "light"
-  },
-  "box-bracelet-0159-1.webp": {
-   "w": 392,
-   "h": 275,
-   "tone": "light"
-  },
-  "box-bracelet-0159-2.webp": {
-   "w": 376,
-   "h": 262,
-   "tone": "light"
-  },
-  "butterfly-pendant-silver-0436-1.webp": {
-   "w": 317,
-   "h": 387,
-   "tone": "light"
-  },
-  "cable-and-marina-bracelet-with-round-tag-0148-1.webp": {
-   "w": 431,
-   "h": 311,
-   "tone": "light"
-  },
-  "cable-and-marina-bracelet-with-round-tag-0148-2.webp": {
-   "w": 436,
-   "h": 317,
-   "tone": "light"
-  },
-  "cable-bracelet-with-heart-tag-0147-1.webp": {
-   "w": 424,
-   "h": 325,
-   "tone": "light"
-  },
-  "cable-bracelet-with-heart-tag-0147-2.webp": {
-   "w": 425,
-   "h": 326,
-   "tone": "light"
-  },
-  "cable-chain-with-smile-face-0038-1.webp": {
-   "w": 253,
-   "h": 255,
-   "tone": "dark"
-  },
-  "center-moissanite-ring-set-0213-1.webp": {
-   "w": 732,
-   "h": 567,
-   "tone": "light"
-  },
-  "center-moissanite-ring-set-0213-2.webp": {
-   "w": 759,
-   "h": 595,
-   "tone": "light"
-  },
-  "cluster-flower-moissanite-stud-earrings-14k-gold-0336-1.webp": {
-   "w": 664,
-   "h": 352,
-   "tone": "light"
-  },
-  "clustered-tennis-bracelet-0054-1.webp": {
-   "w": 805,
-   "h": 492,
-   "tone": "dark"
-  },
-  "clustered-tennis-bracelet-0054-2.webp": {
-   "w": 806,
-   "h": 488,
-   "tone": "dark"
-  },
-  "clustered-tennis-chain-0084-1.webp": {
-   "w": 806,
-   "h": 842,
-   "tone": "dark"
-  },
-  "clustered-tennis-chain-0084-2.webp": {
-   "w": 806,
-   "h": 846,
-   "tone": "dark"
-  },
-  "cnc-iced-out-cuban-chain-0324-1.webp": {
-   "w": 443,
-   "h": 446,
-   "tone": "dark"
-  },
-  "cnc-iced-out-cuban-chain-0324-2.webp": {
-   "w": 452,
-   "h": 497,
-   "tone": "dark"
-  },
-  "cnc-iced-out-cuban-chain-0324-3.webp": {
-   "w": 449,
-   "h": 494,
-   "tone": "dark"
-  },
-  "colored-gem-bracelet-classic-4072-1.webp": {
-   "w": 377,
-   "h": 328,
-   "tone": "dark"
-  },
-  "colored-gem-bracelet-classic-4072-2.webp": {
-   "w": 351,
-   "h": 346,
-   "tone": "dark"
-  },
-  "colored-gem-bracelet-with-cross-14k-gold-4060-1.webp": {
-   "w": 395,
-   "h": 394,
-   "tone": "dark"
-  },
-  "colored-gem-bracelet-with-cross-white-gold-4060-1.webp": {
-   "w": 341,
-   "h": 434,
-   "tone": "light"
-  },
-  "colored-gem-necklace-classic-4059-1.webp": {
-   "w": 400,
-   "h": 360,
-   "tone": "dark"
-  },
-  "colored-gem-necklace-classic-4059-2.webp": {
-   "w": 361,
-   "h": 343,
-   "tone": "dark"
-  },
-  "colored-gem-necklace-with-cross-4060-1.webp": {
-   "w": 344,
-   "h": 342,
-   "tone": "dark"
-  },
-  "colored-gem-necklace-with-cross-4060-2.webp": {
-   "w": 355,
-   "h": 341,
-   "tone": "dark"
-  },
-  "colored-gem-necklace-with-heart-4124-1.webp": {
-   "w": 382,
-   "h": 342,
-   "tone": "dark"
-  },
-  "colored-gem-necklace-with-heart-4124-2.webp": {
-   "w": 376,
-   "h": 340,
-   "tone": "dark"
-  },
-  "colored-gem-necklace-with-jigsaw-puzzle-3176-1.webp": {
-   "w": 356,
-   "h": 335,
-   "tone": "dark"
-  },
-  "colored-gem-necklace-with-jigsaw-puzzle-3176-2.webp": {
-   "w": 349,
-   "h": 330,
-   "tone": "dark"
-  },
-  "colored-gem-necklace-with-star-14k-gold-4147-1.webp": {
-   "w": 358,
-   "h": 343,
-   "tone": "dark"
-  },
-  "compass-coin-pendant-necklace-0244-1.webp": {
-   "w": 231,
-   "h": 349,
-   "tone": "light"
-  },
-  "compass-coin-pendant-necklace-0244-2-1.webp": {
-   "w": 232,
-   "h": 356,
-   "tone": "light"
-  },
-  "compass-coin-pendant-necklace-0244-2-2.webp": {
-   "w": 229,
-   "h": 356,
-   "tone": "light"
-  },
-  "compass-coin-pendant-necklace-0244-2.webp": {
-   "w": 230,
-   "h": 361,
-   "tone": "light"
-  },
-  "compass-pendant-0244-1.webp": {
-   "w": 255,
-   "h": 369,
-   "tone": "light"
-  },
-  "compass-pendant-0244-2.webp": {
-   "w": 243,
-   "h": 363,
-   "tone": "light"
-  },
-  "coral-snake-cross-pendant-14k-gold-0039-1.webp": {
-   "w": 221,
-   "h": 224,
-   "tone": "dark"
-  },
-  "cross-earrings-0059-1.webp": {
-   "w": 460,
-   "h": 500,
-   "tone": "light"
-  },
-  "cross-earrings-0059-2.webp": {
-   "w": 404,
-   "h": 472,
-   "tone": "light"
-  },
-  "cross-earrings-0342-1.webp": {
-   "w": 330,
-   "h": 498,
-   "tone": "light"
-  },
-  "cross-earrings-0342-2.webp": {
-   "w": 342,
-   "h": 492,
-   "tone": "light"
-  },
-  "cross-earrings-14k-gold-0025-1.webp": {
-   "w": 221,
-   "h": 251,
-   "tone": "light"
-  },
-  "cross-moissanite-earrings-white-gold-0444-1.webp": {
-   "w": 613,
-   "h": 473,
-   "tone": "light"
-  },
-  "cross-moissanite-earrings-white-gold-0444-2.webp": {
-   "w": 746,
-   "h": 574,
-   "tone": "light"
-  },
-  "cross-moissanite-earrings-white-gold-0444-3.webp": {
-   "w": 772,
-   "h": 674,
-   "tone": "light"
-  },
-  "cross-pendant-0437-1.webp": {
-   "w": 154,
-   "h": 280,
-   "tone": "light"
-  },
-  "cross-pendant-0437-2.webp": {
-   "w": 216,
-   "h": 390,
-   "tone": "light"
-  },
-  "cross-pendant-0437-3.webp": {
-   "w": 211,
-   "h": 387,
-   "tone": "light"
-  },
-  "cross-pendant-0438-1.webp": {
-   "w": 186,
-   "h": 393,
-   "tone": "light"
-  },
-  "cross-pendant-0438-2.webp": {
-   "w": 198,
-   "h": 378,
-   "tone": "light"
-  },
-  "cross-pendant-0439-1.webp": {
-   "w": 148,
-   "h": 387,
-   "tone": "light"
-  },
-  "cross-pendant-0439-2.webp": {
-   "w": 142,
-   "h": 392,
-   "tone": "light"
-  },
-  "cross-pendant-0440-1.webp": {
-   "w": 194,
-   "h": 378,
-   "tone": "light"
-  },
-  "cross-pendant-0440-2.webp": {
-   "w": 186,
-   "h": 375,
-   "tone": "light"
-  },
-  "cross-pendant-necklace-0240-1.webp": {
-   "w": 766,
-   "h": 699,
-   "tone": "dark"
-  },
-  "cross-pendant-necklace-0240-2.webp": {
-   "w": 766,
-   "h": 653,
-   "tone": "dark"
-  },
-  "cross-pendant-necklace-0302-1.webp": {
-   "w": 766,
-   "h": 644,
-   "tone": "light"
-  },
-  "cross-pendant-necklace-0302-2.webp": {
-   "w": 766,
-   "h": 663,
-   "tone": "light"
-  },
-  "crystal-pearl-earrings-clip-white-gold-0302-1.webp": {
-   "w": 587,
-   "h": 447,
-   "tone": "light"
-  },
-  "crystal-pearl-earrings-white-gold-0302-1.webp": {
-   "w": 661,
-   "h": 309,
-   "tone": "light"
-  },
-  "crystal-pearl-necklace-0302-1.webp": {
-   "w": 404,
-   "h": 372,
-   "tone": "light"
-  },
-  "crystal-pearl-necklace-0302-2.webp": {
-   "w": 405,
-   "h": 425,
-   "tone": "light"
-  },
-  "cuban-anklet-curb-14k-gold-0298-1.webp": {
-   "w": 357,
-   "h": 355,
-   "tone": "light"
-  },
-  "cuban-anklet-curb-14k-gold-0298-2.webp": {
-   "w": 392,
-   "h": 376,
-   "tone": "light"
-  },
-  "cuban-anklet-curb-14k-gold-0298-3.webp": {
-   "w": 408,
-   "h": 377,
-   "tone": "light"
-  },
-  "cuban-anklet-white-gold-0006-1.webp": {
-   "w": 255,
-   "h": 267,
-   "tone": "dark"
-  },
-  "cuban-bracelet-0002-1.webp": {
-   "w": 256,
-   "h": 235,
-   "tone": "dark"
-  },
-  "cuban-bracelet-0002-2.webp": {
-   "w": 391,
-   "h": 223,
-   "tone": "light"
-  },
-  "cuban-bracelet-0158-1.webp": {
-   "w": 323,
-   "h": 314,
-   "tone": "light"
-  },
-  "cuban-bracelet-0158-2.webp": {
-   "w": 321,
-   "h": 315,
-   "tone": "light"
-  },
-  "cuban-bracelet-6-sides-polished-0122-1.webp": {
-   "w": 430,
-   "h": 248,
-   "tone": "light"
-  },
-  "cuban-bracelet-6-sides-polished-0122-2.webp": {
-   "w": 420,
-   "h": 237,
-   "tone": "light"
-  },
-  "cuban-bracelet-6-sides-polished-18k-gold-0075-1.webp": {
-   "w": 462,
-   "h": 323,
-   "tone": "dark"
-  },
-  "cuban-bracelet-compass-button-clasp-round-cut-0136-1.webp": {
-   "w": 416,
-   "h": 223,
-   "tone": "light"
-  },
-  "cuban-bracelet-compass-button-clasp-round-cut-0136-2.webp": {
-   "w": 418,
-   "h": 225,
-   "tone": "light"
-  },
-  "cuban-bracelet-compass-button-clasp-round-cut-0317-1.webp": {
-   "w": 442,
-   "h": 401,
-   "tone": "dark"
-  },
-  "cuban-bracelet-compass-button-clasp-round-cut-0317-2.webp": {
-   "w": 439,
-   "h": 408,
-   "tone": "dark"
-  },
-  "cuban-bracelet-cross-button-clasp-round-cut-0319-1.webp": {
-   "w": 456,
-   "h": 416,
-   "tone": "dark"
-  },
-  "cuban-bracelet-cross-button-clasp-round-cut-0319-2.webp": {
-   "w": 445,
-   "h": 425,
-   "tone": "dark"
-  },
-  "cuban-bracelet-curb-0042-1.webp": {
-   "w": 389,
-   "h": 310,
-   "tone": "dark"
-  },
-  "cuban-bracelet-curb-0042-2.webp": {
-   "w": 386,
-   "h": 300,
-   "tone": "dark"
-  },
-  "cuban-bracelet-curb-0298-1.webp": {
-   "w": 399,
-   "h": 428,
-   "tone": "light"
-  },
-  "cuban-bracelet-curb-0298-2.webp": {
-   "w": 402,
-   "h": 428,
-   "tone": "light"
-  },
-  "cuban-bracelet-curb-0298-3.webp": {
-   "w": 400,
-   "h": 415,
-   "tone": "light"
-  },
-  "cuban-bracelet-curb-0298-4.webp": {
-   "w": 411,
-   "h": 427,
-   "tone": "light"
-  },
-  "cuban-bracelet-curb-0298-5.webp": {
-   "w": 413,
-   "h": 434,
-   "tone": "light"
-  },
-  "cuban-bracelet-curb-0298-6.webp": {
-   "w": 418,
-   "h": 447,
-   "tone": "light"
-  },
-  "cuban-bracelet-curb-0298-7.webp": {
-   "w": 413,
-   "h": 446,
-   "tone": "light"
-  },
-  "cuban-bracelet-curb-0298-8.webp": {
-   "w": 430,
-   "h": 478,
-   "tone": "light"
-  },
-  "cuban-bracelet-embossed-clasp-6-sides-polished-0122-1.webp": {
-   "w": 437,
-   "h": 410,
-   "tone": "dark"
-  },
-  "cuban-bracelet-embossed-clasp-6-sides-polished-0122-2.webp": {
-   "w": 428,
-   "h": 429,
-   "tone": "dark"
-  },
-  "cuban-bracelet-round-cut-0007-1.webp": {
-   "w": 286,
-   "h": 311,
-   "tone": "dark"
-  },
-  "cuban-bracelet-round-cut-0007-2.webp": {
-   "w": 286,
-   "h": 311,
-   "tone": "dark"
-  },
-  "cuban-bracelet-round-cut-0015-1.webp": {
-   "w": 287,
-   "h": 244,
-   "tone": "dark"
-  },
-  "cuban-bracelet-round-cut-0015-2.webp": {
-   "w": 288,
-   "h": 314,
-   "tone": "dark"
-  },
-  "cuban-bracelet-round-cut-0015-3.webp": {
-   "w": 288,
-   "h": 268,
-   "tone": "dark"
-  },
-  "cuban-bracelet-round-cut-0015-4.webp": {
-   "w": 288,
-   "h": 312,
-   "tone": "dark"
-  },
-  "cuban-bracelet-round-cut-0085-1.webp": {
-   "w": 337,
-   "h": 230,
-   "tone": "light"
-  },
-  "cuban-bracelet-round-cut-0085-2.webp": {
-   "w": 326,
-   "h": 215,
-   "tone": "light"
-  },
-  "cuban-bracelet-round-cut-0085-3.webp": {
-   "w": 447,
-   "h": 307,
-   "tone": "light"
-  },
-  "cuban-bracelet-round-cut-0085-4.webp": {
-   "w": 446,
-   "h": 309,
-   "tone": "light"
-  },
-  "cuban-bracelet-skull-button-clasp-round-cut-0318-1.webp": {
-   "w": 428,
-   "h": 403,
-   "tone": "dark"
-  },
-  "cuban-bracelet-skull-button-clasp-round-cut-0318-2.webp": {
-   "w": 443,
-   "h": 397,
-   "tone": "dark"
-  },
-  "cuban-bracelet-with-cross-charm-0145-1.webp": {
-   "w": 418,
-   "h": 312,
-   "tone": "light"
-  },
-  "cuban-bracelet-with-cross-charm-0145-2.webp": {
-   "w": 430,
-   "h": 323,
-   "tone": "light"
-  },
-  "cuban-bracelet-with-lion-clasp-curb-0320-1.webp": {
-   "w": 471,
-   "h": 243,
-   "tone": "light"
-  },
-  "cuban-bracelet-with-lion-clasp-curb-0320-2.webp": {
-   "w": 459,
-   "h": 235,
-   "tone": "light"
-  },
-  "cuban-bracelet-with-lion-clasp-curb-0320-3.webp": {
-   "w": 458,
-   "h": 247,
-   "tone": "light"
-  },
-  "cuban-bracelet-with-push-clasp-round-cut-0329-1.webp": {
-   "w": 459,
-   "h": 469,
-   "tone": "dark"
-  },
-  "cuban-bracelet-with-push-clasp-round-cut-0329-2.webp": {
-   "w": 465,
-   "h": 496,
-   "tone": "dark"
-  },
-  "cuban-bracelet-with-round-tag-0146-1.webp": {
-   "w": 432,
-   "h": 319,
-   "tone": "light"
-  },
-  "cuban-bracelet-with-round-tag-0146-2.webp": {
-   "w": 447,
-   "h": 336,
-   "tone": "light"
-  },
-  "cuban-bracelet-with-skull-clasp-curb-0321-1.webp": {
-   "w": 472,
-   "h": 243,
-   "tone": "light"
-  },
-  "cuban-bracelet-with-skull-clasp-curb-0321-2.webp": {
-   "w": 463,
-   "h": 239,
-   "tone": "light"
-  },
-  "cuban-chain-0002-1.webp": {
-   "w": 293,
-   "h": 291,
-   "tone": "dark"
-  },
-  "cuban-chain-0002-2.webp": {
-   "w": 294,
-   "h": 292,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0075-1.webp": {
-   "w": 446,
-   "h": 463,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0075-2.webp": {
-   "w": 442,
-   "h": 463,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0092-1.webp": {
-   "w": 427,
-   "h": 446,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0092-2.webp": {
-   "w": 409,
-   "h": 430,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0092-3.webp": {
-   "w": 397,
-   "h": 391,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0092-4.webp": {
-   "w": 401,
-   "h": 414,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0299-1.webp": {
-   "w": 430,
-   "h": 460,
-   "tone": "light"
-  },
-  "cuban-chain-6-sides-polished-0299-2-1.webp": {
-   "w": 459,
-   "h": 506,
-   "tone": "light"
-  },
-  "cuban-chain-6-sides-polished-0299-2-2.webp": {
-   "w": 461,
-   "h": 514,
-   "tone": "light"
-  },
-  "cuban-chain-6-sides-polished-0299-2-3.webp": {
-   "w": 472,
-   "h": 517,
-   "tone": "light"
-  },
-  "cuban-chain-6-sides-polished-0299-2-4.webp": {
-   "w": 460,
-   "h": 515,
-   "tone": "light"
-  },
-  "cuban-chain-6-sides-polished-0299-2.webp": {
-   "w": 426,
-   "h": 449,
-   "tone": "light"
-  },
-  "cuban-chain-6-sides-polished-0299-3.webp": {
-   "w": 453,
-   "h": 492,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0299-4.webp": {
-   "w": 464,
-   "h": 484,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0299-5.webp": {
-   "w": 448,
-   "h": 483,
-   "tone": "dark"
-  },
-  "cuban-chain-6-sides-polished-0299-6.webp": {
-   "w": 456,
-   "h": 450,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0057-1.webp": {
-   "w": 425,
-   "h": 464,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0057-2.webp": {
-   "w": 412,
-   "h": 442,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-1.webp": {
-   "w": 435,
-   "h": 374,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-10.webp": {
-   "w": 417,
-   "h": 517,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-11.webp": {
-   "w": 417,
-   "h": 505,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-12.webp": {
-   "w": 418,
-   "h": 509,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-2.webp": {
-   "w": 427,
-   "h": 401,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-3.webp": {
-   "w": 434,
-   "h": 414,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-4.webp": {
-   "w": 409,
-   "h": 401,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-5.webp": {
-   "w": 450,
-   "h": 440,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-6.webp": {
-   "w": 459,
-   "h": 445,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-7.webp": {
-   "w": 467,
-   "h": 455,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-8.webp": {
-   "w": 461,
-   "h": 459,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-0298-9.webp": {
-   "w": 413,
-   "h": 514,
-   "tone": "dark"
-  },
-  "cuban-chain-curb-24k-gold-0057-1.webp": {
-   "w": 664,
-   "h": 822,
-   "tone": "light"
-  },
-  "cuban-chain-curb-24k-gold-0057-2.webp": {
-   "w": 739,
-   "h": 800,
-   "tone": "light"
-  },
-  "cuban-chain-curb-24k-gold-0057-3.webp": {
-   "w": 782,
-   "h": 930,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0007-1.webp": {
-   "w": 291,
-   "h": 312,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0007-2.webp": {
-   "w": 287,
-   "h": 307,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0007-3.webp": {
-   "w": 289,
-   "h": 298,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0007-4.webp": {
-   "w": 289,
-   "h": 307,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0019-1.webp": {
-   "w": 288,
-   "h": 299,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0019-2.webp": {
-   "w": 289,
-   "h": 301,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0019-3.webp": {
-   "w": 352,
-   "h": 379,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0019-4.webp": {
-   "w": 374,
-   "h": 420,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0019-5.webp": {
-   "w": 290,
-   "h": 316,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0019-6.webp": {
-   "w": 290,
-   "h": 313,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0019-7.webp": {
-   "w": 291,
-   "h": 318,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0019-8.webp": {
-   "w": 285,
-   "h": 312,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0023-1.webp": {
-   "w": 290,
-   "h": 307,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0023-2.webp": {
-   "w": 287,
-   "h": 300,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0023-3.webp": {
-   "w": 288,
-   "h": 311,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0023-4.webp": {
-   "w": 287,
-   "h": 314,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0023-5.webp": {
-   "w": 288,
-   "h": 293,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0300-1.webp": {
-   "w": 402,
-   "h": 436,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0300-2.webp": {
-   "w": 385,
-   "h": 403,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0300-3.webp": {
-   "w": 432,
-   "h": 450,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0300-4.webp": {
-   "w": 436,
-   "h": 481,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0300-5.webp": {
-   "w": 451,
-   "h": 491,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0300-6.webp": {
-   "w": 457,
-   "h": 471,
-   "tone": "light"
-  },
-  "cuban-chain-round-cut-0337-1.webp": {
-   "w": 363,
-   "h": 332,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0337-2.webp": {
-   "w": 349,
-   "h": 325,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-0337-3.webp": {
-   "w": 390,
-   "h": 346,
-   "tone": "dark"
-  },
-  "cuban-chain-round-cut-18k-gold-0083-1.webp": {
-   "w": 349,
-   "h": 336,
-   "tone": "dark"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-1.webp": {
-   "w": 409,
-   "h": 436,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-10.webp": {
-   "w": 411,
-   "h": 403,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-11.webp": {
-   "w": 428,
-   "h": 413,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-12.webp": {
-   "w": 430,
-   "h": 456,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-2.webp": {
-   "w": 420,
-   "h": 471,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-3.webp": {
-   "w": 374,
-   "h": 456,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-4.webp": {
-   "w": 387,
-   "h": 469,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-5.webp": {
-   "w": 427,
-   "h": 502,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-6.webp": {
-   "w": 434,
-   "h": 507,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-7.webp": {
-   "w": 426,
-   "h": 451,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-8.webp": {
-   "w": 417,
-   "h": 442,
-   "tone": "light"
-  },
-  "cuban-chain-slant-4-sides-polished-0301-9.webp": {
-   "w": 415,
-   "h": 421,
-   "tone": "light"
-  },
-  "cuban-chain-with-lion-clasp-curb-0320-1.webp": {
-   "w": 454,
-   "h": 497,
-   "tone": "light"
-  },
-  "cuban-chain-with-lion-clasp-curb-0320-2.webp": {
-   "w": 454,
-   "h": 494,
-   "tone": "light"
-  },
-  "cuban-chain-with-skull-clasp-curb-0321-1.webp": {
-   "w": 405,
-   "h": 410,
-   "tone": "light"
-  },
-  "cuban-chain-with-skull-clasp-curb-0321-2.webp": {
-   "w": 405,
-   "h": 412,
-   "tone": "light"
-  },
-  "cuban-choker-chain-0002-1.webp": {
-   "w": 291,
-   "h": 294,
-   "tone": "dark"
-  },
-  "cuban-choker-chain-0002-2.webp": {
-   "w": 293,
-   "h": 309,
-   "tone": "dark"
-  },
-  "cuban-necklace-compass-button-clasp-round-cut-0317-1.webp": {
-   "w": 417,
-   "h": 398,
-   "tone": "dark"
-  },
-  "cuban-necklace-compass-button-clasp-round-cut-0317-2.webp": {
-   "w": 426,
-   "h": 391,
-   "tone": "dark"
-  },
-  "cuban-necklace-cross-button-clasp-round-cut-0319-1.webp": {
-   "w": 429,
-   "h": 399,
-   "tone": "dark"
-  },
-  "cuban-necklace-cross-button-clasp-round-cut-0319-2.webp": {
-   "w": 434,
-   "h": 395,
-   "tone": "dark"
-  },
-  "cuban-necklace-lion-button-clasp-round-cut-steel-0314-1.webp": {
-   "w": 380,
-   "h": 367,
-   "tone": "dark"
-  },
-  "cuban-necklace-skull-button-clasp-round-cut-0318-1.webp": {
-   "w": 408,
-   "h": 392,
-   "tone": "dark"
-  },
-  "cuban-necklace-skull-button-clasp-round-cut-0318-2.webp": {
-   "w": 437,
-   "h": 404,
-   "tone": "dark"
-  },
-  "cuban-pearl-necklace-18k-gold-0067-1.webp": {
-   "w": 364,
-   "h": 325,
-   "tone": "dark"
-  },
-  "curb-cuban-chain-0042-1.webp": {
-   "w": 433,
-   "h": 323,
-   "tone": "dark"
-  },
-  "curb-cuban-chain-0042-2.webp": {
-   "w": 417,
-   "h": 313,
-   "tone": "dark"
-  },
-  "curb-cuban-chain-0057-1.webp": {
-   "w": 430,
-   "h": 474,
-   "tone": "dark"
-  },
-  "curb-cuban-chain-0057-2.webp": {
-   "w": 430,
-   "h": 464,
-   "tone": "dark"
-  },
-  "cz-stone-earring-0047-1.webp": {
-   "w": 689,
-   "h": 535,
-   "tone": "dark"
-  },
-  "cz-stone-earring-0047-2.webp": {
-   "w": 671,
-   "h": 508,
-   "tone": "dark"
-  },
-  "cz-tennis-bracelet-0153-1.webp": {
-   "w": 806,
-   "h": 293,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-2-1.webp": {
-   "w": 806,
-   "h": 316,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-2-2.webp": {
-   "w": 806,
-   "h": 340,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-2-3.webp": {
-   "w": 806,
-   "h": 314,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-2-4.webp": {
-   "w": 806,
-   "h": 346,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-2-5.webp": {
-   "w": 806,
-   "h": 311,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-2-6.webp": {
-   "w": 806,
-   "h": 341,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-2.webp": {
-   "w": 806,
-   "h": 356,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-3-1.webp": {
-   "w": 805,
-   "h": 357,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-3-2.webp": {
-   "w": 806,
-   "h": 303,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-3-3.webp": {
-   "w": 806,
-   "h": 359,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-3-4.webp": {
-   "w": 806,
-   "h": 306,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-3-5.webp": {
-   "w": 806,
-   "h": 358,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-3-6.webp": {
-   "w": 806,
-   "h": 304,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-3.webp": {
-   "w": 806,
-   "h": 280,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-4-1.webp": {
-   "w": 806,
-   "h": 301,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-4-2.webp": {
-   "w": 806,
-   "h": 351,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-4-3.webp": {
-   "w": 806,
-   "h": 302,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-4-4.webp": {
-   "w": 806,
-   "h": 352,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-4-5.webp": {
-   "w": 806,
-   "h": 301,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-4-6.webp": {
-   "w": 806,
-   "h": 349,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-4.webp": {
-   "w": 806,
-   "h": 353,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-5.webp": {
-   "w": 806,
-   "h": 294,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-0153-6.webp": {
-   "w": 806,
-   "h": 364,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-black-0152-1.webp": {
-   "w": 730,
-   "h": 241,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-black-0152-2.webp": {
-   "w": 738,
-   "h": 242,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-black-0152-3.webp": {
-   "w": 737,
-   "h": 244,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-black-0163-1.webp": {
-   "w": 660,
-   "h": 404,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-black-0163-2.webp": {
-   "w": 659,
-   "h": 397,
-   "tone": "light"
-  },
-  "cz-tennis-bracelet-black-0163-3.webp": {
-   "w": 659,
-   "h": 397,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-0153-1.webp": {
-   "w": 806,
-   "h": 294,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-0153-2-1.webp": {
-   "w": 806,
-   "h": 313,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-0153-2-2.webp": {
-   "w": 806,
-   "h": 351,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-0153-2.webp": {
-   "w": 806,
-   "h": 349,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-0153-3-1.webp": {
-   "w": 806,
-   "h": 361,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-0153-3-2.webp": {
-   "w": 806,
-   "h": 304,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-0153-4-1.webp": {
-   "w": 806,
-   "h": 306,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-0153-4-2.webp": {
-   "w": 806,
-   "h": 354,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-black-0001-1.webp": {
-   "w": 471,
-   "h": 525,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-black-0001-2-1.webp": {
-   "w": 804,
-   "h": 812,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-black-0001-2-2.webp": {
-   "w": 806,
-   "h": 815,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-black-0001-2-3.webp": {
-   "w": 806,
-   "h": 815,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-black-0001-2.webp": {
-   "w": 471,
-   "h": 526,
-   "tone": "light"
-  },
-  "cz-tennis-necklace-black-0001-3.webp": {
-   "w": 471,
-   "h": 523,
-   "tone": "light"
-  },
-  "dangle-earrings-0059-1.webp": {
-   "w": 603,
-   "h": 730,
-   "tone": "dark"
-  },
-  "dangle-earrings-0059-2.webp": {
-   "w": 541,
-   "h": 709,
-   "tone": "dark"
-  },
-  "dangle-earrings-0067-1.webp": {
-   "w": 547,
-   "h": 690,
-   "tone": "dark"
-  },
-  "dangle-earrings-0067-2.webp": {
-   "w": 559,
-   "h": 713,
-   "tone": "dark"
-  },
-  "dangle-earrings-0067-3.webp": {
-   "w": 562,
-   "h": 690,
-   "tone": "light"
-  },
-  "dangle-earrings-0331-1.webp": {
-   "w": 641,
-   "h": 684,
-   "tone": "light"
-  },
-  "dangle-earrings-0331-2.webp": {
-   "w": 639,
-   "h": 687,
-   "tone": "light"
-  },
-  "dangle-earrings-0342-1.webp": {
-   "w": 484,
-   "h": 724,
-   "tone": "light"
-  },
-  "dangle-earrings-0342-2.webp": {
-   "w": 511,
-   "h": 724,
-   "tone": "light"
-  },
-  "dangle-earrings-0342-3.webp": {
-   "w": 556,
-   "h": 691,
-   "tone": "light"
-  },
-  "dog-tag-pendant-necklace-silver-0273-1.webp": {
-   "w": 285,
-   "h": 344,
-   "tone": "light"
-  },
-  "double-cable-anklet-with-beads-18k-gold-0015-1.webp": {
-   "w": 355,
-   "h": 371,
-   "tone": "light"
-  },
-  "double-cable-anklet-with-color-cz-0022-1.webp": {
-   "w": 377,
-   "h": 396,
-   "tone": "light"
-  },
-  "double-cable-anklet-with-color-cz-0022-2.webp": {
-   "w": 389,
-   "h": 414,
-   "tone": "light"
-  },
-  "double-edged-razor-blade-pendant-white-gold-0022-1.webp": {
-   "w": 269,
-   "h": 285,
-   "tone": "dark"
-  },
-  "dragon-ball-pendant-gold-0427-1.webp": {
-   "w": 351,
-   "h": 388,
-   "tone": "light"
-  },
-  "ear-clip-0005-1.webp": {
-   "w": 791,
-   "h": 558,
-   "tone": "light"
-  },
-  "ear-clip-0005-2.webp": {
-   "w": 878,
-   "h": 602,
-   "tone": "dark"
-  },
-  "ear-clip-white-gold-0001-1.webp": {
-   "w": 773,
-   "h": 607,
-   "tone": "light"
-  },
-  "ear-clip-white-gold-0003-1.webp": {
-   "w": 807,
-   "h": 626,
-   "tone": "light"
-  },
-  "ear-clip-white-gold-0006-1.webp": {
-   "w": 852,
-   "h": 549,
-   "tone": "light"
-  },
-  "earrings-channel-setting-0340-1.webp": {
-   "w": 803,
-   "h": 527,
-   "tone": "light"
-  },
-  "earrings-channel-setting-0340-2.webp": {
-   "w": 790,
-   "h": 524,
-   "tone": "light"
-  },
-  "earrings-princess-cut-cz-stone-0341-1.webp": {
-   "w": 848,
-   "h": 560,
-   "tone": "light"
-  },
-  "earrings-princess-cut-cz-stone-0341-2.webp": {
-   "w": 768,
-   "h": 502,
-   "tone": "light"
-  },
-  "emerald-cuban-bracelet-0099-1.webp": {
-   "w": 456,
-   "h": 383,
-   "tone": "dark"
-  },
-  "emerald-cuban-bracelet-0099-2.webp": {
-   "w": 391,
-   "h": 294,
-   "tone": "dark"
-  },
-  "emerald-cz-stone-earring-white-gold-0129-1.webp": {
-   "w": 864,
-   "h": 493,
-   "tone": "dark"
-  },
-  "figaro-anklet-white-gold-0005-1.webp": {
-   "w": 263,
-   "h": 275,
-   "tone": "dark"
-  },
-  "figaro-bracelet-0086-1.webp": {
-   "w": 444,
-   "h": 310,
-   "tone": "light"
-  },
-  "figaro-bracelet-0086-2.webp": {
-   "w": 442,
-   "h": 315,
-   "tone": "light"
-  },
-  "figaro-necklace-0007-1.webp": {
-   "w": 359,
-   "h": 367,
-   "tone": "dark"
-  },
-  "figaro-necklace-0007-2.webp": {
-   "w": 336,
-   "h": 360,
-   "tone": "dark"
-  },
-  "figaro-necklace-0007-3.webp": {
-   "w": 381,
-   "h": 371,
-   "tone": "dark"
-  },
-  "figaro-necklace-0007-4.webp": {
-   "w": 362,
-   "h": 370,
-   "tone": "dark"
-  },
-  "flower-cluster-moissanite-stud-earrings-white-gold-0336-1.webp": {
-   "w": 660,
-   "h": 357,
-   "tone": "light"
-  },
-  "four-leaf-clover-black-onyx-bracelet-0338-1.webp": {
-   "w": 561,
-   "h": 552,
-   "tone": "light"
-  },
-  "four-leaf-clover-black-onyx-bracelet-0338-2.webp": {
-   "w": 487,
-   "h": 452,
-   "tone": "light"
-  },
-  "four-leaf-clover-black-onyx-bracelet-white-gold-0339-1.webp": {
-   "w": 607,
-   "h": 558,
-   "tone": "light"
-  },
-  "four-leaf-clover-malachite-bracelet-0338-1.webp": {
-   "w": 526,
-   "h": 492,
-   "tone": "light"
-  },
-  "four-leaf-clover-malachite-bracelet-0338-2.webp": {
-   "w": 563,
-   "h": 552,
-   "tone": "light"
-  },
-  "four-leaf-clover-malachite-bracelet-18k-gold-0339-1.webp": {
-   "w": 562,
-   "h": 552,
-   "tone": "light"
-  },
-  "four-leaf-clover-white-shell-bracelet-0338-1.webp": {
-   "w": 482,
-   "h": 455,
-   "tone": "light"
-  },
-  "four-leaf-clover-white-shell-bracelet-0338-2.webp": {
-   "w": 487,
-   "h": 452,
-   "tone": "light"
-  },
-  "four-leaf-clover-white-shell-bracelet-18k-gold-0339-1.webp": {
-   "w": 440,
-   "h": 413,
-   "tone": "light"
-  },
-  "fresh-water-pearl-bracelet-0144-1.webp": {
-   "w": 347,
-   "h": 347,
-   "tone": "dark"
-  },
-  "fresh-water-pearl-bracelet-0144-2.webp": {
-   "w": 334,
-   "h": 334,
-   "tone": "light"
-  },
-  "fresh-water-pearls-14k-gold-0308-1.webp": {
-   "w": 814,
-   "h": 888,
-   "tone": "light"
-  },
-  "full-iced-out-moissanite-ring-white-gold-0204-1.webp": {
-   "w": 356,
-   "h": 414,
-   "tone": "light"
-  },
-  "full-iced-out-moissanite-ring-white-gold-0205-1.webp": {
-   "w": 369,
-   "h": 446,
-   "tone": "light"
-  },
-  "full-iced-out-moissanite-ring-white-gold-0206-1.webp": {
-   "w": 383,
-   "h": 430,
-   "tone": "light"
-  },
-  "full-iced-out-moissanite-ring-white-gold-0207-1.webp": {
-   "w": 379,
-   "h": 435,
-   "tone": "light"
-  },
-  "full-iced-out-moissanite-ring-white-gold-0208-1.webp": {
-   "w": 361,
-   "h": 445,
-   "tone": "light"
-  },
-  "full-iced-out-moissanite-ring-white-gold-0209-1.webp": {
-   "w": 372,
-   "h": 429,
-   "tone": "light"
-  },
-  "green-holding-the-dollar-pendant-14k-gold-0006-1.webp": {
-   "w": 269,
-   "h": 286,
-   "tone": "dark"
-  },
-  "hawaiian-men-s-ring-0117-1.webp": {
-   "w": 587,
-   "h": 669,
-   "tone": "light"
-  },
-  "hawaiian-men-s-ring-0117-2.webp": {
-   "w": 587,
-   "h": 669,
-   "tone": "light"
-  },
-  "hawaiian-style-hoop-earring-0299-1.webp": {
-   "w": 793,
-   "h": 658,
-   "tone": "dark"
-  },
-  "hawaiian-style-hoop-earring-0299-2.webp": {
-   "w": 670,
-   "h": 668,
-   "tone": "light"
-  },
-  "hawaiian-style-hoop-earring-0299-3.webp": {
-   "w": 663,
-   "h": 706,
-   "tone": "light"
-  },
-  "hawaiian-style-hoop-earring-0343-1.webp": {
-   "w": 674,
-   "h": 689,
-   "tone": "light"
-  },
-  "hawaiian-style-hoop-earring-0343-2.webp": {
-   "w": 684,
-   "h": 688,
-   "tone": "light"
-  },
-  "hawaiian-style-hoop-earring-0343-3.webp": {
-   "w": 739,
-   "h": 676,
-   "tone": "dark"
-  },
-  "hawaiian-women-s-ring-0116-1.webp": {
-   "w": 170,
-   "h": 188,
-   "tone": "light"
-  },
-  "hawaiian-women-s-ring-0116-2.webp": {
-   "w": 205,
-   "h": 229,
-   "tone": "light"
-  },
-  "hawaiian-women-s-ring-0116-3.webp": {
-   "w": 211,
-   "h": 225,
-   "tone": "light"
-  },
-  "heart-flower-necklace-0467-1.webp": {
-   "w": 428,
-   "h": 698,
-   "tone": "light"
-  },
-  "heart-flower-necklace-0467-2.webp": {
-   "w": 428,
-   "h": 698,
-   "tone": "light"
-  },
-  "heart-flower-necklace-0467-3.webp": {
-   "w": 456,
-   "h": 735,
-   "tone": "light"
-  },
-  "heart-moissanite-necklace-white-gold-0445-1.webp": {
-   "w": 420,
-   "h": 687,
-   "tone": "light"
-  },
-  "heart-moissanite-necklace-white-gold-0446-1.webp": {
-   "w": 433,
-   "h": 715,
-   "tone": "light"
-  },
-  "heart-moissanite-necklace-white-gold-0447-1.webp": {
-   "w": 449,
-   "h": 718,
-   "tone": "light"
-  },
-  "heart-moissanite-necklace-white-gold-0448-1.webp": {
-   "w": 451,
-   "h": 716,
-   "tone": "light"
-  },
-  "heart-moissanite-necklace-white-gold-0449-1.webp": {
-   "w": 421,
-   "h": 736,
-   "tone": "light"
-  },
-  "heart-pendant-0435-1.webp": {
-   "w": 256,
-   "h": 326,
-   "tone": "light"
-  },
-  "heart-pendant-0435-2.webp": {
-   "w": 294,
-   "h": 382,
-   "tone": "light"
-  },
-  "herringbone-anklet-0334-1.webp": {
-   "w": 372,
-   "h": 360,
-   "tone": "dark"
-  },
-  "hollow-cross-necklace-with-chain-steel-0206-1.webp": {
-   "w": 351,
-   "h": 331,
-   "tone": "dark"
-  },
-  "hoop-cross-earrings-14k-gold-0027-1.webp": {
-   "w": 596,
-   "h": 716,
-   "tone": "light"
-  },
-  "hoop-earring-0254-1.webp": {
-   "w": 840,
-   "h": 605,
-   "tone": "light"
-  },
-  "hoop-earring-0254-2.webp": {
-   "w": 816,
-   "h": 581,
-   "tone": "light"
-  },
-  "hoop-earring-0260-1.webp": {
-   "w": 289,
-   "h": 211,
-   "tone": "light"
-  },
-  "hoop-earring-0260-2.webp": {
-   "w": 299,
-   "h": 223,
-   "tone": "light"
-  },
-  "hoop-earring-0287-1.webp": {
-   "w": 643,
-   "h": 684,
-   "tone": "light"
-  },
-  "hoop-earring-0287-2-1.webp": {
-   "w": 652,
-   "h": 691,
-   "tone": "light"
-  },
-  "hoop-earring-0287-2-2.webp": {
-   "w": 670,
-   "h": 719,
-   "tone": "light"
-  },
-  "hoop-earring-0287-2.webp": {
-   "w": 649,
-   "h": 687,
-   "tone": "light"
-  },
-  "hoop-earring-14k-gold-0253-1.webp": {
-   "w": 785,
-   "h": 568,
-   "tone": "light"
-  },
-  "hoop-earring-14k-gold-0263-1.webp": {
-   "w": 814,
-   "h": 590,
-   "tone": "light"
-  },
-  "hoop-earring-14k-gold-0264-1.webp": {
-   "w": 775,
-   "h": 587,
-   "tone": "light"
-  },
-  "hoop-earring-white-gold-0265-1.webp": {
-   "w": 796,
-   "h": 569,
-   "tone": "light"
-  },
-  "hoop-earrings-0005-1.webp": {
-   "w": 732,
-   "h": 617,
-   "tone": "light"
-  },
-  "hoop-earrings-0005-2-1.webp": {
-   "w": 396,
-   "h": 345,
-   "tone": "light"
-  },
-  "hoop-earrings-0005-2-2.webp": {
-   "w": 397,
-   "h": 349,
-   "tone": "light"
-  },
-  "hoop-earrings-0005-2-3.webp": {
-   "w": 400,
-   "h": 356,
-   "tone": "light"
-  },
-  "hoop-earrings-0005-2.webp": {
-   "w": 761,
-   "h": 637,
-   "tone": "light"
-  },
-  "hoop-earrings-0005-3.webp": {
-   "w": 588,
-   "h": 521,
-   "tone": "light"
-  },
-  "hoop-earrings-0172-1.webp": {
-   "w": 777,
-   "h": 531,
-   "tone": "light"
-  },
-  "hoop-earrings-0172-2.webp": {
-   "w": 777,
-   "h": 532,
-   "tone": "light"
-  },
-  "hoop-earrings-0173-1.webp": {
-   "w": 762,
-   "h": 516,
-   "tone": "light"
-  },
-  "hoop-earrings-0173-2.webp": {
-   "w": 752,
-   "h": 509,
-   "tone": "light"
-  },
-  "hoop-earrings-0261-1.webp": {
-   "w": 289,
-   "h": 204,
-   "tone": "light"
-  },
-  "hoop-earrings-0261-2.webp": {
-   "w": 285,
-   "h": 212,
-   "tone": "light"
-  },
-  "hoop-earrings-0263-1.webp": {
-   "w": 704,
-   "h": 528,
-   "tone": "light"
-  },
-  "hoop-earrings-0263-2.webp": {
-   "w": 711,
-   "h": 529,
-   "tone": "light"
-  },
-  "hoop-earrings-0289-1.webp": {
-   "w": 741,
-   "h": 708,
-   "tone": "dark"
-  },
-  "hoop-earrings-0289-2.webp": {
-   "w": 690,
-   "h": 682,
-   "tone": "light"
-  },
-  "hoop-earrings-0296-1.webp": {
-   "w": 711,
-   "h": 714,
-   "tone": "light"
-  },
-  "hoop-earrings-0296-2.webp": {
-   "w": 698,
-   "h": 714,
-   "tone": "light"
-  },
-  "hoop-earrings-0329-1.webp": {
-   "w": 883,
-   "h": 701,
-   "tone": "light"
-  },
-  "hoop-earrings-0329-2.webp": {
-   "w": 900,
-   "h": 714,
-   "tone": "light"
-  },
-  "hoop-earrings-0344-1.webp": {
-   "w": 485,
-   "h": 568,
-   "tone": "light"
-  },
-  "hoop-earrings-0344-2.webp": {
-   "w": 497,
-   "h": 588,
-   "tone": "light"
-  },
-  "hoop-earrings-0390-1.webp": {
-   "w": 772,
-   "h": 582,
-   "tone": "light"
-  },
-  "hoop-earrings-0390-2.webp": {
-   "w": 695,
-   "h": 524,
-   "tone": "light"
-  },
-  "hoop-earrings-0391-1.webp": {
-   "w": 694,
-   "h": 533,
-   "tone": "light"
-  },
-  "hoop-earrings-0391-2.webp": {
-   "w": 694,
-   "h": 535,
-   "tone": "light"
-  },
-  "hoop-earrings-0392-1.webp": {
-   "w": 702,
-   "h": 514,
-   "tone": "light"
-  },
-  "hoop-earrings-0392-2.webp": {
-   "w": 701,
-   "h": 514,
-   "tone": "light"
-  },
-  "hoop-earrings-0393-1.webp": {
-   "w": 714,
-   "h": 545,
-   "tone": "light"
-  },
-  "hoop-earrings-0393-2.webp": {
-   "w": 714,
-   "h": 544,
-   "tone": "light"
-  },
-  "hoop-earrings-0394-1.webp": {
-   "w": 708,
-   "h": 521,
-   "tone": "light"
-  },
-  "hoop-earrings-0394-2.webp": {
-   "w": 709,
-   "h": 519,
-   "tone": "light"
-  },
-  "hoop-earrings-0395-1.webp": {
-   "w": 697,
-   "h": 525,
-   "tone": "light"
-  },
-  "hoop-earrings-0395-2.webp": {
-   "w": 696,
-   "h": 526,
-   "tone": "light"
-  },
-  "hoop-earrings-0396-1.webp": {
-   "w": 707,
-   "h": 528,
-   "tone": "light"
-  },
-  "hoop-earrings-0396-2.webp": {
-   "w": 712,
-   "h": 584,
-   "tone": "light"
-  },
-  "hoop-earrings-0397-1.webp": {
-   "w": 711,
-   "h": 538,
-   "tone": "light"
-  },
-  "hoop-earrings-0397-2.webp": {
-   "w": 714,
-   "h": 543,
-   "tone": "light"
-  },
-  "hoop-earrings-0398-1.webp": {
-   "w": 721,
-   "h": 543,
-   "tone": "light"
-  },
-  "hoop-earrings-0398-2.webp": {
-   "w": 721,
-   "h": 544,
-   "tone": "light"
-  },
-  "hoop-earrings-0399-1.webp": {
-   "w": 709,
-   "h": 510,
-   "tone": "light"
-  },
-  "hoop-earrings-0399-2.webp": {
-   "w": 718,
-   "h": 516,
-   "tone": "light"
-  },
-  "hoop-earrings-0400-1.webp": {
-   "w": 750,
-   "h": 596,
-   "tone": "light"
-  },
-  "hoop-earrings-0400-2.webp": {
-   "w": 765,
-   "h": 606,
-   "tone": "light"
-  },
-  "hoop-earrings-0401-1.webp": {
-   "w": 746,
+   "w": 1200,
    "h": 620,
    "tone": "light"
   },
-  "hoop-earrings-0401-2.webp": {
-   "w": 737,
-   "h": 588,
+  "adjustable-size-cz-tennis-bracelet-0160-4.webp": {
+   "w": 1200,
+   "h": 702,
    "tone": "light"
   },
-  "hoop-earrings-0407-1.webp": {
-   "w": 293,
-   "h": 201,
+  "adjustable-size-cz-tennis-bracelet-0160-5.webp": {
+   "w": 1200,
+   "h": 634,
    "tone": "light"
   },
-  "hoop-earrings-0407-2.webp": {
-   "w": 284,
-   "h": 208,
-   "tone": "light"
-  },
-  "hoop-earrings-0408-1.webp": {
-   "w": 256,
-   "h": 221,
-   "tone": "light"
-  },
-  "hoop-earrings-0408-2.webp": {
-   "w": 260,
-   "h": 212,
-   "tone": "light"
-  },
-  "hoop-earrings-14k-gold-0328-1.webp": {
-   "w": 903,
-   "h": 707,
-   "tone": "dark"
-  },
-  "hoop-earrings-black-0413-1.webp": {
-   "w": 770,
-   "h": 677,
-   "tone": "light"
-  },
-  "hoop-earrings-black-0414-1.webp": {
-   "w": 773,
-   "h": 663,
-   "tone": "light"
-  },
-  "hoop-earrings-black-0415-1.webp": {
-   "w": 771,
-   "h": 693,
-   "tone": "light"
-  },
-  "hoop-earrings-rose-gold-0289-1.webp": {
-   "w": 711,
-   "h": 699,
-   "tone": "light"
-  },
-  "hoop-earrings-rose-gold-0296-1.webp": {
-   "w": 673,
-   "h": 709,
-   "tone": "light"
-  },
-  "hoop-earrings-rose-gold-0344-1.webp": {
-   "w": 499,
-   "h": 594,
-   "tone": "light"
-  },
-  "hoop-earrings-white-gold-0402-1.webp": {
-   "w": 701,
-   "h": 544,
-   "tone": "light"
-  },
-  "hoop-earrings-white-gold-0403-1.webp": {
-   "w": 711,
-   "h": 540,
-   "tone": "light"
-  },
-  "hoop-earrings-white-gold-0405-1.webp": {
-   "w": 698,
-   "h": 579,
-   "tone": "light"
-  },
-  "hoop-earrings-white-gold-0406-1.webp": {
-   "w": 705,
-   "h": 578,
-   "tone": "light"
-  },
-  "hoop-earrings-white-gold-0410-1.webp": {
-   "w": 779,
-   "h": 621,
-   "tone": "light"
-  },
-  "hoop-earrings-white-gold-0411-1.webp": {
-   "w": 796,
+  "adjustable-size-cz-tennis-bracelet-0160-6.webp": {
+   "w": 1200,
    "h": 666,
    "tone": "light"
   },
+  "adjustable-size-cz-tennis-bracelet-0160-7.webp": {
+   "w": 1200,
+   "h": 620,
+   "tone": "light"
+  },
+  "adjustable-size-cz-tennis-bracelet-0160-8.webp": {
+   "w": 1200,
+   "h": 694,
+   "tone": "light"
+  },
+  "adjustable-size-cz-tennis-bracelet-0161-1.webp": {
+   "w": 1200,
+   "h": 660,
+   "tone": "light"
+  },
+  "adjustable-size-cz-tennis-bracelet-0161-2.webp": {
+   "w": 1200,
+   "h": 660,
+   "tone": "light"
+  },
+  "adjustable-size-cz-tennis-bracelet-0161-3.webp": {
+   "w": 1200,
+   "h": 680,
+   "tone": "light"
+  },
+  "adjustable-size-cz-tennis-bracelet-0161-4.webp": {
+   "w": 1200,
+   "h": 680,
+   "tone": "light"
+  },
+  "adjustable-size-cz-tennis-bracelet-0161-5.webp": {
+   "w": 1200,
+   "h": 712,
+   "tone": "light"
+  },
+  "adjustable-size-cz-tennis-bracelet-0161-6.webp": {
+   "w": 1200,
+   "h": 712,
+   "tone": "light"
+  },
+  "adjustable-size-men-s-ring-white-gold-0234-1.webp": {
+   "w": 1200,
+   "h": 436,
+   "tone": "light"
+  },
+  "adjustable-size-men-s-ring-white-gold-0236-1.webp": {
+   "w": 1200,
+   "h": 464,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-ring-white-gold-0233-1.webp": {
+   "w": 1200,
+   "h": 344,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-ring-white-gold-0235-1.webp": {
+   "w": 1200,
+   "h": 466,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-ring-white-gold-0237-1.webp": {
+   "w": 986,
+   "h": 1200,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-ring-white-gold-0238-1.webp": {
+   "w": 1002,
+   "h": 1200,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-1.webp": {
+   "w": 1200,
+   "h": 630,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-10.webp": {
+   "w": 1200,
+   "h": 648,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-11.webp": {
+   "w": 1200,
+   "h": 594,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-2.webp": {
+   "w": 1200,
+   "h": 598,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-3.webp": {
+   "w": 1200,
+   "h": 660,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-4.webp": {
+   "w": 1200,
+   "h": 648,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-5.webp": {
+   "w": 1200,
+   "h": 620,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-6.webp": {
+   "w": 1200,
+   "h": 660,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-7.webp": {
+   "w": 1200,
+   "h": 648,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-8.webp": {
+   "w": 1200,
+   "h": 634,
+   "tone": "light"
+  },
+  "adjustable-size-moissanite-tennis-bracelet-0162-9.webp": {
+   "w": 1200,
+   "h": 636,
+   "tone": "light"
+  },
+  "birthstones-tennis-bracelet-silver-0155-1.webp": {
+   "w": 1200,
+   "h": 518,
+   "tone": "light"
+  },
+  "black-crystal-pearl-earrings-clip-white-gold-0302-1.webp": {
+   "w": 1156,
+   "h": 928,
+   "tone": "light"
+  },
+  "black-cuban-bracelet-curb-black-0042-1.webp": {
+   "w": 1200,
+   "h": 1028,
+   "tone": "dark"
+  },
+  "black-cuban-curb-necklace-black-0057-1.webp": {
+   "w": 1200,
+   "h": 1138,
+   "tone": "dark"
+  },
+  "black-moissanite-earrings-black-0106-1.webp": {
+   "w": 1121,
+   "h": 1200,
+   "tone": "light"
+  },
+  "black-moissanite-earrings-black-0204-1.webp": {
+   "w": 1130,
+   "h": 1200,
+   "tone": "light"
+  },
+  "black-moissanite-stud-black-0143-1.webp": {
+   "w": 1108,
+   "h": 1200,
+   "tone": "light"
+  },
+  "black-moissanite-stud-black-0201-1.webp": {
+   "w": 1139,
+   "h": 1200,
+   "tone": "light"
+  },
+  "black-moissanite-stud-black-0318-1.webp": {
+   "w": 1093,
+   "h": 1200,
+   "tone": "light"
+  },
+  "box-bracelet-0159-1.webp": {
+   "w": 1200,
+   "h": 842,
+   "tone": "light"
+  },
+  "box-bracelet-0159-2.webp": {
+   "w": 1200,
+   "h": 836,
+   "tone": "light"
+  },
+  "butterfly-pendant-silver-0436-1.webp": {
+   "w": 983,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cable-and-marina-bracelet-with-round-tag-0148-1.webp": {
+   "w": 1200,
+   "h": 866,
+   "tone": "light"
+  },
+  "cable-and-marina-bracelet-with-round-tag-0148-2.webp": {
+   "w": 1200,
+   "h": 872,
+   "tone": "light"
+  },
+  "cable-bracelet-with-heart-tag-0147-1.webp": {
+   "w": 1200,
+   "h": 920,
+   "tone": "light"
+  },
+  "cable-bracelet-with-heart-tag-0147-2.webp": {
+   "w": 1200,
+   "h": 920,
+   "tone": "light"
+  },
+  "cable-chain-with-smile-face-0038-1.webp": {
+   "w": 1012,
+   "h": 1020,
+   "tone": "dark"
+  },
+  "center-moissanite-ring-set-0213-1.webp": {
+   "w": 1200,
+   "h": 930,
+   "tone": "light"
+  },
+  "center-moissanite-ring-set-0213-2.webp": {
+   "w": 1200,
+   "h": 940,
+   "tone": "light"
+  },
+  "cluster-flower-moissanite-stud-earrings-14k-gold-0336-1.webp": {
+   "w": 1200,
+   "h": 636,
+   "tone": "light"
+  },
+  "clustered-tennis-bracelet-0054-1.webp": {
+   "w": 1200,
+   "h": 734,
+   "tone": "dark"
+  },
+  "clustered-tennis-bracelet-0054-2.webp": {
+   "w": 1200,
+   "h": 726,
+   "tone": "dark"
+  },
+  "clustered-tennis-chain-0084-1.webp": {
+   "w": 1148,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "clustered-tennis-chain-0084-2.webp": {
+   "w": 1144,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cnc-iced-out-cuban-chain-0324-1.webp": {
+   "w": 1192,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cnc-iced-out-cuban-chain-0324-2.webp": {
+   "w": 1091,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cnc-iced-out-cuban-chain-0324-3.webp": {
+   "w": 1091,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "colored-gem-bracelet-classic-4072-1.webp": {
+   "w": 1200,
+   "h": 1044,
+   "tone": "dark"
+  },
+  "colored-gem-bracelet-classic-4072-2.webp": {
+   "w": 1200,
+   "h": 1183,
+   "tone": "dark"
+  },
+  "colored-gem-bracelet-with-cross-14k-gold-4060-1.webp": {
+   "w": 1200,
+   "h": 1197,
+   "tone": "dark"
+  },
+  "colored-gem-bracelet-with-cross-white-gold-4060-1.webp": {
+   "w": 943,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-classic-4059-1.webp": {
+   "w": 1200,
+   "h": 1080,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-classic-4059-2.webp": {
+   "w": 1200,
+   "h": 1140,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-with-cross-4060-1.webp": {
+   "w": 1200,
+   "h": 1193,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-with-cross-4060-2.webp": {
+   "w": 1200,
+   "h": 1153,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-with-heart-4124-1.webp": {
+   "w": 1200,
+   "h": 1074,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-with-heart-4124-2.webp": {
+   "w": 1200,
+   "h": 1085,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-with-jigsaw-puzzle-3176-1.webp": {
+   "w": 1200,
+   "h": 1129,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-with-jigsaw-puzzle-3176-2.webp": {
+   "w": 1200,
+   "h": 1135,
+   "tone": "dark"
+  },
+  "colored-gem-necklace-with-star-14k-gold-4147-1.webp": {
+   "w": 1200,
+   "h": 1150,
+   "tone": "dark"
+  },
+  "compass-coin-pendant-necklace-0244-1.webp": {
+   "w": 794,
+   "h": 1200,
+   "tone": "light"
+  },
+  "compass-coin-pendant-necklace-0244-2-1.webp": {
+   "w": 782,
+   "h": 1200,
+   "tone": "light"
+  },
+  "compass-coin-pendant-necklace-0244-2-2.webp": {
+   "w": 772,
+   "h": 1200,
+   "tone": "light"
+  },
+  "compass-coin-pendant-necklace-0244-2.webp": {
+   "w": 765,
+   "h": 1200,
+   "tone": "light"
+  },
+  "compass-pendant-0244-1.webp": {
+   "w": 829,
+   "h": 1200,
+   "tone": "light"
+  },
+  "compass-pendant-0244-2.webp": {
+   "w": 803,
+   "h": 1200,
+   "tone": "light"
+  },
+  "coral-snake-cross-pendant-14k-gold-0039-1.webp": {
+   "w": 884,
+   "h": 896,
+   "tone": "dark"
+  },
+  "cross-earrings-0059-1.webp": {
+   "w": 1104,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-earrings-0059-2.webp": {
+   "w": 1027,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-earrings-0342-1.webp": {
+   "w": 795,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-earrings-0342-2.webp": {
+   "w": 834,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-earrings-14k-gold-0025-1.webp": {
+   "w": 884,
+   "h": 1004,
+   "tone": "light"
+  },
+  "cross-moissanite-earrings-white-gold-0444-1.webp": {
+   "w": 1200,
+   "h": 926,
+   "tone": "light"
+  },
+  "cross-moissanite-earrings-white-gold-0444-2.webp": {
+   "w": 1200,
+   "h": 924,
+   "tone": "light"
+  },
+  "cross-moissanite-earrings-white-gold-0444-3.webp": {
+   "w": 1200,
+   "h": 1048,
+   "tone": "light"
+  },
+  "cross-pendant-0437-1.webp": {
+   "w": 616,
+   "h": 1120,
+   "tone": "light"
+  },
+  "cross-pendant-0437-2.webp": {
+   "w": 665,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-pendant-0437-3.webp": {
+   "w": 654,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-pendant-0438-1.webp": {
+   "w": 568,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-pendant-0438-2.webp": {
+   "w": 629,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-pendant-0439-1.webp": {
+   "w": 459,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-pendant-0439-2.webp": {
+   "w": 435,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-pendant-0440-1.webp": {
+   "w": 616,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-pendant-0440-2.webp": {
+   "w": 595,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cross-pendant-necklace-0240-1.webp": {
+   "w": 1200,
+   "h": 1096,
+   "tone": "dark"
+  },
+  "cross-pendant-necklace-0240-2.webp": {
+   "w": 1200,
+   "h": 1022,
+   "tone": "dark"
+  },
+  "cross-pendant-necklace-0302-1.webp": {
+   "w": 1200,
+   "h": 1008,
+   "tone": "light"
+  },
+  "cross-pendant-necklace-0302-2.webp": {
+   "w": 1200,
+   "h": 1038,
+   "tone": "light"
+  },
+  "crystal-pearl-earrings-clip-white-gold-0302-1.webp": {
+   "w": 1200,
+   "h": 914,
+   "tone": "light"
+  },
+  "crystal-pearl-earrings-white-gold-0302-1.webp": {
+   "w": 1200,
+   "h": 560,
+   "tone": "light"
+  },
+  "crystal-pearl-necklace-0302-1.webp": {
+   "w": 1200,
+   "h": 1105,
+   "tone": "light"
+  },
+  "crystal-pearl-necklace-0302-2.webp": {
+   "w": 1144,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-anklet-curb-14k-gold-0298-1.webp": {
+   "w": 1200,
+   "h": 1193,
+   "tone": "light"
+  },
+  "cuban-anklet-curb-14k-gold-0298-2.webp": {
+   "w": 1200,
+   "h": 1151,
+   "tone": "light"
+  },
+  "cuban-anklet-curb-14k-gold-0298-3.webp": {
+   "w": 1200,
+   "h": 1109,
+   "tone": "light"
+  },
+  "cuban-anklet-white-gold-0006-1.webp": {
+   "w": 1020,
+   "h": 1068,
+   "tone": "dark"
+  },
+  "cuban-bracelet-0002-1.webp": {
+   "w": 1024,
+   "h": 940,
+   "tone": "dark"
+  },
+  "cuban-bracelet-0002-2.webp": {
+   "w": 1200,
+   "h": 684,
+   "tone": "light"
+  },
+  "cuban-bracelet-0158-1.webp": {
+   "w": 1200,
+   "h": 1167,
+   "tone": "light"
+  },
+  "cuban-bracelet-0158-2.webp": {
+   "w": 1200,
+   "h": 1178,
+   "tone": "light"
+  },
+  "cuban-bracelet-6-sides-polished-0122-1.webp": {
+   "w": 1200,
+   "h": 692,
+   "tone": "light"
+  },
+  "cuban-bracelet-6-sides-polished-0122-2.webp": {
+   "w": 1200,
+   "h": 677,
+   "tone": "light"
+  },
+  "cuban-bracelet-6-sides-polished-18k-gold-0075-1.webp": {
+   "w": 1200,
+   "h": 839,
+   "tone": "dark"
+  },
+  "cuban-bracelet-compass-button-clasp-round-cut-0136-1.webp": {
+   "w": 1200,
+   "h": 643,
+   "tone": "light"
+  },
+  "cuban-bracelet-compass-button-clasp-round-cut-0136-2.webp": {
+   "w": 1200,
+   "h": 646,
+   "tone": "light"
+  },
+  "cuban-bracelet-compass-button-clasp-round-cut-0317-1.webp": {
+   "w": 1200,
+   "h": 1089,
+   "tone": "dark"
+  },
+  "cuban-bracelet-compass-button-clasp-round-cut-0317-2.webp": {
+   "w": 1200,
+   "h": 1115,
+   "tone": "dark"
+  },
+  "cuban-bracelet-cross-button-clasp-round-cut-0319-1.webp": {
+   "w": 1200,
+   "h": 1095,
+   "tone": "dark"
+  },
+  "cuban-bracelet-cross-button-clasp-round-cut-0319-2.webp": {
+   "w": 1200,
+   "h": 1146,
+   "tone": "dark"
+  },
+  "cuban-bracelet-curb-0042-1.webp": {
+   "w": 1200,
+   "h": 956,
+   "tone": "dark"
+  },
+  "cuban-bracelet-curb-0042-2.webp": {
+   "w": 1200,
+   "h": 933,
+   "tone": "dark"
+  },
+  "cuban-bracelet-curb-0298-1.webp": {
+   "w": 1119,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-bracelet-curb-0298-2.webp": {
+   "w": 1127,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-bracelet-curb-0298-3.webp": {
+   "w": 1157,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-bracelet-curb-0298-4.webp": {
+   "w": 1155,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-bracelet-curb-0298-5.webp": {
+   "w": 1142,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-bracelet-curb-0298-6.webp": {
+   "w": 1122,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-bracelet-curb-0298-7.webp": {
+   "w": 1111,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-bracelet-curb-0298-8.webp": {
+   "w": 1079,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-bracelet-embossed-clasp-6-sides-polished-0122-1.webp": {
+   "w": 1200,
+   "h": 1126,
+   "tone": "dark"
+  },
+  "cuban-bracelet-embossed-clasp-6-sides-polished-0122-2.webp": {
+   "w": 1197,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-bracelet-round-cut-0007-1.webp": {
+   "w": 1104,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-bracelet-round-cut-0007-2.webp": {
+   "w": 1104,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-bracelet-round-cut-0015-1.webp": {
+   "w": 1148,
+   "h": 976,
+   "tone": "dark"
+  },
+  "cuban-bracelet-round-cut-0015-2.webp": {
+   "w": 1101,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-bracelet-round-cut-0015-3.webp": {
+   "w": 1152,
+   "h": 1072,
+   "tone": "dark"
+  },
+  "cuban-bracelet-round-cut-0015-4.webp": {
+   "w": 1108,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-bracelet-round-cut-0085-1.webp": {
+   "w": 1200,
+   "h": 819,
+   "tone": "light"
+  },
+  "cuban-bracelet-round-cut-0085-2.webp": {
+   "w": 1200,
+   "h": 791,
+   "tone": "light"
+  },
+  "cuban-bracelet-round-cut-0085-3.webp": {
+   "w": 1200,
+   "h": 824,
+   "tone": "light"
+  },
+  "cuban-bracelet-round-cut-0085-4.webp": {
+   "w": 1200,
+   "h": 831,
+   "tone": "light"
+  },
+  "cuban-bracelet-skull-button-clasp-round-cut-0318-1.webp": {
+   "w": 1200,
+   "h": 1130,
+   "tone": "dark"
+  },
+  "cuban-bracelet-skull-button-clasp-round-cut-0318-2.webp": {
+   "w": 1200,
+   "h": 1075,
+   "tone": "dark"
+  },
+  "cuban-bracelet-with-cross-charm-0145-1.webp": {
+   "w": 1200,
+   "h": 896,
+   "tone": "light"
+  },
+  "cuban-bracelet-with-cross-charm-0145-2.webp": {
+   "w": 1200,
+   "h": 901,
+   "tone": "light"
+  },
+  "cuban-bracelet-with-lion-clasp-curb-0320-1.webp": {
+   "w": 1200,
+   "h": 619,
+   "tone": "light"
+  },
+  "cuban-bracelet-with-lion-clasp-curb-0320-2.webp": {
+   "w": 1200,
+   "h": 614,
+   "tone": "light"
+  },
+  "cuban-bracelet-with-lion-clasp-curb-0320-3.webp": {
+   "w": 1200,
+   "h": 647,
+   "tone": "light"
+  },
+  "cuban-bracelet-with-push-clasp-round-cut-0329-1.webp": {
+   "w": 1174,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-bracelet-with-push-clasp-round-cut-0329-2.webp": {
+   "w": 1125,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-bracelet-with-round-tag-0146-1.webp": {
+   "w": 1200,
+   "h": 886,
+   "tone": "light"
+  },
+  "cuban-bracelet-with-round-tag-0146-2.webp": {
+   "w": 1200,
+   "h": 902,
+   "tone": "light"
+  },
+  "cuban-bracelet-with-skull-clasp-curb-0321-1.webp": {
+   "w": 1200,
+   "h": 618,
+   "tone": "light"
+  },
+  "cuban-bracelet-with-skull-clasp-curb-0321-2.webp": {
+   "w": 1200,
+   "h": 619,
+   "tone": "light"
+  },
+  "cuban-chain-0002-1.webp": {
+   "w": 1172,
+   "h": 1164,
+   "tone": "dark"
+  },
+  "cuban-chain-0002-2.webp": {
+   "w": 1176,
+   "h": 1168,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0075-1.webp": {
+   "w": 1156,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0075-2.webp": {
+   "w": 1146,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0092-1.webp": {
+   "w": 1149,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0092-2.webp": {
+   "w": 1141,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0092-3.webp": {
+   "w": 1200,
+   "h": 1182,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0092-4.webp": {
+   "w": 1162,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0299-1.webp": {
+   "w": 1122,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-6-sides-polished-0299-2-1.webp": {
+   "w": 1089,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-6-sides-polished-0299-2-2.webp": {
+   "w": 1076,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-6-sides-polished-0299-2-3.webp": {
+   "w": 1096,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-6-sides-polished-0299-2-4.webp": {
+   "w": 1072,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-6-sides-polished-0299-2.webp": {
+   "w": 1139,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-6-sides-polished-0299-3.webp": {
+   "w": 1105,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0299-4.webp": {
+   "w": 1150,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0299-5.webp": {
+   "w": 1113,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-6-sides-polished-0299-6.webp": {
+   "w": 1200,
+   "h": 1184,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0057-1.webp": {
+   "w": 1099,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0057-2.webp": {
+   "w": 1119,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-1.webp": {
+   "w": 1200,
+   "h": 1032,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-10.webp": {
+   "w": 968,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-11.webp": {
+   "w": 991,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-12.webp": {
+   "w": 985,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-2.webp": {
+   "w": 1200,
+   "h": 1127,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-3.webp": {
+   "w": 1200,
+   "h": 1145,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-4.webp": {
+   "w": 1200,
+   "h": 1177,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-5.webp": {
+   "w": 1200,
+   "h": 1173,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-6.webp": {
+   "w": 1200,
+   "h": 1163,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-7.webp": {
+   "w": 1200,
+   "h": 1169,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-8.webp": {
+   "w": 1200,
+   "h": 1195,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-0298-9.webp": {
+   "w": 964,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-curb-24k-gold-0057-1.webp": {
+   "w": 970,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-curb-24k-gold-0057-2.webp": {
+   "w": 1108,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-curb-24k-gold-0057-3.webp": {
+   "w": 1010,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0007-1.webp": {
+   "w": 1119,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0007-2.webp": {
+   "w": 1122,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0007-3.webp": {
+   "w": 1156,
+   "h": 1192,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0007-4.webp": {
+   "w": 1130,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0019-1.webp": {
+   "w": 1152,
+   "h": 1196,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0019-2.webp": {
+   "w": 1152,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0019-3.webp": {
+   "w": 1115,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0019-4.webp": {
+   "w": 1069,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0019-5.webp": {
+   "w": 1101,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0019-6.webp": {
+   "w": 1112,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0019-7.webp": {
+   "w": 1098,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0019-8.webp": {
+   "w": 1096,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0023-1.webp": {
+   "w": 1134,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0023-2.webp": {
+   "w": 1148,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0023-3.webp": {
+   "w": 1111,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0023-4.webp": {
+   "w": 1097,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0023-5.webp": {
+   "w": 1152,
+   "h": 1172,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0300-1.webp": {
+   "w": 1106,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0300-2.webp": {
+   "w": 1146,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0300-3.webp": {
+   "w": 1152,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0300-4.webp": {
+   "w": 1088,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0300-5.webp": {
+   "w": 1102,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0300-6.webp": {
+   "w": 1164,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-round-cut-0337-1.webp": {
+   "w": 1200,
+   "h": 1098,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0337-2.webp": {
+   "w": 1200,
+   "h": 1117,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-0337-3.webp": {
+   "w": 1200,
+   "h": 1065,
+   "tone": "dark"
+  },
+  "cuban-chain-round-cut-18k-gold-0083-1.webp": {
+   "w": 1200,
+   "h": 1155,
+   "tone": "dark"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-1.webp": {
+   "w": 1126,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-10.webp": {
+   "w": 1200,
+   "h": 1177,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-11.webp": {
+   "w": 1200,
+   "h": 1158,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-12.webp": {
+   "w": 1132,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-2.webp": {
+   "w": 1070,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-3.webp": {
+   "w": 984,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-4.webp": {
+   "w": 990,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-5.webp": {
+   "w": 1021,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-6.webp": {
+   "w": 1027,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-7.webp": {
+   "w": 1133,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-8.webp": {
+   "w": 1132,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-slant-4-sides-polished-0301-9.webp": {
+   "w": 1183,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-with-lion-clasp-curb-0320-1.webp": {
+   "w": 1096,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-with-lion-clasp-curb-0320-2.webp": {
+   "w": 1103,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-with-skull-clasp-curb-0321-1.webp": {
+   "w": 1185,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-chain-with-skull-clasp-curb-0321-2.webp": {
+   "w": 1180,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cuban-choker-chain-0002-1.webp": {
+   "w": 1164,
+   "h": 1176,
+   "tone": "dark"
+  },
+  "cuban-choker-chain-0002-2.webp": {
+   "w": 1138,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cuban-necklace-compass-button-clasp-round-cut-0317-1.webp": {
+   "w": 1200,
+   "h": 1145,
+   "tone": "dark"
+  },
+  "cuban-necklace-compass-button-clasp-round-cut-0317-2.webp": {
+   "w": 1200,
+   "h": 1101,
+   "tone": "dark"
+  },
+  "cuban-necklace-cross-button-clasp-round-cut-0319-1.webp": {
+   "w": 1200,
+   "h": 1116,
+   "tone": "dark"
+  },
+  "cuban-necklace-cross-button-clasp-round-cut-0319-2.webp": {
+   "w": 1200,
+   "h": 1092,
+   "tone": "dark"
+  },
+  "cuban-necklace-lion-button-clasp-round-cut-steel-0314-1.webp": {
+   "w": 1200,
+   "h": 1159,
+   "tone": "dark"
+  },
+  "cuban-necklace-skull-button-clasp-round-cut-0318-1.webp": {
+   "w": 1200,
+   "h": 1153,
+   "tone": "dark"
+  },
+  "cuban-necklace-skull-button-clasp-round-cut-0318-2.webp": {
+   "w": 1200,
+   "h": 1109,
+   "tone": "dark"
+  },
+  "cuban-pearl-necklace-18k-gold-0067-1.webp": {
+   "w": 1200,
+   "h": 1071,
+   "tone": "dark"
+  },
+  "curb-cuban-chain-0042-1.webp": {
+   "w": 1200,
+   "h": 895,
+   "tone": "dark"
+  },
+  "curb-cuban-chain-0042-2.webp": {
+   "w": 1200,
+   "h": 901,
+   "tone": "dark"
+  },
+  "curb-cuban-chain-0057-1.webp": {
+   "w": 1089,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "curb-cuban-chain-0057-2.webp": {
+   "w": 1112,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "cz-stone-earring-0047-1.webp": {
+   "w": 1200,
+   "h": 932,
+   "tone": "dark"
+  },
+  "cz-stone-earring-0047-2.webp": {
+   "w": 1200,
+   "h": 908,
+   "tone": "dark"
+  },
+  "cz-tennis-bracelet-0153-1.webp": {
+   "w": 1200,
+   "h": 436,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-2-1.webp": {
+   "w": 1200,
+   "h": 470,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-2-2.webp": {
+   "w": 1200,
+   "h": 506,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-2-3.webp": {
+   "w": 1200,
+   "h": 468,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-2-4.webp": {
+   "w": 1200,
+   "h": 516,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-2-5.webp": {
+   "w": 1200,
+   "h": 464,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-2-6.webp": {
+   "w": 1200,
+   "h": 508,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-2.webp": {
+   "w": 1200,
+   "h": 530,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-3-1.webp": {
+   "w": 1200,
+   "h": 532,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-3-2.webp": {
+   "w": 1200,
+   "h": 452,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-3-3.webp": {
+   "w": 1200,
+   "h": 534,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-3-4.webp": {
+   "w": 1200,
+   "h": 456,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-3-5.webp": {
+   "w": 1200,
+   "h": 534,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-3-6.webp": {
+   "w": 1200,
+   "h": 452,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-3.webp": {
+   "w": 1200,
+   "h": 416,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-4-1.webp": {
+   "w": 1200,
+   "h": 448,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-4-2.webp": {
+   "w": 1200,
+   "h": 522,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-4-3.webp": {
+   "w": 1200,
+   "h": 450,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-4-4.webp": {
+   "w": 1200,
+   "h": 524,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-4-5.webp": {
+   "w": 1200,
+   "h": 448,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-4-6.webp": {
+   "w": 1200,
+   "h": 520,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-4.webp": {
+   "w": 1200,
+   "h": 526,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-5.webp": {
+   "w": 1200,
+   "h": 438,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-0153-6.webp": {
+   "w": 1200,
+   "h": 542,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-black-0152-1.webp": {
+   "w": 1200,
+   "h": 396,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-black-0152-2.webp": {
+   "w": 1200,
+   "h": 394,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-black-0152-3.webp": {
+   "w": 1200,
+   "h": 398,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-black-0163-1.webp": {
+   "w": 1200,
+   "h": 734,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-black-0163-2.webp": {
+   "w": 1200,
+   "h": 722,
+   "tone": "light"
+  },
+  "cz-tennis-bracelet-black-0163-3.webp": {
+   "w": 1200,
+   "h": 722,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-0153-1.webp": {
+   "w": 1200,
+   "h": 438,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-0153-2-1.webp": {
+   "w": 1200,
+   "h": 466,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-0153-2-2.webp": {
+   "w": 1200,
+   "h": 522,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-0153-2.webp": {
+   "w": 1200,
+   "h": 520,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-0153-3-1.webp": {
+   "w": 1200,
+   "h": 538,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-0153-3-2.webp": {
+   "w": 1200,
+   "h": 452,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-0153-4-1.webp": {
+   "w": 1200,
+   "h": 456,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-0153-4-2.webp": {
+   "w": 1200,
+   "h": 528,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-black-0001-1.webp": {
+   "w": 1077,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-black-0001-2-1.webp": {
+   "w": 1188,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-black-0001-2-2.webp": {
+   "w": 1186,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-black-0001-2-3.webp": {
+   "w": 1186,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-black-0001-2.webp": {
+   "w": 1075,
+   "h": 1200,
+   "tone": "light"
+  },
+  "cz-tennis-necklace-black-0001-3.webp": {
+   "w": 1081,
+   "h": 1200,
+   "tone": "light"
+  },
+  "dangle-earrings-0059-1.webp": {
+   "w": 992,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "dangle-earrings-0059-2.webp": {
+   "w": 916,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "dangle-earrings-0067-1.webp": {
+   "w": 952,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "dangle-earrings-0067-2.webp": {
+   "w": 940,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "dangle-earrings-0067-3.webp": {
+   "w": 978,
+   "h": 1200,
+   "tone": "light"
+  },
+  "dangle-earrings-0331-1.webp": {
+   "w": 1124,
+   "h": 1200,
+   "tone": "light"
+  },
+  "dangle-earrings-0331-2.webp": {
+   "w": 1116,
+   "h": 1200,
+   "tone": "light"
+  },
+  "dangle-earrings-0342-1.webp": {
+   "w": 802,
+   "h": 1200,
+   "tone": "light"
+  },
+  "dangle-earrings-0342-2.webp": {
+   "w": 846,
+   "h": 1200,
+   "tone": "light"
+  },
+  "dangle-earrings-0342-3.webp": {
+   "w": 966,
+   "h": 1200,
+   "tone": "light"
+  },
+  "dog-tag-pendant-necklace-silver-0273-1.webp": {
+   "w": 994,
+   "h": 1200,
+   "tone": "light"
+  },
+  "double-cable-anklet-with-beads-18k-gold-0015-1.webp": {
+   "w": 1148,
+   "h": 1200,
+   "tone": "light"
+  },
+  "double-cable-anklet-with-color-cz-0022-1.webp": {
+   "w": 1142,
+   "h": 1200,
+   "tone": "light"
+  },
+  "double-cable-anklet-with-color-cz-0022-2.webp": {
+   "w": 1128,
+   "h": 1200,
+   "tone": "light"
+  },
+  "double-edged-razor-blade-pendant-white-gold-0022-1.webp": {
+   "w": 1076,
+   "h": 1140,
+   "tone": "dark"
+  },
+  "dragon-ball-pendant-gold-0427-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "light"
+  },
+  "ear-clip-0005-1.webp": {
+   "w": 1200,
+   "h": 846,
+   "tone": "light"
+  },
+  "ear-clip-0005-2.webp": {
+   "w": 1200,
+   "h": 822,
+   "tone": "dark"
+  },
+  "ear-clip-white-gold-0001-1.webp": {
+   "w": 1200,
+   "h": 942,
+   "tone": "light"
+  },
+  "ear-clip-white-gold-0003-1.webp": {
+   "w": 1200,
+   "h": 930,
+   "tone": "light"
+  },
+  "ear-clip-white-gold-0006-1.webp": {
+   "w": 1200,
+   "h": 774,
+   "tone": "light"
+  },
+  "earrings-channel-setting-0340-1.webp": {
+   "w": 1200,
+   "h": 788,
+   "tone": "light"
+  },
+  "earrings-channel-setting-0340-2.webp": {
+   "w": 1200,
+   "h": 796,
+   "tone": "light"
+  },
+  "earrings-princess-cut-cz-stone-0341-1.webp": {
+   "w": 1200,
+   "h": 792,
+   "tone": "light"
+  },
+  "earrings-princess-cut-cz-stone-0341-2.webp": {
+   "w": 1200,
+   "h": 784,
+   "tone": "light"
+  },
+  "emerald-cuban-bracelet-0099-1.webp": {
+   "w": 1200,
+   "h": 1008,
+   "tone": "dark"
+  },
+  "emerald-cuban-bracelet-0099-2.webp": {
+   "w": 1200,
+   "h": 902,
+   "tone": "dark"
+  },
+  "emerald-cz-stone-earring-white-gold-0129-1.webp": {
+   "w": 1200,
+   "h": 684,
+   "tone": "dark"
+  },
+  "figaro-anklet-white-gold-0005-1.webp": {
+   "w": 1052,
+   "h": 1100,
+   "tone": "dark"
+  },
+  "figaro-bracelet-0086-1.webp": {
+   "w": 1200,
+   "h": 838,
+   "tone": "light"
+  },
+  "figaro-bracelet-0086-2.webp": {
+   "w": 1200,
+   "h": 855,
+   "tone": "light"
+  },
+  "figaro-necklace-0007-1.webp": {
+   "w": 1174,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "figaro-necklace-0007-2.webp": {
+   "w": 1120,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "figaro-necklace-0007-3.webp": {
+   "w": 1200,
+   "h": 1169,
+   "tone": "dark"
+  },
+  "figaro-necklace-0007-4.webp": {
+   "w": 1174,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "flower-cluster-moissanite-stud-earrings-white-gold-0336-1.webp": {
+   "w": 1200,
+   "h": 650,
+   "tone": "light"
+  },
+  "four-leaf-clover-black-onyx-bracelet-0338-1.webp": {
+   "w": 1200,
+   "h": 1181,
+   "tone": "light"
+  },
+  "four-leaf-clover-black-onyx-bracelet-0338-2.webp": {
+   "w": 1200,
+   "h": 1114,
+   "tone": "light"
+  },
+  "four-leaf-clover-black-onyx-bracelet-white-gold-0339-1.webp": {
+   "w": 1200,
+   "h": 1104,
+   "tone": "light"
+  },
+  "four-leaf-clover-malachite-bracelet-0338-1.webp": {
+   "w": 1200,
+   "h": 1122,
+   "tone": "light"
+  },
+  "four-leaf-clover-malachite-bracelet-0338-2.webp": {
+   "w": 1200,
+   "h": 1177,
+   "tone": "light"
+  },
+  "four-leaf-clover-malachite-bracelet-18k-gold-0339-1.webp": {
+   "w": 1200,
+   "h": 1179,
+   "tone": "light"
+  },
+  "four-leaf-clover-white-shell-bracelet-0338-1.webp": {
+   "w": 1200,
+   "h": 1133,
+   "tone": "light"
+  },
+  "four-leaf-clover-white-shell-bracelet-0338-2.webp": {
+   "w": 1200,
+   "h": 1114,
+   "tone": "light"
+  },
+  "four-leaf-clover-white-shell-bracelet-18k-gold-0339-1.webp": {
+   "w": 1200,
+   "h": 1126,
+   "tone": "light"
+  },
+  "fresh-water-pearl-bracelet-0144-1.webp": {
+   "w": 1200,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "fresh-water-pearl-bracelet-0144-2.webp": {
+   "w": 1200,
+   "h": 1200,
+   "tone": "light"
+  },
+  "fresh-water-pearls-14k-gold-0308-1.webp": {
+   "w": 1100,
+   "h": 1200,
+   "tone": "light"
+  },
+  "full-iced-out-moissanite-ring-white-gold-0204-1.webp": {
+   "w": 1032,
+   "h": 1200,
+   "tone": "light"
+  },
+  "full-iced-out-moissanite-ring-white-gold-0205-1.webp": {
+   "w": 993,
+   "h": 1200,
+   "tone": "light"
+  },
+  "full-iced-out-moissanite-ring-white-gold-0206-1.webp": {
+   "w": 1069,
+   "h": 1200,
+   "tone": "light"
+  },
+  "full-iced-out-moissanite-ring-white-gold-0207-1.webp": {
+   "w": 1046,
+   "h": 1200,
+   "tone": "light"
+  },
+  "full-iced-out-moissanite-ring-white-gold-0208-1.webp": {
+   "w": 973,
+   "h": 1200,
+   "tone": "light"
+  },
+  "full-iced-out-moissanite-ring-white-gold-0209-1.webp": {
+   "w": 1041,
+   "h": 1200,
+   "tone": "light"
+  },
+  "green-holding-the-dollar-pendant-14k-gold-0006-1.webp": {
+   "w": 1076,
+   "h": 1144,
+   "tone": "dark"
+  },
+  "hawaiian-men-s-ring-0117-1.webp": {
+   "w": 1052,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hawaiian-men-s-ring-0117-2.webp": {
+   "w": 1052,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hawaiian-style-hoop-earring-0299-1.webp": {
+   "w": 1200,
+   "h": 996,
+   "tone": "dark"
+  },
+  "hawaiian-style-hoop-earring-0299-2.webp": {
+   "w": 1200,
+   "h": 1196,
+   "tone": "light"
+  },
+  "hawaiian-style-hoop-earring-0299-3.webp": {
+   "w": 1126,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hawaiian-style-hoop-earring-0343-1.webp": {
+   "w": 1174,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hawaiian-style-hoop-earring-0343-2.webp": {
+   "w": 1194,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hawaiian-style-hoop-earring-0343-3.webp": {
+   "w": 1200,
+   "h": 1098,
+   "tone": "dark"
+  },
+  "hawaiian-women-s-ring-0116-1.webp": {
+   "w": 680,
+   "h": 752,
+   "tone": "light"
+  },
+  "hawaiian-women-s-ring-0116-2.webp": {
+   "w": 820,
+   "h": 916,
+   "tone": "light"
+  },
+  "hawaiian-women-s-ring-0116-3.webp": {
+   "w": 844,
+   "h": 900,
+   "tone": "light"
+  },
+  "heart-flower-necklace-0467-1.webp": {
+   "w": 736,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-flower-necklace-0467-2.webp": {
+   "w": 736,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-flower-necklace-0467-3.webp": {
+   "w": 744,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-moissanite-necklace-white-gold-0445-1.webp": {
+   "w": 734,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-moissanite-necklace-white-gold-0446-1.webp": {
+   "w": 726,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-moissanite-necklace-white-gold-0447-1.webp": {
+   "w": 750,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-moissanite-necklace-white-gold-0448-1.webp": {
+   "w": 756,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-moissanite-necklace-white-gold-0449-1.webp": {
+   "w": 686,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-pendant-0435-1.webp": {
+   "w": 942,
+   "h": 1200,
+   "tone": "light"
+  },
+  "heart-pendant-0435-2.webp": {
+   "w": 924,
+   "h": 1200,
+   "tone": "light"
+  },
+  "herringbone-anklet-0334-1.webp": {
+   "w": 1200,
+   "h": 1161,
+   "tone": "dark"
+  },
+  "hollow-cross-necklace-with-chain-steel-0206-1.webp": {
+   "w": 1200,
+   "h": 1132,
+   "tone": "dark"
+  },
+  "hoop-cross-earrings-14k-gold-0027-1.webp": {
+   "w": 998,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earring-0254-1.webp": {
+   "w": 1200,
+   "h": 864,
+   "tone": "light"
+  },
+  "hoop-earring-0254-2.webp": {
+   "w": 1200,
+   "h": 854,
+   "tone": "light"
+  },
+  "hoop-earring-0260-1.webp": {
+   "w": 1156,
+   "h": 844,
+   "tone": "light"
+  },
+  "hoop-earring-0260-2.webp": {
+   "w": 1196,
+   "h": 892,
+   "tone": "light"
+  },
+  "hoop-earring-0287-1.webp": {
+   "w": 1128,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earring-0287-2-1.webp": {
+   "w": 1132,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earring-0287-2-2.webp": {
+   "w": 1118,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earring-0287-2.webp": {
+   "w": 1134,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earring-14k-gold-0253-1.webp": {
+   "w": 1200,
+   "h": 868,
+   "tone": "light"
+  },
+  "hoop-earring-14k-gold-0263-1.webp": {
+   "w": 1200,
+   "h": 870,
+   "tone": "light"
+  },
+  "hoop-earring-14k-gold-0264-1.webp": {
+   "w": 1200,
+   "h": 908,
+   "tone": "light"
+  },
+  "hoop-earring-white-gold-0265-1.webp": {
+   "w": 1200,
+   "h": 858,
+   "tone": "light"
+  },
+  "hoop-earrings-0005-1.webp": {
+   "w": 1200,
+   "h": 1012,
+   "tone": "light"
+  },
+  "hoop-earrings-0005-2-1.webp": {
+   "w": 1200,
+   "h": 1045,
+   "tone": "light"
+  },
+  "hoop-earrings-0005-2-2.webp": {
+   "w": 1200,
+   "h": 1055,
+   "tone": "light"
+  },
+  "hoop-earrings-0005-2-3.webp": {
+   "w": 1200,
+   "h": 1068,
+   "tone": "light"
+  },
+  "hoop-earrings-0005-2.webp": {
+   "w": 1200,
+   "h": 1004,
+   "tone": "light"
+  },
+  "hoop-earrings-0005-3.webp": {
+   "w": 1200,
+   "h": 1063,
+   "tone": "light"
+  },
+  "hoop-earrings-0172-1.webp": {
+   "w": 1200,
+   "h": 820,
+   "tone": "light"
+  },
+  "hoop-earrings-0172-2.webp": {
+   "w": 1200,
+   "h": 822,
+   "tone": "light"
+  },
+  "hoop-earrings-0173-1.webp": {
+   "w": 1200,
+   "h": 812,
+   "tone": "light"
+  },
+  "hoop-earrings-0173-2.webp": {
+   "w": 1200,
+   "h": 812,
+   "tone": "light"
+  },
+  "hoop-earrings-0261-1.webp": {
+   "w": 1156,
+   "h": 816,
+   "tone": "light"
+  },
+  "hoop-earrings-0261-2.webp": {
+   "w": 1140,
+   "h": 848,
+   "tone": "light"
+  },
+  "hoop-earrings-0263-1.webp": {
+   "w": 1200,
+   "h": 900,
+   "tone": "light"
+  },
+  "hoop-earrings-0263-2.webp": {
+   "w": 1200,
+   "h": 892,
+   "tone": "light"
+  },
+  "hoop-earrings-0289-1.webp": {
+   "w": 1200,
+   "h": 1146,
+   "tone": "dark"
+  },
+  "hoop-earrings-0289-2.webp": {
+   "w": 1200,
+   "h": 1186,
+   "tone": "light"
+  },
+  "hoop-earrings-0296-1.webp": {
+   "w": 1194,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earrings-0296-2.webp": {
+   "w": 1174,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earrings-0329-1.webp": {
+   "w": 1200,
+   "h": 952,
+   "tone": "light"
+  },
+  "hoop-earrings-0329-2.webp": {
+   "w": 1200,
+   "h": 952,
+   "tone": "light"
+  },
+  "hoop-earrings-0344-1.webp": {
+   "w": 1025,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earrings-0344-2.webp": {
+   "w": 1014,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earrings-0390-1.webp": {
+   "w": 1200,
+   "h": 904,
+   "tone": "light"
+  },
+  "hoop-earrings-0390-2.webp": {
+   "w": 1200,
+   "h": 904,
+   "tone": "light"
+  },
+  "hoop-earrings-0391-1.webp": {
+   "w": 1200,
+   "h": 922,
+   "tone": "light"
+  },
+  "hoop-earrings-0391-2.webp": {
+   "w": 1200,
+   "h": 926,
+   "tone": "light"
+  },
+  "hoop-earrings-0392-1.webp": {
+   "w": 1200,
+   "h": 878,
+   "tone": "light"
+  },
+  "hoop-earrings-0392-2.webp": {
+   "w": 1200,
+   "h": 880,
+   "tone": "light"
+  },
+  "hoop-earrings-0393-1.webp": {
+   "w": 1200,
+   "h": 916,
+   "tone": "light"
+  },
+  "hoop-earrings-0393-2.webp": {
+   "w": 1200,
+   "h": 914,
+   "tone": "light"
+  },
+  "hoop-earrings-0394-1.webp": {
+   "w": 1200,
+   "h": 884,
+   "tone": "light"
+  },
+  "hoop-earrings-0394-2.webp": {
+   "w": 1200,
+   "h": 878,
+   "tone": "light"
+  },
+  "hoop-earrings-0395-1.webp": {
+   "w": 1200,
+   "h": 904,
+   "tone": "light"
+  },
+  "hoop-earrings-0395-2.webp": {
+   "w": 1200,
+   "h": 906,
+   "tone": "light"
+  },
+  "hoop-earrings-0396-1.webp": {
+   "w": 1200,
+   "h": 896,
+   "tone": "light"
+  },
+  "hoop-earrings-0396-2.webp": {
+   "w": 1200,
+   "h": 984,
+   "tone": "light"
+  },
+  "hoop-earrings-0397-1.webp": {
+   "w": 1200,
+   "h": 908,
+   "tone": "light"
+  },
+  "hoop-earrings-0397-2.webp": {
+   "w": 1200,
+   "h": 912,
+   "tone": "light"
+  },
+  "hoop-earrings-0398-1.webp": {
+   "w": 1200,
+   "h": 904,
+   "tone": "light"
+  },
+  "hoop-earrings-0398-2.webp": {
+   "w": 1200,
+   "h": 906,
+   "tone": "light"
+  },
+  "hoop-earrings-0399-1.webp": {
+   "w": 1200,
+   "h": 864,
+   "tone": "light"
+  },
+  "hoop-earrings-0399-2.webp": {
+   "w": 1200,
+   "h": 862,
+   "tone": "light"
+  },
+  "hoop-earrings-0400-1.webp": {
+   "w": 1200,
+   "h": 954,
+   "tone": "light"
+  },
+  "hoop-earrings-0400-2.webp": {
+   "w": 1200,
+   "h": 950,
+   "tone": "light"
+  },
+  "hoop-earrings-0401-1.webp": {
+   "w": 1200,
+   "h": 998,
+   "tone": "light"
+  },
+  "hoop-earrings-0401-2.webp": {
+   "w": 1200,
+   "h": 958,
+   "tone": "light"
+  },
+  "hoop-earrings-0407-1.webp": {
+   "w": 1172,
+   "h": 804,
+   "tone": "light"
+  },
+  "hoop-earrings-0407-2.webp": {
+   "w": 1136,
+   "h": 832,
+   "tone": "light"
+  },
+  "hoop-earrings-0408-1.webp": {
+   "w": 1024,
+   "h": 884,
+   "tone": "light"
+  },
+  "hoop-earrings-0408-2.webp": {
+   "w": 1040,
+   "h": 848,
+   "tone": "light"
+  },
+  "hoop-earrings-14k-gold-0328-1.webp": {
+   "w": 1200,
+   "h": 940,
+   "tone": "dark"
+  },
+  "hoop-earrings-black-0413-1.webp": {
+   "w": 1200,
+   "h": 1056,
+   "tone": "light"
+  },
+  "hoop-earrings-black-0414-1.webp": {
+   "w": 1200,
+   "h": 1030,
+   "tone": "light"
+  },
+  "hoop-earrings-black-0415-1.webp": {
+   "w": 1200,
+   "h": 1078,
+   "tone": "light"
+  },
+  "hoop-earrings-rose-gold-0289-1.webp": {
+   "w": 1200,
+   "h": 1180,
+   "tone": "light"
+  },
+  "hoop-earrings-rose-gold-0296-1.webp": {
+   "w": 1140,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earrings-rose-gold-0344-1.webp": {
+   "w": 1008,
+   "h": 1200,
+   "tone": "light"
+  },
+  "hoop-earrings-white-gold-0402-1.webp": {
+   "w": 1200,
+   "h": 932,
+   "tone": "light"
+  },
+  "hoop-earrings-white-gold-0403-1.webp": {
+   "w": 1200,
+   "h": 912,
+   "tone": "light"
+  },
+  "hoop-earrings-white-gold-0405-1.webp": {
+   "w": 1200,
+   "h": 996,
+   "tone": "light"
+  },
+  "hoop-earrings-white-gold-0406-1.webp": {
+   "w": 1200,
+   "h": 984,
+   "tone": "light"
+  },
+  "hoop-earrings-white-gold-0410-1.webp": {
+   "w": 1200,
+   "h": 956,
+   "tone": "light"
+  },
+  "hoop-earrings-white-gold-0411-1.webp": {
+   "w": 1200,
+   "h": 1004,
+   "tone": "light"
+  },
   "hoop-earrings-white-gold-0412-1.webp": {
-   "w": 780,
-   "h": 632,
+   "w": 1200,
+   "h": 972,
    "tone": "light"
   },
   "hoop-earrings-white-gold-0416-1.webp": {
-   "w": 784,
-   "h": 665,
+   "w": 1200,
+   "h": 1018,
    "tone": "light"
   },
   "hoop-earrings-white-gold-0417-1.webp": {
-   "w": 786,
-   "h": 674,
+   "w": 1200,
+   "h": 1030,
    "tone": "light"
   },
   "hoop-earrings-white-gold-0418-1.webp": {
-   "w": 793,
-   "h": 679,
+   "w": 1200,
+   "h": 1028,
    "tone": "light"
   },
   "hoop-earrings-with-moissanite-0329-1.webp": {
-   "w": 409,
-   "h": 352,
+   "w": 1200,
+   "h": 1033,
    "tone": "light"
   },
   "hoop-earrings-with-moissanite-0329-2.webp": {
-   "w": 396,
-   "h": 343,
+   "w": 1200,
+   "h": 1039,
    "tone": "light"
   },
   "horseshoe-earrings-white-gold-0295-1.webp": {
-   "w": 341,
-   "h": 347,
+   "w": 1179,
+   "h": 1200,
    "tone": "light"
   },
   "ice-cream-pendant-0280-1.webp": {
-   "w": 126,
-   "h": 311,
+   "w": 486,
+   "h": 1200,
    "tone": "light"
   },
   "ice-cream-pendant-0280-2.webp": {
-   "w": 128,
-   "h": 288,
+   "w": 512,
+   "h": 1152,
    "tone": "light"
   },
   "iced-clasp-cuban-chain-round-0316-1.webp": {
-   "w": 429,
-   "h": 484,
+   "w": 1064,
+   "h": 1200,
    "tone": "light"
   },
   "iced-clasp-cuban-chain-round-0316-2.webp": {
-   "w": 430,
-   "h": 484,
+   "w": 1066,
+   "h": 1200,
    "tone": "light"
   },
   "iced-clasp-miami-cuban-bracelet-round-cut-0012-1.webp": {
-   "w": 420,
-   "h": 377,
+   "w": 1200,
+   "h": 1077,
    "tone": "dark"
   },
   "iced-clasp-miami-cuban-bracelet-round-cut-0012-2.webp": {
-   "w": 388,
-   "h": 382,
+   "w": 1200,
+   "h": 1181,
    "tone": "dark"
   },
   "iced-clasp-miami-cuban-chain-round-cut-0013-1.webp": {
-   "w": 436,
-   "h": 386,
+   "w": 1200,
+   "h": 1062,
    "tone": "dark"
   },
   "iced-clasp-miami-cuban-chain-round-cut-0013-2.webp": {
-   "w": 421,
-   "h": 415,
+   "w": 1200,
+   "h": 1183,
    "tone": "dark"
   },
   "iced-out-cuban-bracelet-0132-1.webp": {
-   "w": 474,
-   "h": 243,
+   "w": 1200,
+   "h": 615,
    "tone": "light"
   },
   "iced-out-cuban-bracelet-0132-2.webp": {
-   "w": 453,
-   "h": 226,
+   "w": 1200,
+   "h": 599,
    "tone": "light"
   },
   "iced-out-cuban-bracelet-0325-1.webp": {
-   "w": 444,
-   "h": 244,
+   "w": 1200,
+   "h": 659,
    "tone": "light"
   },
   "iced-out-cuban-bracelet-0325-2.webp": {
-   "w": 446,
-   "h": 246,
+   "w": 1200,
+   "h": 662,
    "tone": "light"
   },
   "iced-out-cuban-bracelet-0325-3.webp": {
-   "w": 456,
-   "h": 264,
+   "w": 1200,
+   "h": 695,
    "tone": "light"
   },
   "iced-out-cuban-bracelet-0325-4.webp": {
-   "w": 463,
-   "h": 269,
+   "w": 1200,
+   "h": 697,
    "tone": "light"
   },
   "iced-out-cuban-jewelry-bracelet-white-gold-0021-1.webp": {
-   "w": 276,
-   "h": 193,
+   "w": 1104,
+   "h": 772,
    "tone": "dark"
   },
   "iced-out-cuban-necklace-0325-1.webp": {
-   "w": 409,
-   "h": 412,
+   "w": 1191,
+   "h": 1200,
    "tone": "light"
   },
   "iced-out-cuban-necklace-0325-2.webp": {
-   "w": 391,
-   "h": 408,
+   "w": 1150,
+   "h": 1200,
    "tone": "light"
   },
   "iced-out-cuban-necklace-0325-3.webp": {
-   "w": 412,
-   "h": 428,
+   "w": 1155,
+   "h": 1200,
    "tone": "light"
   },
   "iced-out-cuban-necklace-0325-4.webp": {
-   "w": 424,
-   "h": 435,
+   "w": 1170,
+   "h": 1200,
    "tone": "light"
   },
   "iced-out-cuban-necklace-14k-gold-0280-1.webp": {
-   "w": 440,
-   "h": 385,
+   "w": 1200,
+   "h": 1050,
    "tone": "dark"
   },
   "iced-out-cuban-necklace-prong-cut-0328-1.webp": {
-   "w": 413,
-   "h": 424,
+   "w": 1169,
+   "h": 1200,
    "tone": "light"
   },
   "iced-out-cuban-necklace-prong-cut-0328-2.webp": {
-   "w": 403,
-   "h": 410,
+   "w": 1180,
+   "h": 1200,
    "tone": "light"
   },
   "iced-out-hip-hop-pendant-14k-gold-0055-1.webp": {
-   "w": 269,
-   "h": 281,
+   "w": 1076,
+   "h": 1124,
    "tone": "dark"
   },
   "infinity-love-heart-necklace-0470-1.webp": {
@@ -2722,2293 +2722,2293 @@
    "tone": "dark"
   },
   "interlocking-circles-pendant-necklace-silver-0275-1.webp": {
-   "w": 196,
-   "h": 358,
+   "w": 657,
+   "h": 1200,
    "tone": "light"
   },
   "interlocking-circles-pendant-necklace-silver-0308-1.webp": {
-   "w": 184,
-   "h": 344,
+   "w": 642,
+   "h": 1200,
    "tone": "light"
   },
   "interlocking-circles-pendant-necklace-silver-0310-1.webp": {
-   "w": 185,
-   "h": 350,
+   "w": 634,
+   "h": 1200,
    "tone": "light"
   },
   "interlocking-circles-pendant-necklace-silver-0311-1.webp": {
-   "w": 191,
-   "h": 353,
+   "w": 649,
+   "h": 1200,
    "tone": "light"
   },
   "iris-cross-pendant-0035-1.webp": {
-   "w": 230,
-   "h": 231,
+   "w": 920,
+   "h": 924,
    "tone": "dark"
   },
   "iris-cross-pendant-0035-2.webp": {
-   "w": 231,
-   "h": 233,
+   "w": 924,
+   "h": 932,
    "tone": "dark"
   },
   "jesus-cross-pendant-necklace-gold-0244-1.webp": {
-   "w": 240,
-   "h": 369,
+   "w": 780,
+   "h": 1200,
    "tone": "light"
   },
   "jesus-pendant-necklace-gold-0244-1.webp": {
-   "w": 233,
-   "h": 361,
+   "w": 775,
+   "h": 1200,
    "tone": "light"
   },
   "lantern-bracelet-18k-gold-0120-1.webp": {
-   "w": 602,
-   "h": 383,
+   "w": 1200,
+   "h": 764,
    "tone": "light"
   },
   "lantern-bracelet-18k-gold-0120-2.webp": {
-   "w": 714,
-   "h": 605,
+   "w": 1200,
+   "h": 1016,
    "tone": "dark"
   },
   "lantern-necklace-18k-gold-0017-1.webp": {
-   "w": 567,
-   "h": 488,
+   "w": 1200,
+   "h": 1033,
    "tone": "light"
   },
   "lantern-necklace-18k-gold-0017-2.webp": {
-   "w": 566,
-   "h": 577,
+   "w": 1177,
+   "h": 1200,
    "tone": "dark"
   },
   "leather-bracelet-black-0004-1.webp": {
-   "w": 278,
-   "h": 279,
+   "w": 1112,
+   "h": 1116,
    "tone": "dark"
   },
   "leverback-dangle-earrings-0337-1.webp": {
-   "w": 622,
-   "h": 779,
+   "w": 958,
+   "h": 1200,
    "tone": "light"
   },
   "leverback-dangle-earrings-0337-2.webp": {
-   "w": 675,
-   "h": 794,
+   "w": 1020,
+   "h": 1200,
    "tone": "light"
   },
   "leverback-dangle-earrings-0338-1.webp": {
-   "w": 655,
-   "h": 798,
+   "w": 984,
+   "h": 1200,
    "tone": "light"
   },
   "leverback-dangle-earrings-0338-2.webp": {
-   "w": 657,
-   "h": 803,
+   "w": 982,
+   "h": 1200,
    "tone": "light"
   },
   "lion-coin-pendant-necklace-gold-0244-1.webp": {
-   "w": 241,
-   "h": 353,
+   "w": 819,
+   "h": 1200,
    "tone": "light"
   },
   "lion-pendant-0244-1.webp": {
-   "w": 240,
-   "h": 388,
+   "w": 742,
+   "h": 1200,
    "tone": "light"
   },
   "lion-pendant-0244-2.webp": {
-   "w": 245,
-   "h": 366,
+   "w": 803,
+   "h": 1200,
    "tone": "light"
   },
   "luffy-pendant-14k-gold-0013-1.webp": {
-   "w": 264,
-   "h": 284,
+   "w": 1056,
+   "h": 1136,
    "tone": "dark"
   },
   "main-stone-moissanite-ring-white-gold-0195-1.webp": {
-   "w": 442,
-   "h": 254,
-   "tone": "light"
-  },
-  "main-stone-moissanite-ring-white-gold-0196-1.webp": {
-   "w": 437,
-   "h": 182,
-   "tone": "light"
-  },
-  "main-stone-moissanite-ring-white-gold-0196-2.webp": {
-   "w": 437,
-   "h": 193,
-   "tone": "light"
-  },
-  "main-stone-moissanite-ring-white-gold-0197-1.webp": {
-   "w": 451,
-   "h": 181,
-   "tone": "light"
-  },
-  "main-stone-moissanite-ring-white-gold-0197-2.webp": {
-   "w": 450,
-   "h": 199,
-   "tone": "light"
-  },
-  "maple-leaf-earring-0432-1.webp": {
-   "w": 432,
-   "h": 388,
-   "tone": "light"
-  },
-  "maple-leaf-earring-0432-2.webp": {
-   "w": 434,
-   "h": 392,
-   "tone": "light"
-  },
-  "maple-leaf-earring-0432-3.webp": {
-   "w": 443,
-   "h": 394,
-   "tone": "light"
-  },
-  "maple-leaf-pendant-0431-1.webp": {
-   "w": 302,
-   "h": 384,
-   "tone": "light"
-  },
-  "maple-leaf-pendant-0431-2.webp": {
-   "w": 306,
-   "h": 391,
-   "tone": "light"
-  },
-  "maple-leaf-pendant-0431-3.webp": {
-   "w": 306,
-   "h": 393,
-   "tone": "light"
-  },
-  "men-s-cross-pendant-0026-1.webp": {
-   "w": 230,
-   "h": 232,
-   "tone": "dark"
-  },
-  "men-s-cross-pendant-0026-2.webp": {
-   "w": 231,
-   "h": 231,
-   "tone": "dark"
-  },
-  "men-s-moissanite-ring-white-gold-0062-1.webp": {
-   "w": 409,
-   "h": 455,
-   "tone": "light"
-  },
-  "men-s-moissanite-ring-white-gold-0078-1.webp": {
-   "w": 369,
-   "h": 432,
-   "tone": "light"
-  },
-  "moissanite-band-ring-white-gold-0218-1.webp": {
-   "w": 463,
-   "h": 163,
-   "tone": "light"
-  },
-  "moissanite-band-ring-white-gold-0219-1.webp": {
-   "w": 469,
-   "h": 162,
-   "tone": "light"
-  },
-  "moissanite-cross-necklace-0460-1.webp": {
-   "w": 572,
-   "h": 887,
-   "tone": "light"
-  },
-  "moissanite-cross-necklace-0460-2.webp": {
-   "w": 588,
-   "h": 902,
-   "tone": "light"
-  },
-  "moissanite-cross-necklace-0462-1.webp": {
-   "w": 594,
-   "h": 970,
-   "tone": "light"
-  },
-  "moissanite-cross-necklace-0462-2.webp": {
-   "w": 554,
-   "h": 932,
-   "tone": "light"
-  },
-  "moissanite-cross-necklace-14k-gold-0461-1.webp": {
-   "w": 522,
-   "h": 937,
-   "tone": "light"
-  },
-  "moissanite-cross-necklace-silver-0453-1.webp": {
-   "w": 537,
-   "h": 679,
-   "tone": "light"
-  },
-  "moissanite-cross-necklace-silver-0454-1.webp": {
-   "w": 592,
+   "w": 1200,
    "h": 690,
    "tone": "light"
   },
-  "moissanite-cross-necklace-silver-0455-1.webp": {
-   "w": 596,
-   "h": 697,
+  "main-stone-moissanite-ring-white-gold-0196-1.webp": {
+   "w": 1200,
+   "h": 500,
    "tone": "light"
   },
-  "moissanite-cross-necklace-silver-0456-1.webp": {
-   "w": 594,
-   "h": 706,
+  "main-stone-moissanite-ring-white-gold-0196-2.webp": {
+   "w": 1200,
+   "h": 530,
    "tone": "light"
   },
-  "moissanite-cross-necklace-silver-0457-1.webp": {
-   "w": 587,
-   "h": 703,
+  "main-stone-moissanite-ring-white-gold-0197-1.webp": {
+   "w": 1200,
+   "h": 482,
    "tone": "light"
   },
-  "moissanite-cross-necklace-white-gold-0461-1.webp": {
-   "w": 544,
-   "h": 947,
+  "main-stone-moissanite-ring-white-gold-0197-2.webp": {
+   "w": 1200,
+   "h": 531,
    "tone": "light"
   },
-  "moissanite-cross-only-pendant-0350-1.webp": {
-   "w": 370,
-   "h": 659,
+  "maple-leaf-earring-0432-1.webp": {
+   "w": 1200,
+   "h": 1078,
    "tone": "light"
   },
-  "moissanite-cross-only-pendant-0350-2.webp": {
-   "w": 346,
-   "h": 648,
+  "maple-leaf-earring-0432-2.webp": {
+   "w": 1200,
+   "h": 1084,
    "tone": "light"
   },
-  "moissanite-cross-pendant-14k-gold-0453-1.webp": {
-   "w": 582,
-   "h": 702,
+  "maple-leaf-earring-0432-3.webp": {
+   "w": 1200,
+   "h": 1067,
    "tone": "light"
   },
-  "moissanite-cross-pendant-14k-gold-0454-1.webp": {
-   "w": 616,
-   "h": 702,
+  "maple-leaf-pendant-0431-1.webp": {
+   "w": 944,
+   "h": 1200,
    "tone": "light"
   },
-  "moissanite-cross-pendant-14k-gold-0456-1.webp": {
-   "w": 610,
-   "h": 702,
+  "maple-leaf-pendant-0431-2.webp": {
+   "w": 939,
+   "h": 1200,
    "tone": "light"
   },
-  "moissanite-cross-pendant-14k-gold-0457-1.webp": {
-   "w": 608,
-   "h": 702,
+  "maple-leaf-pendant-0431-3.webp": {
+   "w": 934,
+   "h": 1200,
    "tone": "light"
   },
-  "moissanite-cross-pendant-white-gold-0477-1.webp": {
-   "w": 436,
-   "h": 702,
-   "tone": "light"
-  },
-  "moissanite-cross-pendant-white-gold-0478-1.webp": {
-   "w": 436,
-   "h": 702,
-   "tone": "light"
-  },
-  "moissanite-cross-pendant-white-gold-0479-1.webp": {
-   "w": 434,
-   "h": 702,
-   "tone": "light"
-  },
-  "moissanite-cross-pendant-white-gold-0480-1.webp": {
-   "w": 466,
-   "h": 702,
-   "tone": "light"
-  },
-  "moissanite-cross-pendant-white-gold-0481-1.webp": {
-   "w": 473,
-   "h": 782,
-   "tone": "light"
-  },
-  "moissanite-cross-pendant-white-gold-0482-1.webp": {
-   "w": 474,
-   "h": 782,
-   "tone": "light"
-  },
-  "moissanite-cuban-bracelet-white-gold-0119-1.webp": {
-   "w": 371,
-   "h": 291,
-   "tone": "light"
-  },
-  "moissanite-cuban-bracelet-white-gold-0119-2.webp": {
-   "w": 325,
-   "h": 292,
+  "men-s-cross-pendant-0026-1.webp": {
+   "w": 920,
+   "h": 928,
    "tone": "dark"
   },
-  "moissanite-cuban-bracelet-white-gold-0119-3.webp": {
-   "w": 411,
-   "h": 366,
-   "tone": "light"
-  },
-  "moissanite-cuban-bracelet-white-gold-0119-4.webp": {
-   "w": 297,
-   "h": 269,
+  "men-s-cross-pendant-0026-2.webp": {
+   "w": 924,
+   "h": 924,
    "tone": "dark"
   },
-  "moissanite-cuban-chain-white-gold-0260-1.webp": {
-   "w": 435,
-   "h": 430,
-   "tone": "dark"
-  },
-  "moissanite-cuban-chain-white-gold-0260-2.webp": {
-   "w": 450,
-   "h": 496,
-   "tone": "dark"
-  },
-  "moissanite-cuban-chain-white-gold-0260-3.webp": {
-   "w": 440,
-   "h": 442,
-   "tone": "dark"
-  },
-  "moissanite-cuban-chain-white-gold-0260-4.webp": {
-   "w": 459,
-   "h": 515,
-   "tone": "dark"
-  },
-  "moissanite-cuban-chain-white-gold-0260-5.webp": {
-   "w": 447,
-   "h": 453,
-   "tone": "dark"
-  },
-  "moissanite-earrings-0298-1.webp": {
-   "w": 396,
-   "h": 254,
+  "men-s-moissanite-ring-white-gold-0062-1.webp": {
+   "w": 1079,
+   "h": 1200,
    "tone": "light"
   },
-  "moissanite-earrings-0298-2.webp": {
-   "w": 406,
-   "h": 262,
+  "men-s-moissanite-ring-white-gold-0078-1.webp": {
+   "w": 1025,
+   "h": 1200,
    "tone": "light"
   },
-  "moissanite-earrings-0341-1.webp": {
-   "w": 445,
-   "h": 450,
-   "tone": "light"
-  },
-  "moissanite-earrings-0341-2.webp": {
-   "w": 506,
-   "h": 561,
-   "tone": "light"
-  },
-  "moissanite-earrings-0341-3.webp": {
-   "w": 633,
-   "h": 681,
-   "tone": "light"
-  },
-  "moissanite-earrings-0341-4.webp": {
-   "w": 499,
-   "h": 503,
-   "tone": "light"
-  },
-  "moissanite-earrings-0341-5.webp": {
-   "w": 530,
-   "h": 581,
-   "tone": "light"
-  },
-  "moissanite-earrings-0341-6.webp": {
-   "w": 631,
-   "h": 672,
-   "tone": "light"
-  },
-  "moissanite-earrings-0343-1.webp": {
-   "w": 640,
-   "h": 606,
-   "tone": "light"
-  },
-  "moissanite-earrings-0343-2.webp": {
-   "w": 638,
-   "h": 594,
-   "tone": "light"
-  },
-  "moissanite-earrings-0344-1.webp": {
-   "w": 774,
-   "h": 631,
-   "tone": "light"
-  },
-  "moissanite-earrings-0344-2.webp": {
-   "w": 710,
-   "h": 625,
-   "tone": "light"
-  },
-  "moissanite-earrings-0346-1.webp": {
-   "w": 703,
-   "h": 636,
-   "tone": "light"
-  },
-  "moissanite-earrings-0346-2.webp": {
-   "w": 678,
-   "h": 616,
-   "tone": "light"
-  },
-  "moissanite-earrings-0349-1.webp": {
-   "w": 492,
-   "h": 615,
-   "tone": "light"
-  },
-  "moissanite-earrings-0349-2.webp": {
-   "w": 512,
-   "h": 681,
-   "tone": "light"
-  },
-  "moissanite-earrings-0349-3.webp": {
-   "w": 501,
-   "h": 702,
-   "tone": "light"
-  },
-  "moissanite-earrings-0349-4.webp": {
-   "w": 491,
-   "h": 611,
-   "tone": "light"
-  },
-  "moissanite-earrings-0349-5.webp": {
-   "w": 498,
-   "h": 672,
-   "tone": "light"
-  },
-  "moissanite-earrings-0349-6.webp": {
-   "w": 722,
-   "h": 702,
-   "tone": "light"
-  },
-  "moissanite-earrings-white-gold-0302-1.webp": {
-   "w": 410,
-   "h": 247,
-   "tone": "light"
-  },
-  "moissanite-earrings-white-gold-0321-1.webp": {
-   "w": 311,
-   "h": 155,
-   "tone": "light"
-  },
-  "moissanite-earrings-white-gold-0322-1.webp": {
-   "w": 339,
-   "h": 182,
-   "tone": "light"
-  },
-  "moissanite-earrings-white-gold-0323-1.webp": {
-   "w": 289,
-   "h": 199,
-   "tone": "light"
-  },
-  "moissanite-earrings-white-gold-0324-1.webp": {
-   "w": 322,
-   "h": 174,
-   "tone": "light"
-  },
-  "moissanite-earrings-white-gold-0325-1.webp": {
-   "w": 310,
-   "h": 218,
-   "tone": "light"
-  },
-  "moissanite-earrings-white-gold-0326-1.webp": {
-   "w": 297,
-   "h": 208,
-   "tone": "light"
-  },
-  "moissanite-hoop-earrings-0200-1.webp": {
-   "w": 675,
-   "h": 577,
-   "tone": "light"
-  },
-  "moissanite-hoop-earrings-0200-2.webp": {
-   "w": 668,
-   "h": 556,
-   "tone": "light"
-  },
-  "moissanite-hoop-earrings-0330-1.webp": {
-   "w": 402,
-   "h": 445,
-   "tone": "light"
-  },
-  "moissanite-hoop-earrings-0330-2.webp": {
-   "w": 573,
-   "h": 678,
-   "tone": "light"
-  },
-  "moissanite-necklace-0452-1.webp": {
-   "w": 766,
-   "h": 595,
-   "tone": "light"
-  },
-  "moissanite-necklace-0452-2.webp": {
-   "w": 766,
-   "h": 598,
-   "tone": "light"
-  },
-  "moissanite-necklace-0465-1.webp": {
-   "w": 750,
-   "h": 675,
-   "tone": "light"
-  },
-  "moissanite-necklace-0465-2.webp": {
-   "w": 766,
-   "h": 610,
-   "tone": "light"
-  },
-  "moissanite-necklace-0466-1.webp": {
-   "w": 766,
-   "h": 646,
-   "tone": "light"
-  },
-  "moissanite-necklace-0466-2.webp": {
-   "w": 766,
-   "h": 603,
-   "tone": "light"
-  },
-  "moissanite-necklace-white-gold-0299-1.webp": {
-   "w": 572,
-   "h": 692,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0389-1.webp": {
-   "w": 338,
-   "h": 684,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0390-1.webp": {
-   "w": 392,
-   "h": 729,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0393-1.webp": {
-   "w": 378,
-   "h": 673,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0395-1.webp": {
-   "w": 344,
-   "h": 676,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0409-1.webp": {
-   "w": 325,
-   "h": 676,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0410-1.webp": {
-   "w": 312,
-   "h": 694,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0411-1.webp": {
-   "w": 337,
-   "h": 697,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0412-1.webp": {
-   "w": 300,
-   "h": 698,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0415-1.webp": {
-   "w": 312,
-   "h": 699,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0416-1.webp": {
-   "w": 297,
-   "h": 711,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0422-1.webp": {
-   "w": 316,
-   "h": 830,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0423-1.webp": {
-   "w": 367,
-   "h": 800,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0424-1.webp": {
-   "w": 298,
-   "h": 825,
-   "tone": "light"
-  },
-  "moissanite-pendant-necklace-white-gold-0425-1.webp": {
-   "w": 319,
-   "h": 805,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0053-1.webp": {
-   "w": 297,
-   "h": 426,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0190-1.webp": {
-   "w": 270,
-   "h": 404,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0191-1.webp": {
-   "w": 310,
+  "moissanite-band-ring-white-gold-0218-1.webp": {
+   "w": 1200,
    "h": 422,
    "tone": "light"
   },
-  "moissanite-ring-white-gold-0192-1.webp": {
-   "w": 311,
-   "h": 394,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0193-1.webp": {
-   "w": 317,
-   "h": 422,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0194-1.webp": {
-   "w": 359,
-   "h": 428,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0195-1.webp": {
-   "w": 343,
-   "h": 419,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0196-1.webp": {
-   "w": 350,
-   "h": 407,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0197-1.webp": {
-   "w": 347,
+  "moissanite-band-ring-white-gold-0219-1.webp": {
+   "w": 1200,
    "h": 414,
    "tone": "light"
   },
-  "moissanite-ring-white-gold-0198-1.webp": {
-   "w": 391,
-   "h": 318,
+  "moissanite-cross-necklace-0460-1.webp": {
+   "w": 774,
+   "h": 1200,
    "tone": "light"
   },
-  "moissanite-ring-white-gold-0199-1.webp": {
-   "w": 437,
-   "h": 401,
+  "moissanite-cross-necklace-0460-2.webp": {
+   "w": 782,
+   "h": 1200,
    "tone": "light"
   },
-  "moissanite-ring-white-gold-0200-1.webp": {
-   "w": 328,
-   "h": 388,
+  "moissanite-cross-necklace-0462-1.webp": {
+   "w": 734,
+   "h": 1200,
    "tone": "light"
   },
-  "moissanite-ring-white-gold-0201-1.webp": {
-   "w": 430,
-   "h": 440,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0202-1.webp": {
-   "w": 371,
-   "h": 471,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0203-1.webp": {
-   "w": 351,
-   "h": 422,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0210-1.webp": {
-   "w": 449,
-   "h": 277,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0210-2.webp": {
-   "w": 417,
-   "h": 274,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0210-3.webp": {
-   "w": 448,
-   "h": 296,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0215-1.webp": {
-   "w": 445,
-   "h": 279,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0215-2.webp": {
-   "w": 437,
-   "h": 127,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0216-1.webp": {
-   "w": 440,
-   "h": 119,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0217-1.webp": {
-   "w": 441,
-   "h": 157,
-   "tone": "light"
-  },
-  "moissanite-ring-white-gold-0239-1.webp": {
-   "w": 340,
-   "h": 559,
-   "tone": "light"
-  },
-  "moissanite-tennis-bracelet-0092-1.webp": {
-   "w": 425,
-   "h": 390,
-   "tone": "dark"
-  },
-  "moissanite-tennis-bracelet-0092-2.webp": {
-   "w": 442,
-   "h": 173,
-   "tone": "light"
-  },
-  "moissanite-tennis-bracelet-0092-3.webp": {
-   "w": 433,
-   "h": 396,
-   "tone": "dark"
-  },
-  "moissanite-tennis-bracelet-0092-4.webp": {
-   "w": 436,
-   "h": 173,
-   "tone": "light"
-  },
-  "moissanite-tennis-bracelet-0092-5.webp": {
-   "w": 444,
-   "h": 393,
-   "tone": "dark"
-  },
-  "moissanite-tennis-bracelet-0092-6.webp": {
-   "w": 449,
-   "h": 182,
-   "tone": "light"
-  },
-  "moissanite-tennis-bracelet-0092-7.webp": {
-   "w": 442,
-   "h": 390,
-   "tone": "dark"
-  },
-  "moissanite-tennis-bracelet-0092-8.webp": {
-   "w": 797,
-   "h": 343,
-   "tone": "light"
-  },
-  "moissanite-tennis-necklace-0214-1.webp": {
-   "w": 292,
-   "h": 287,
-   "tone": "dark"
-  },
-  "moissanite-tennis-necklace-0214-2.webp": {
-   "w": 329,
-   "h": 317,
-   "tone": "light"
-  },
-  "moissanite-tennis-necklace-0214-3.webp": {
-   "w": 296,
-   "h": 176,
-   "tone": "dark"
-  },
-  "moissanite-tennis-necklace-0214-4.webp": {
-   "w": 348,
-   "h": 335,
-   "tone": "light"
-  },
-  "moissanite-tennis-necklace-0214-5.webp": {
-   "w": 292,
-   "h": 286,
-   "tone": "dark"
-  },
-  "moissanite-tennis-necklace-0214-6.webp": {
-   "w": 299,
-   "h": 345,
-   "tone": "light"
-  },
-  "moissanite-tennis-necklace-0214-7.webp": {
-   "w": 287,
-   "h": 287,
-   "tone": "dark"
-  },
-  "moissanite-tennis-necklace-0214-8.webp": {
-   "w": 748,
-   "h": 821,
-   "tone": "dark"
-  },
-  "monster-pendant-gold-0426-1.webp": {
-   "w": 312,
-   "h": 381,
-   "tone": "light"
-  },
-  "multicolored-ape-pendant-14k-gold-0016-1.webp": {
-   "w": 268,
-   "h": 284,
-   "tone": "dark"
-  },
-  "nb-pendant-silver-0434-1.webp": {
-   "w": 405,
-   "h": 397,
-   "tone": "light"
-  },
-  "nft-cypherpunk-bad-man-enamel-pendant-white-gold-0229-1.webp": {
-   "w": 396,
-   "h": 384,
-   "tone": "dark"
-  },
-  "nft-cypherpunk-hip-hop-young-men-pendant-gold-0226-1.webp": {
-   "w": 394,
-   "h": 371,
-   "tone": "dark"
-  },
-  "nft-cypherpunk-trend-men-pendant-white-gold-0225-1.webp": {
-   "w": 381,
-   "h": 375,
-   "tone": "dark"
-  },
-  "nft-pendant-silver-0230-1.webp": {
-   "w": 445,
-   "h": 404,
-   "tone": "dark"
-  },
-  "nft-pendant-silver-0232-1.webp": {
-   "w": 457,
-   "h": 405,
-   "tone": "dark"
-  },
-  "nft-pendant-silver-0233-1.webp": {
-   "w": 466,
-   "h": 391,
-   "tone": "dark"
-  },
-  "nft-pendant-white-gold-0227-1.webp": {
-   "w": 392,
-   "h": 381,
-   "tone": "dark"
-  },
-  "nft-pendant-white-gold-0228-1.webp": {
-   "w": 392,
-   "h": 384,
-   "tone": "dark"
-  },
-  "nft-pendant-white-gold-0231-1.webp": {
-   "w": 442,
-   "h": 390,
-   "tone": "dark"
-  },
-  "nft-pendant-white-gold-0234-1.webp": {
-   "w": 468,
-   "h": 408,
-   "tone": "dark"
-  },
-  "oval-cut-moissanite-ring-white-gold-0191-1.webp": {
-   "w": 436,
-   "h": 301,
-   "tone": "light"
-  },
-  "oval-cut-moissanite-ring-white-gold-0211-1.webp": {
-   "w": 443,
-   "h": 319,
-   "tone": "light"
-  },
-  "oval-pearl-necklace-white-gold-0414-1.webp": {
-   "w": 132,
-   "h": 344,
-   "tone": "light"
-  },
-  "patrick-star-pendant-gold-0428-1.webp": {
-   "w": 239,
-   "h": 384,
-   "tone": "light"
-  },
-  "pearl-chain-with-opal-silver-0081-1.webp": {
-   "w": 458,
-   "h": 397,
-   "tone": "dark"
-  },
-  "pearl-necklace-with-heart-side-0116-1.webp": {
-   "w": 368,
-   "h": 371,
-   "tone": "light"
-  },
-  "pearl-necklace-with-heart-side-0116-2.webp": {
-   "w": 414,
-   "h": 379,
-   "tone": "light"
-  },
-  "pendant-necklace-0463-1.webp": {
-   "w": 459,
-   "h": 889,
-   "tone": "light"
-  },
-  "pendant-necklace-0463-2.webp": {
-   "w": 432,
-   "h": 825,
-   "tone": "light"
-  },
-  "pendant-necklace-0464-1.webp": {
-   "w": 451,
-   "h": 889,
-   "tone": "light"
-  },
-  "pendant-necklace-0464-2.webp": {
-   "w": 404,
-   "h": 805,
-   "tone": "light"
-  },
-  "pill-pendant-gold-0433-1.webp": {
-   "w": 143,
-   "h": 389,
-   "tone": "light"
-  },
-  "powerpuff-girl-pendant-silver-0430-1.webp": {
-   "w": 280,
-   "h": 385,
-   "tone": "light"
-  },
-  "rectangular-bracelet-white-gold-0002-1.webp": {
-   "w": 244,
-   "h": 231,
-   "tone": "dark"
-  },
-  "rope-anklet-0014-1.webp": {
-   "w": 384,
-   "h": 360,
-   "tone": "light"
-  },
-  "rope-anklet-0014-2.webp": {
-   "w": 379,
-   "h": 354,
-   "tone": "light"
-  },
-  "rope-anklet-0014-3.webp": {
-   "w": 370,
-   "h": 344,
-   "tone": "light"
-  },
-  "rope-anklet-0014-4.webp": {
-   "w": 377,
-   "h": 354,
-   "tone": "light"
-  },
-  "rope-bracelet-0041-1.webp": {
-   "w": 473,
-   "h": 480,
-   "tone": "dark"
-  },
-  "rope-bracelet-0041-2.webp": {
-   "w": 465,
-   "h": 490,
-   "tone": "dark"
-  },
-  "rope-bracelet-0087-1.webp": {
-   "w": 448,
-   "h": 306,
-   "tone": "light"
-  },
-  "rope-bracelet-0087-2.webp": {
-   "w": 453,
-   "h": 314,
-   "tone": "light"
-  },
-  "rope-bracelet-0087-3.webp": {
-   "w": 439,
-   "h": 322,
-   "tone": "light"
-  },
-  "rope-bracelet-0087-4.webp": {
-   "w": 437,
-   "h": 331,
-   "tone": "light"
-  },
-  "rope-bracelet-14k-gold-0087-1.webp": {
-   "w": 377,
-   "h": 386,
-   "tone": "dark"
-  },
-  "rope-chain-0014-1.webp": {
-   "w": 440,
-   "h": 448,
-   "tone": "dark"
-  },
-  "rope-chain-0014-10.webp": {
-   "w": 468,
-   "h": 521,
-   "tone": "dark"
-  },
-  "rope-chain-0014-2.webp": {
-   "w": 436,
-   "h": 439,
-   "tone": "dark"
-  },
-  "rope-chain-0014-3.webp": {
-   "w": 286,
-   "h": 315,
-   "tone": "dark"
-  },
-  "rope-chain-0014-4.webp": {
-   "w": 290,
-   "h": 322,
-   "tone": "dark"
-  },
-  "rope-chain-0014-5.webp": {
-   "w": 474,
-   "h": 456,
-   "tone": "dark"
-  },
-  "rope-chain-0014-6.webp": {
-   "w": 459,
-   "h": 465,
-   "tone": "dark"
-  },
-  "rope-chain-0014-7.webp": {
-   "w": 412,
-   "h": 479,
-   "tone": "light"
-  },
-  "rope-chain-0014-8.webp": {
-   "w": 402,
-   "h": 465,
-   "tone": "light"
-  },
-  "rope-chain-0014-9.webp": {
-   "w": 465,
-   "h": 523,
-   "tone": "dark"
-  },
-  "rope-chain-14k-gold-0014-1.webp": {
-   "w": 628,
-   "h": 662,
-   "tone": "light"
-  },
-  "rope-chain-14k-gold-0014-2.webp": {
-   "w": 669,
-   "h": 710,
-   "tone": "light"
-  },
-  "rope-chain-14k-gold-0014-3.webp": {
+  "moissanite-cross-necklace-0462-2.webp": {
    "w": 714,
-   "h": 667,
+   "h": 1200,
    "tone": "light"
   },
-  "rope-chain-celtics-14k-gold-0015-1.webp": {
-   "w": 614,
-   "h": 678,
+  "moissanite-cross-necklace-14k-gold-0461-1.webp": {
+   "w": 668,
+   "h": 1200,
    "tone": "light"
   },
-  "rope-chain-dallas-mavericks-14k-gold-0015-1.webp": {
-   "w": 614,
-   "h": 678,
+  "moissanite-cross-necklace-silver-0453-1.webp": {
+   "w": 950,
+   "h": 1200,
    "tone": "light"
   },
-  "rope-chain-gold-0472-1.webp": {
-   "w": 467,
-   "h": 686,
+  "moissanite-cross-necklace-silver-0454-1.webp": {
+   "w": 1030,
+   "h": 1200,
    "tone": "light"
   },
-  "rope-chain-los-angeles-lakers-14k-gold-0015-1.webp": {
-   "w": 614,
-   "h": 678,
+  "moissanite-cross-necklace-silver-0455-1.webp": {
+   "w": 1026,
+   "h": 1200,
    "tone": "light"
   },
-  "rope-chain-new-york-knicks-14k-gold-0015-1.webp": {
-   "w": 614,
-   "h": 678,
+  "moissanite-cross-necklace-silver-0456-1.webp": {
+   "w": 1010,
+   "h": 1200,
    "tone": "light"
   },
-  "rope-chain-set-with-cz-0471-1.webp": {
-   "w": 390,
-   "h": 686,
+  "moissanite-cross-necklace-silver-0457-1.webp": {
+   "w": 1002,
+   "h": 1200,
    "tone": "light"
   },
-  "rope-chain-set-with-cz-0471-2.webp": {
-   "w": 384,
-   "h": 686,
+  "moissanite-cross-necklace-white-gold-0461-1.webp": {
+   "w": 690,
+   "h": 1200,
    "tone": "light"
   },
-  "rope-chain-warriors-14k-gold-0015-1.webp": {
-   "w": 519,
-   "h": 508,
+  "moissanite-cross-only-pendant-0350-1.webp": {
+   "w": 674,
+   "h": 1200,
    "tone": "light"
   },
-  "rose-flower-heart-necklace-0468-1.webp": {
-   "w": 432,
-   "h": 725,
+  "moissanite-cross-only-pendant-0350-2.webp": {
+   "w": 640,
+   "h": 1200,
    "tone": "light"
   },
-  "rose-flower-heart-necklace-0468-2.webp": {
-   "w": 441,
-   "h": 724,
+  "moissanite-cross-pendant-14k-gold-0453-1.webp": {
+   "w": 994,
+   "h": 1200,
    "tone": "light"
   },
-  "rose-flower-heart-necklace-0468-3.webp": {
-   "w": 442,
-   "h": 735,
+  "moissanite-cross-pendant-14k-gold-0454-1.webp": {
+   "w": 1052,
+   "h": 1200,
    "tone": "light"
   },
-  "rose-heart-necklace-0469-1.webp": {
-   "w": 474,
-   "h": 746,
+  "moissanite-cross-pendant-14k-gold-0456-1.webp": {
+   "w": 1042,
+   "h": 1200,
    "tone": "light"
   },
-  "rose-heart-necklace-0469-2.webp": {
-   "w": 454,
-   "h": 733,
+  "moissanite-cross-pendant-14k-gold-0457-1.webp": {
+   "w": 1040,
+   "h": 1200,
    "tone": "light"
   },
-  "rose-heart-necklace-0469-3.webp": {
-   "w": 431,
-   "h": 709,
+  "moissanite-cross-pendant-white-gold-0477-1.webp": {
+   "w": 746,
+   "h": 1200,
    "tone": "light"
   },
-  "round-earrings-0009-1.webp": {
-   "w": 694,
-   "h": 451,
+  "moissanite-cross-pendant-white-gold-0478-1.webp": {
+   "w": 746,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-cross-pendant-white-gold-0479-1.webp": {
+   "w": 742,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-cross-pendant-white-gold-0480-1.webp": {
+   "w": 796,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-cross-pendant-white-gold-0481-1.webp": {
+   "w": 726,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-cross-pendant-white-gold-0482-1.webp": {
+   "w": 728,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-cuban-bracelet-white-gold-0119-1.webp": {
+   "w": 1200,
+   "h": 941,
+   "tone": "light"
+  },
+  "moissanite-cuban-bracelet-white-gold-0119-2.webp": {
+   "w": 1200,
+   "h": 1078,
    "tone": "dark"
   },
-  "round-earrings-0009-2.webp": {
-   "w": 687,
-   "h": 482,
+  "moissanite-cuban-bracelet-white-gold-0119-3.webp": {
+   "w": 1200,
+   "h": 1069,
+   "tone": "light"
+  },
+  "moissanite-cuban-bracelet-white-gold-0119-4.webp": {
+   "w": 1188,
+   "h": 1076,
    "tone": "dark"
   },
-  "round-earrings-0106-1.webp": {
-   "w": 337,
-   "h": 411,
+  "moissanite-cuban-chain-white-gold-0260-1.webp": {
+   "w": 1200,
+   "h": 1186,
+   "tone": "dark"
+  },
+  "moissanite-cuban-chain-white-gold-0260-2.webp": {
+   "w": 1089,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "moissanite-cuban-chain-white-gold-0260-3.webp": {
+   "w": 1195,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "moissanite-cuban-chain-white-gold-0260-4.webp": {
+   "w": 1070,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "moissanite-cuban-chain-white-gold-0260-5.webp": {
+   "w": 1184,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "moissanite-earrings-0298-1.webp": {
+   "w": 1200,
+   "h": 770,
    "tone": "light"
   },
-  "round-earrings-0106-2.webp": {
-   "w": 402,
-   "h": 202,
-   "tone": "light"
-  },
-  "round-earrings-0106-3.webp": {
-   "w": 387,
-   "h": 440,
-   "tone": "light"
-  },
-  "round-earrings-white-gold-0021-1.webp": {
-   "w": 785,
-   "h": 416,
-   "tone": "light"
-  },
-  "round-pearl-necklace-0412-1.webp": {
-   "w": 223,
-   "h": 337,
-   "tone": "light"
-  },
-  "round-pearl-necklace-0412-2.webp": {
-   "w": 219,
-   "h": 339,
-   "tone": "light"
-  },
-  "round-pearl-stud-earrings-0308-1.webp": {
-   "w": 315,
-   "h": 338,
-   "tone": "light"
-  },
-  "round-pearl-stud-earrings-0308-2.webp": {
-   "w": 305,
-   "h": 333,
-   "tone": "light"
-  },
-  "round-shape-earrings-14k-gold-0022-1.webp": {
-   "w": 705,
-   "h": 558,
-   "tone": "light"
-  },
-  "s925-moissanite-ring-white-gold-0112-1.webp": {
-   "w": 261,
-   "h": 373,
-   "tone": "light"
-  },
-  "s925-moissanite-ring-white-gold-0116-1.webp": {
-   "w": 302,
-   "h": 392,
-   "tone": "light"
-  },
-  "s925-silver-moissanite-cuban-bracelet-silver-0119-1.webp": {
-   "w": 411,
-   "h": 158,
-   "tone": "light"
-  },
-  "shell-pearl-bracelet-steel-0106-1.webp": {
-   "w": 397,
-   "h": 313,
-   "tone": "light"
-  },
-  "silver-plated-cuban-necklace-6-sides-polished-steel-0336-1.webp": {
-   "w": 666,
-   "h": 718,
-   "tone": "light"
-  },
-  "silver-plated-cuban-necklace-6-sides-polished-steel-0336-2.webp": {
-   "w": 719,
-   "h": 961,
-   "tone": "light"
-  },
-  "silver-plated-cuban-necklace-curb-steel-0057-1.webp": {
-   "w": 691,
+  "moissanite-earrings-0298-2.webp": {
+   "w": 1200,
    "h": 774,
    "tone": "light"
   },
-  "silver-tennis-bracelet-3-prongs-0141-1.webp": {
-   "w": 806,
-   "h": 322,
+  "moissanite-earrings-0341-1.webp": {
+   "w": 1187,
+   "h": 1200,
    "tone": "light"
   },
-  "silver-tennis-bracelet-3-prongs-0141-2.webp": {
-   "w": 806,
-   "h": 316,
+  "moissanite-earrings-0341-2.webp": {
+   "w": 1082,
+   "h": 1200,
    "tone": "light"
   },
-  "silver-tennis-bracelet-3-prongs-0141-3.webp": {
-   "w": 806,
-   "h": 367,
+  "moissanite-earrings-0341-3.webp": {
+   "w": 1116,
+   "h": 1200,
    "tone": "light"
   },
-  "silver-tennis-bracelet-3-prongs-0141-4.webp": {
-   "w": 806,
-   "h": 365,
+  "moissanite-earrings-0341-4.webp": {
+   "w": 1190,
+   "h": 1200,
    "tone": "light"
   },
-  "silver-tennis-bracelet-3-prongs-0141-5.webp": {
-   "w": 806,
-   "h": 375,
+  "moissanite-earrings-0341-5.webp": {
+   "w": 1095,
+   "h": 1200,
    "tone": "light"
   },
-  "silver-tennis-bracelet-3-prongs-0141-6.webp": {
-   "w": 806,
-   "h": 379,
+  "moissanite-earrings-0341-6.webp": {
+   "w": 1126,
+   "h": 1200,
    "tone": "light"
   },
-  "silver-tennis-bracelet-3-prongs-0141-7.webp": {
-   "w": 806,
-   "h": 341,
+  "moissanite-earrings-0343-1.webp": {
+   "w": 1200,
+   "h": 1136,
    "tone": "light"
   },
-  "silver-tennis-bracelet-3-prongs-0141-8.webp": {
-   "w": 806,
-   "h": 340,
+  "moissanite-earrings-0343-2.webp": {
+   "w": 1200,
+   "h": 1118,
    "tone": "light"
   },
-  "silver-tennis-bracelet-4-prongs-14k-gold-0139-1.webp": {
-   "w": 805,
-   "h": 280,
+  "moissanite-earrings-0344-1.webp": {
+   "w": 1200,
+   "h": 978,
    "tone": "light"
   },
-  "silver-tennis-bracelet-4-prongs-14k-gold-0139-2.webp": {
-   "w": 806,
-   "h": 312,
+  "moissanite-earrings-0344-2.webp": {
+   "w": 1200,
+   "h": 1056,
    "tone": "light"
   },
-  "silver-tennis-bracelet-4-prongs-14k-gold-0139-3.webp": {
-   "w": 806,
-   "h": 317,
+  "moissanite-earrings-0346-1.webp": {
+   "w": 1200,
+   "h": 1086,
    "tone": "light"
   },
-  "silver-tennis-bracelet-4-prongs-14k-gold-0139-4.webp": {
-   "w": 806,
+  "moissanite-earrings-0346-2.webp": {
+   "w": 1200,
+   "h": 1090,
+   "tone": "light"
+  },
+  "moissanite-earrings-0349-1.webp": {
+   "w": 960,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-earrings-0349-2.webp": {
+   "w": 902,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-earrings-0349-3.webp": {
+   "w": 856,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-earrings-0349-4.webp": {
+   "w": 964,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-earrings-0349-5.webp": {
+   "w": 890,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-earrings-0349-6.webp": {
+   "w": 1200,
+   "h": 1166,
+   "tone": "light"
+  },
+  "moissanite-earrings-white-gold-0302-1.webp": {
+   "w": 1200,
+   "h": 723,
+   "tone": "light"
+  },
+  "moissanite-earrings-white-gold-0321-1.webp": {
+   "w": 1200,
+   "h": 598,
+   "tone": "light"
+  },
+  "moissanite-earrings-white-gold-0322-1.webp": {
+   "w": 1200,
+   "h": 644,
+   "tone": "light"
+  },
+  "moissanite-earrings-white-gold-0323-1.webp": {
+   "w": 1156,
+   "h": 796,
+   "tone": "light"
+  },
+  "moissanite-earrings-white-gold-0324-1.webp": {
+   "w": 1200,
+   "h": 648,
+   "tone": "light"
+  },
+  "moissanite-earrings-white-gold-0325-1.webp": {
+   "w": 1200,
+   "h": 844,
+   "tone": "light"
+  },
+  "moissanite-earrings-white-gold-0326-1.webp": {
+   "w": 1188,
+   "h": 832,
+   "tone": "light"
+  },
+  "moissanite-hoop-earrings-0200-1.webp": {
+   "w": 1200,
+   "h": 1026,
+   "tone": "light"
+  },
+  "moissanite-hoop-earrings-0200-2.webp": {
+   "w": 1200,
+   "h": 998,
+   "tone": "light"
+  },
+  "moissanite-hoop-earrings-0330-1.webp": {
+   "w": 1084,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-hoop-earrings-0330-2.webp": {
+   "w": 1014,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-necklace-0452-1.webp": {
+   "w": 1200,
+   "h": 932,
+   "tone": "light"
+  },
+  "moissanite-necklace-0452-2.webp": {
+   "w": 1200,
+   "h": 936,
+   "tone": "light"
+  },
+  "moissanite-necklace-0465-1.webp": {
+   "w": 1200,
+   "h": 1080,
+   "tone": "light"
+  },
+  "moissanite-necklace-0465-2.webp": {
+   "w": 1200,
+   "h": 956,
+   "tone": "light"
+  },
+  "moissanite-necklace-0466-1.webp": {
+   "w": 1200,
+   "h": 1012,
+   "tone": "light"
+  },
+  "moissanite-necklace-0466-2.webp": {
+   "w": 1200,
+   "h": 944,
+   "tone": "light"
+  },
+  "moissanite-necklace-white-gold-0299-1.webp": {
+   "w": 992,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0389-1.webp": {
+   "w": 592,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0390-1.webp": {
+   "w": 646,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0393-1.webp": {
+   "w": 674,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0395-1.webp": {
+   "w": 610,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0409-1.webp": {
+   "w": 576,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0410-1.webp": {
+   "w": 540,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0411-1.webp": {
+   "w": 580,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0412-1.webp": {
+   "w": 516,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0415-1.webp": {
+   "w": 536,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0416-1.webp": {
+   "w": 502,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0422-1.webp": {
+   "w": 456,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0423-1.webp": {
+   "w": 550,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0424-1.webp": {
+   "w": 434,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-pendant-necklace-white-gold-0425-1.webp": {
+   "w": 476,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0053-1.webp": {
+   "w": 837,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0190-1.webp": {
+   "w": 802,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0191-1.webp": {
+   "w": 882,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0192-1.webp": {
+   "w": 947,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0193-1.webp": {
+   "w": 901,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0194-1.webp": {
+   "w": 1007,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0195-1.webp": {
+   "w": 982,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0196-1.webp": {
+   "w": 1032,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0197-1.webp": {
+   "w": 1006,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0198-1.webp": {
+   "w": 1200,
+   "h": 976,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0199-1.webp": {
+   "w": 1200,
+   "h": 1101,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0200-1.webp": {
+   "w": 1014,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0201-1.webp": {
+   "w": 1173,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0202-1.webp": {
+   "w": 945,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0203-1.webp": {
+   "w": 998,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0210-1.webp": {
+   "w": 1200,
+   "h": 740,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0210-2.webp": {
+   "w": 1200,
+   "h": 788,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0210-3.webp": {
+   "w": 1200,
+   "h": 793,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0215-1.webp": {
+   "w": 1200,
+   "h": 752,
+   "tone": "light"
+  },
+  "moissanite-ring-white-gold-0215-2.webp": {
+   "w": 1200,
    "h": 349,
    "tone": "light"
   },
-  "silver-tennis-bracelet-bezel-0142-1.webp": {
-   "w": 806,
-   "h": 348,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-10.webp": {
-   "w": 806,
-   "h": 356,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-11.webp": {
-   "w": 806,
-   "h": 358,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-2.webp": {
-   "w": 806,
-   "h": 346,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-3.webp": {
-   "w": 806,
-   "h": 368,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-4.webp": {
-   "w": 806,
-   "h": 368,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-5.webp": {
-   "w": 806,
-   "h": 369,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-6.webp": {
-   "w": 806,
-   "h": 362,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-7.webp": {
-   "w": 806,
-   "h": 358,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-8.webp": {
-   "w": 806,
-   "h": 360,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-bezel-0142-9.webp": {
-   "w": 806,
-   "h": 400,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-princess-cut-0140-1.webp": {
-   "w": 806,
-   "h": 315,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-princess-cut-0140-2.webp": {
-   "w": 806,
-   "h": 316,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-princess-cut-0140-3.webp": {
-   "w": 806,
-   "h": 335,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-princess-cut-0140-4.webp": {
-   "w": 806,
-   "h": 327,
-   "tone": "light"
-  },
-  "silver-tennis-bracelet-princess-cut-0140-5.webp": {
-   "w": 806,
-   "h": 326,
-   "tone": "light"
-  },
-  "small-cross-pendant-necklace-gold-0244-1.webp": {
-   "w": 230,
-   "h": 358,
-   "tone": "light"
-  },
-  "snake-chain-0334-1.webp": {
-   "w": 430,
-   "h": 355,
-   "tone": "dark"
-  },
-  "snake-chain-0334-2.webp": {
-   "w": 429,
-   "h": 338,
-   "tone": "dark"
-  },
-  "snake-chain-0334-3.webp": {
-   "w": 430,
-   "h": 347,
-   "tone": "dark"
-  },
-  "snake-chain-0334-4.webp": {
-   "w": 415,
-   "h": 347,
-   "tone": "dark"
-  },
-  "spongebob-pendant-0429-1.webp": {
-   "w": 350,
-   "h": 395,
-   "tone": "light"
-  },
-  "spongebob-pendant-0429-2.webp": {
-   "w": 357,
-   "h": 382,
-   "tone": "light"
-  },
-  "square-figaro-chain-18k-gold-0076-1.webp": {
-   "w": 351,
-   "h": 311,
-   "tone": "dark"
-  },
-  "square-pearl-necklace-0483-1.webp": {
-   "w": 294,
-   "h": 734,
-   "tone": "light"
-  },
-  "square-pearl-necklace-0483-2.webp": {
-   "w": 380,
-   "h": 734,
-   "tone": "light"
-  },
-  "square-pearl-necklace-steel-0484-1.webp": {
-   "w": 570,
-   "h": 734,
-   "tone": "dark"
-  },
-  "st-christopher-coin-pendant-0244-1.webp": {
-   "w": 247,
-   "h": 365,
-   "tone": "light"
-  },
-  "st-christopher-coin-pendant-0244-2.webp": {
-   "w": 238,
-   "h": 366,
-   "tone": "light"
-  },
-  "st-christopher-pendant-necklace-gold-0244-1.webp": {
-   "w": 214,
-   "h": 376,
-   "tone": "light"
-  },
-  "st-michael-angel-pendant-necklace-gold-0244-1.webp": {
-   "w": 232,
-   "h": 375,
-   "tone": "light"
-  },
-  "stainless-steel-bead-bracelet-steel-0126-1.webp": {
-   "w": 517,
-   "h": 566,
-   "tone": "light"
-  },
-  "stainless-steel-bead-bracelet-steel-0127-1.webp": {
-   "w": 501,
-   "h": 512,
-   "tone": "light"
-  },
-  "stainless-steel-bead-bracelet-steel-0128-1.webp": {
-   "w": 563,
-   "h": 519,
-   "tone": "light"
-  },
-  "stainless-steel-bead-bracelet-steel-0128-2-1.webp": {
-   "w": 428,
-   "h": 424,
-   "tone": "dark"
-  },
-  "stainless-steel-bead-bracelet-steel-0128-3-1.webp": {
-   "w": 494,
-   "h": 498,
-   "tone": "dark"
-  },
-  "stainless-steel-bead-bracelet-steel-0129-1.webp": {
-   "w": 517,
-   "h": 262,
-   "tone": "light"
-  },
-  "stainless-steel-bead-bracelet-steel-0129-2-1.webp": {
-   "w": 520,
-   "h": 274,
-   "tone": "light"
-  },
-  "stainless-steel-bead-bracelet-steel-0216-1.webp": {
-   "w": 720,
-   "h": 762,
-   "tone": "dark"
-  },
-  "stainless-steel-bead-bracelet-steel-0216-2-1.webp": {
-   "w": 720,
-   "h": 761,
-   "tone": "dark"
-  },
-  "stainless-steel-bead-bracelet-steel-0216-3-1.webp": {
-   "w": 720,
-   "h": 762,
-   "tone": "dark"
-  },
-  "stainless-steel-bead-bracelet-steel-0216-4-1.webp": {
-   "w": 720,
-   "h": 762,
-   "tone": "dark"
-  },
-  "stainless-steel-earrings-18k-gold-0440-1.webp": {
-   "w": 829,
-   "h": 749,
-   "tone": "dark"
-  },
-  "stainless-steel-lightning-pendant-only-white-gold-0093-1.webp": {
-   "w": 258,
-   "h": 260,
-   "tone": "dark"
-  },
-  "stainless-steel-tennis-bracelet-0143-1.webp": {
-   "w": 806,
-   "h": 332,
-   "tone": "light"
-  },
-  "stainless-steel-tennis-bracelet-0143-2.webp": {
-   "w": 806,
-   "h": 334,
-   "tone": "light"
-  },
-  "stainless-steel-tennis-bracelet-0143-3.webp": {
-   "w": 806,
-   "h": 367,
-   "tone": "light"
-  },
-  "stainless-steel-tennis-bracelet-0143-4.webp": {
-   "w": 805,
-   "h": 358,
-   "tone": "light"
-  },
-  "stainless-steel-tennis-bracelet-0143-5.webp": {
-   "w": 806,
-   "h": 342,
-   "tone": "light"
-  },
-  "stainless-steel-tennis-bracelet-0143-6.webp": {
-   "w": 806,
-   "h": 342,
-   "tone": "light"
-  },
-  "stainless-steel-tennis-bracelet-0143-7.webp": {
-   "w": 806,
-   "h": 367,
-   "tone": "light"
-  },
-  "stainless-steel-tennis-bracelet-0143-8.webp": {
-   "w": 806,
-   "h": 366,
-   "tone": "light"
-  },
-  "stud-earring-0274-1.webp": {
-   "w": 830,
-   "h": 410,
-   "tone": "light"
-  },
-  "stud-earring-0274-2.webp": {
-   "w": 872,
-   "h": 438,
-   "tone": "light"
-  },
-  "stud-earring-0276-1.webp": {
-   "w": 832,
-   "h": 420,
-   "tone": "light"
-  },
-  "stud-earring-0276-2.webp": {
-   "w": 868,
-   "h": 441,
-   "tone": "light"
-  },
-  "stud-earring-black-0028-1.webp": {
-   "w": 942,
-   "h": 637,
-   "tone": "dark"
-  },
-  "stud-earring-silver-0001-1.webp": {
-   "w": 942,
-   "h": 751,
-   "tone": "dark"
-  },
-  "stud-earring-silver-0357-1.webp": {
-   "w": 942,
-   "h": 473,
-   "tone": "light"
-  },
-  "stud-earring-silver-0358-1.webp": {
-   "w": 942,
-   "h": 487,
-   "tone": "light"
-  },
-  "stud-earring-silver-0361-1.webp": {
-   "w": 909,
-   "h": 479,
-   "tone": "light"
-  },
-  "stud-earring-silver-0362-1.webp": {
-   "w": 942,
-   "h": 494,
-   "tone": "light"
-  },
-  "stud-earring-silver-0363-1.webp": {
-   "w": 942,
-   "h": 488,
-   "tone": "light"
-  },
-  "stud-earring-white-gold-0045-1.webp": {
-   "w": 896,
-   "h": 445,
-   "tone": "light"
-  },
-  "stud-earring-white-gold-0275-1.webp": {
-   "w": 861,
-   "h": 439,
-   "tone": "light"
-  },
-  "stud-earring-white-gold-0404-1.webp": {
-   "w": 696,
-   "h": 541,
-   "tone": "light"
-  },
-  "stud-earrings-0045-1.webp": {
-   "w": 870,
-   "h": 480,
-   "tone": "dark"
-  },
-  "stud-earrings-0045-2.webp": {
-   "w": 863,
-   "h": 471,
-   "tone": "light"
-  },
-  "stud-earrings-0046-1.webp": {
-   "w": 874,
-   "h": 488,
-   "tone": "dark"
-  },
-  "stud-earrings-0046-2.webp": {
-   "w": 854,
-   "h": 492,
-   "tone": "light"
-  },
-  "stud-earrings-0130-1.webp": {
-   "w": 821,
-   "h": 506,
-   "tone": "dark"
-  },
-  "stud-earrings-0130-2.webp": {
-   "w": 859,
-   "h": 528,
-   "tone": "dark"
-  },
-  "stud-earrings-0364-1.webp": {
-   "w": 838,
-   "h": 444,
-   "tone": "light"
-  },
-  "stud-earrings-0364-2.webp": {
-   "w": 783,
-   "h": 416,
-   "tone": "light"
-  },
-  "stud-earrings-0365-1.webp": {
-   "w": 814,
-   "h": 433,
-   "tone": "light"
-  },
-  "stud-earrings-0365-2.webp": {
-   "w": 666,
-   "h": 371,
-   "tone": "light"
-  },
-  "stud-earrings-0366-1.webp": {
-   "w": 765,
-   "h": 393,
-   "tone": "light"
-  },
-  "stud-earrings-0366-2.webp": {
-   "w": 755,
-   "h": 389,
-   "tone": "light"
-  },
-  "stud-earrings-0378-1.webp": {
-   "w": 853,
-   "h": 482,
-   "tone": "light"
-  },
-  "stud-earrings-0378-2.webp": {
-   "w": 798,
-   "h": 451,
-   "tone": "light"
-  },
-  "stud-earrings-0379-1.webp": {
-   "w": 803,
-   "h": 455,
-   "tone": "light"
-  },
-  "stud-earrings-0379-2.webp": {
-   "w": 796,
-   "h": 452,
-   "tone": "light"
-  },
-  "stud-earrings-0419-1.webp": {
-   "w": 624,
-   "h": 773,
-   "tone": "light"
-  },
-  "stud-earrings-0419-2.webp": {
-   "w": 659,
-   "h": 772,
-   "tone": "light"
-  },
-  "stud-earrings-0419-3.webp": {
-   "w": 623,
-   "h": 769,
-   "tone": "light"
-  },
-  "stud-earrings-0420-1.webp": {
-   "w": 626,
-   "h": 773,
-   "tone": "light"
-  },
-  "stud-earrings-0420-2.webp": {
-   "w": 623,
-   "h": 773,
-   "tone": "light"
-  },
-  "stud-earrings-0420-3.webp": {
-   "w": 627,
-   "h": 773,
-   "tone": "light"
-  },
-  "stud-earrings-0421-1.webp": {
-   "w": 621,
-   "h": 771,
-   "tone": "light"
-  },
-  "stud-earrings-0421-2.webp": {
-   "w": 623,
-   "h": 773,
-   "tone": "light"
-  },
-  "stud-earrings-0421-3.webp": {
-   "w": 613,
-   "h": 769,
-   "tone": "light"
-  },
-  "stud-earrings-0422-1.webp": {
-   "w": 620,
-   "h": 764,
-   "tone": "light"
-  },
-  "stud-earrings-0422-2.webp": {
-   "w": 624,
-   "h": 773,
-   "tone": "light"
-  },
-  "stud-earrings-0422-3.webp": {
-   "w": 634,
-   "h": 772,
-   "tone": "light"
-  },
-  "stud-earrings-0427-1.webp": {
-   "w": 679,
-   "h": 851,
-   "tone": "light"
-  },
-  "stud-earrings-0427-2.webp": {
-   "w": 679,
-   "h": 849,
-   "tone": "light"
-  },
-  "stud-earrings-0428-1.webp": {
-   "w": 700,
-   "h": 854,
-   "tone": "light"
-  },
-  "stud-earrings-0428-2.webp": {
-   "w": 696,
-   "h": 849,
-   "tone": "light"
-  },
-  "stud-earrings-0442-1.webp": {
-   "w": 651,
-   "h": 520,
-   "tone": "light"
-  },
-  "stud-earrings-0442-2.webp": {
-   "w": 681,
-   "h": 555,
-   "tone": "light"
-  },
-  "stud-earrings-0443-1.webp": {
-   "w": 687,
-   "h": 501,
-   "tone": "light"
-  },
-  "stud-earrings-0443-2.webp": {
-   "w": 683,
-   "h": 499,
-   "tone": "light"
-  },
-  "stud-earrings-14k-gold-0380-1.webp": {
-   "w": 809,
-   "h": 456,
-   "tone": "light"
-  },
-  "stud-earrings-14k-gold-0381-1.webp": {
-   "w": 794,
-   "h": 444,
-   "tone": "light"
-  },
-  "stud-earrings-14k-gold-0423-1.webp": {
-   "w": 632,
-   "h": 773,
-   "tone": "light"
-  },
-  "stud-earrings-14k-gold-0429-1.webp": {
-   "w": 717,
-   "h": 855,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0035-1.webp": {
-   "w": 835,
-   "h": 435,
-   "tone": "dark"
-  },
-  "stud-earrings-white-gold-0045-1.webp": {
-   "w": 871,
-   "h": 514,
-   "tone": "dark"
-  },
-  "stud-earrings-white-gold-0106-1.webp": {
-   "w": 869,
-   "h": 458,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0308-1.webp": {
-   "w": 759,
-   "h": 825,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0367-1.webp": {
-   "w": 681,
-   "h": 336,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0368-1.webp": {
-   "w": 877,
-   "h": 431,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0369-1.webp": {
-   "w": 862,
-   "h": 418,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0370-1.webp": {
-   "w": 905,
-   "h": 509,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0371-1.webp": {
-   "w": 871,
-   "h": 494,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0382-1.webp": {
-   "w": 822,
-   "h": 450,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0430-1.webp": {
-   "w": 670,
-   "h": 764,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0431-1.webp": {
-   "w": 653,
-   "h": 765,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0433-1.webp": {
-   "w": 663,
-   "h": 761,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0434-1.webp": {
-   "w": 653,
-   "h": 763,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0435-1.webp": {
-   "w": 666,
-   "h": 764,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0436-1.webp": {
-   "w": 670,
-   "h": 769,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0437-1.webp": {
-   "w": 678,
-   "h": 765,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0438-1.webp": {
-   "w": 647,
-   "h": 764,
-   "tone": "light"
-  },
-  "stud-earrings-white-gold-0439-1.webp": {
-   "w": 646,
-   "h": 763,
-   "tone": "light"
-  },
-  "tennis-anklet-0003-1.webp": {
-   "w": 265,
-   "h": 279,
-   "tone": "dark"
-  },
-  "tennis-anklet-0003-2.webp": {
-   "w": 267,
-   "h": 279,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0001-1.webp": {
-   "w": 806,
-   "h": 654,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0001-2.webp": {
-   "w": 806,
-   "h": 704,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0001-3.webp": {
-   "w": 806,
-   "h": 561,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0001-4.webp": {
-   "w": 806,
-   "h": 568,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0001-5.webp": {
-   "w": 806,
-   "h": 620,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0001-6.webp": {
-   "w": 806,
-   "h": 698,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0121-1.webp": {
-   "w": 806,
-   "h": 592,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0121-2-1.webp": {
-   "w": 806,
-   "h": 745,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0121-2-2.webp": {
-   "w": 788,
-   "h": 737,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0121-2.webp": {
-   "w": 758,
-   "h": 737,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0121-3-1.webp": {
-   "w": 742,
-   "h": 737,
-   "tone": "light"
-  },
-  "tennis-bracelet-0121-3-2.webp": {
-   "w": 761,
-   "h": 778,
-   "tone": "light"
-  },
-  "tennis-bracelet-0121-4-1.webp": {
-   "w": 806,
-   "h": 737,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0121-4-2.webp": {
-   "w": 806,
-   "h": 775,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0123-1.webp": {
-   "w": 720,
-   "h": 746,
-   "tone": "light"
-  },
-  "tennis-bracelet-0123-2.webp": {
-   "w": 706,
-   "h": 724,
-   "tone": "light"
-  },
-  "tennis-bracelet-0152-1.webp": {
-   "w": 806,
-   "h": 603,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0152-2.webp": {
-   "w": 806,
-   "h": 623,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0152-3.webp": {
-   "w": 806,
-   "h": 614,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0152-4.webp": {
-   "w": 806,
-   "h": 640,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0152-5.webp": {
-   "w": 806,
-   "h": 570,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0152-6.webp": {
-   "w": 806,
-   "h": 583,
-   "tone": "dark"
-  },
-  "tennis-bracelet-0153-1.webp": {
-   "w": 805,
-   "h": 303,
-   "tone": "light"
-  },
-  "tennis-bracelet-0153-2.webp": {
-   "w": 806,
-   "h": 309,
-   "tone": "light"
-  },
-  "tennis-bracelet-0153-3.webp": {
-   "w": 783,
-   "h": 385,
-   "tone": "light"
-  },
-  "tennis-bracelet-0153-4.webp": {
-   "w": 806,
-   "h": 324,
-   "tone": "light"
-  },
-  "tennis-bracelet-0153-5.webp": {
-   "w": 806,
-   "h": 387,
-   "tone": "light"
-  },
-  "tennis-bracelet-0153-6.webp": {
-   "w": 806,
-   "h": 323,
-   "tone": "light"
-  },
-  "tennis-bracelet-0153-7.webp": {
-   "w": 806,
-   "h": 390,
-   "tone": "light"
-  },
-  "tennis-bracelet-0153-8.webp": {
-   "w": 806,
-   "h": 344,
-   "tone": "light"
-  },
-  "tennis-bracelet-0215-1.webp": {
-   "w": 806,
-   "h": 639,
-   "tone": "light"
-  },
-  "tennis-bracelet-0215-2.webp": {
-   "w": 806,
-   "h": 663,
-   "tone": "light"
-  },
-  "tennis-bracelet-14k-gold-0121-1.webp": {
-   "w": 806,
-   "h": 737,
-   "tone": "dark"
-  },
-  "tennis-bracelet-14k-gold-0121-2-1.webp": {
-   "w": 806,
-   "h": 717,
-   "tone": "light"
-  },
-  "tennis-bracelet-white-gold-0123-1.webp": {
-   "w": 717,
-   "h": 737,
-   "tone": "light"
-  },
-  "tennis-bracelet-white-gold-0123-2-1.webp": {
-   "w": 712,
-   "h": 742,
-   "tone": "light"
-  },
-  "tennis-bracelet-white-gold-0123-3-1.webp": {
-   "w": 713,
-   "h": 725,
-   "tone": "light"
-  },
-  "tennis-bracelet-white-gold-0215-1.webp": {
-   "w": 806,
-   "h": 649,
-   "tone": "light"
-  },
-  "tennis-bracelet-white-gold-0215-2-1.webp": {
-   "w": 806,
-   "h": 667,
-   "tone": "light"
-  },
-  "tennis-bracelet-white-gold-0215-3-1.webp": {
-   "w": 806,
-   "h": 665,
-   "tone": "light"
-  },
-  "tennis-necklace-0001-1.webp": {
-   "w": 806,
-   "h": 681,
-   "tone": "dark"
-  },
-  "tennis-necklace-0001-2.webp": {
-   "w": 806,
-   "h": 682,
-   "tone": "dark"
-  },
-  "tennis-necklace-0001-3.webp": {
-   "w": 806,
-   "h": 677,
-   "tone": "dark"
-  },
-  "tennis-necklace-0001-4.webp": {
-   "w": 806,
-   "h": 714,
-   "tone": "dark"
-  },
-  "tennis-necklace-0001-5.webp": {
-   "w": 779,
-   "h": 713,
-   "tone": "dark"
-  },
-  "tennis-necklace-0001-6.webp": {
-   "w": 787,
-   "h": 713,
-   "tone": "dark"
-  },
-  "tennis-necklace-0153-1.webp": {
-   "w": 786,
-   "h": 745,
-   "tone": "light"
-  },
-  "tennis-necklace-0153-2.webp": {
-   "w": 796,
-   "h": 777,
-   "tone": "light"
-  },
-  "tennis-necklace-0153-3.webp": {
-   "w": 803,
-   "h": 763,
-   "tone": "light"
-  },
-  "tennis-necklace-0153-4.webp": {
-   "w": 625,
-   "h": 747,
-   "tone": "light"
-  },
-  "tennis-necklace-0153-5.webp": {
-   "w": 646,
-   "h": 747,
-   "tone": "light"
-  },
-  "twist-heart-earrings-0294-1.webp": {
-   "w": 365,
+  "moissanite-ring-white-gold-0216-1.webp": {
+   "w": 1200,
    "h": 325,
    "tone": "light"
   },
-  "twist-heart-earrings-0294-2.webp": {
-   "w": 641,
-   "h": 646,
+  "moissanite-ring-white-gold-0217-1.webp": {
+   "w": 1200,
+   "h": 427,
    "tone": "light"
   },
-  "twist-texture-princess-cut-cz-stone-ear-stud-14k-gold-0035-1.webp": {
-   "w": 766,
+  "moissanite-ring-white-gold-0239-1.webp": {
+   "w": 730,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-tennis-bracelet-0092-1.webp": {
+   "w": 1200,
+   "h": 1101,
+   "tone": "dark"
+  },
+  "moissanite-tennis-bracelet-0092-2.webp": {
+   "w": 1200,
+   "h": 470,
+   "tone": "light"
+  },
+  "moissanite-tennis-bracelet-0092-3.webp": {
+   "w": 1200,
+   "h": 1097,
+   "tone": "dark"
+  },
+  "moissanite-tennis-bracelet-0092-4.webp": {
+   "w": 1200,
+   "h": 476,
+   "tone": "light"
+  },
+  "moissanite-tennis-bracelet-0092-5.webp": {
+   "w": 1200,
+   "h": 1062,
+   "tone": "dark"
+  },
+  "moissanite-tennis-bracelet-0092-6.webp": {
+   "w": 1200,
+   "h": 486,
+   "tone": "light"
+  },
+  "moissanite-tennis-bracelet-0092-7.webp": {
+   "w": 1200,
+   "h": 1059,
+   "tone": "dark"
+  },
+  "moissanite-tennis-bracelet-0092-8.webp": {
+   "w": 1200,
+   "h": 516,
+   "tone": "light"
+  },
+  "moissanite-tennis-necklace-0214-1.webp": {
+   "w": 1168,
+   "h": 1148,
+   "tone": "dark"
+  },
+  "moissanite-tennis-necklace-0214-2.webp": {
+   "w": 1200,
+   "h": 1156,
+   "tone": "light"
+  },
+  "moissanite-tennis-necklace-0214-3.webp": {
+   "w": 1184,
+   "h": 704,
+   "tone": "dark"
+  },
+  "moissanite-tennis-necklace-0214-4.webp": {
+   "w": 1200,
+   "h": 1155,
+   "tone": "light"
+  },
+  "moissanite-tennis-necklace-0214-5.webp": {
+   "w": 1168,
+   "h": 1144,
+   "tone": "dark"
+  },
+  "moissanite-tennis-necklace-0214-6.webp": {
+   "w": 1040,
+   "h": 1200,
+   "tone": "light"
+  },
+  "moissanite-tennis-necklace-0214-7.webp": {
+   "w": 1148,
+   "h": 1148,
+   "tone": "dark"
+  },
+  "moissanite-tennis-necklace-0214-8.webp": {
+   "w": 1094,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "monster-pendant-gold-0426-1.webp": {
+   "w": 983,
+   "h": 1200,
+   "tone": "light"
+  },
+  "multicolored-ape-pendant-14k-gold-0016-1.webp": {
+   "w": 1072,
+   "h": 1136,
+   "tone": "dark"
+  },
+  "nb-pendant-silver-0434-1.webp": {
+   "w": 1200,
+   "h": 1176,
+   "tone": "light"
+  },
+  "nft-cypherpunk-bad-man-enamel-pendant-white-gold-0229-1.webp": {
+   "w": 1200,
+   "h": 1164,
+   "tone": "dark"
+  },
+  "nft-cypherpunk-hip-hop-young-men-pendant-gold-0226-1.webp": {
+   "w": 1200,
+   "h": 1130,
+   "tone": "dark"
+  },
+  "nft-cypherpunk-trend-men-pendant-white-gold-0225-1.webp": {
+   "w": 1200,
+   "h": 1181,
+   "tone": "dark"
+  },
+  "nft-pendant-silver-0230-1.webp": {
+   "w": 1200,
+   "h": 1089,
+   "tone": "dark"
+  },
+  "nft-pendant-silver-0232-1.webp": {
+   "w": 1200,
+   "h": 1063,
+   "tone": "dark"
+  },
+  "nft-pendant-silver-0233-1.webp": {
+   "w": 1200,
+   "h": 1007,
+   "tone": "dark"
+  },
+  "nft-pendant-white-gold-0227-1.webp": {
+   "w": 1200,
+   "h": 1166,
+   "tone": "dark"
+  },
+  "nft-pendant-white-gold-0228-1.webp": {
+   "w": 1200,
+   "h": 1176,
+   "tone": "dark"
+  },
+  "nft-pendant-white-gold-0231-1.webp": {
+   "w": 1200,
+   "h": 1059,
+   "tone": "dark"
+  },
+  "nft-pendant-white-gold-0234-1.webp": {
+   "w": 1200,
+   "h": 1046,
+   "tone": "dark"
+  },
+  "oval-cut-moissanite-ring-white-gold-0191-1.webp": {
+   "w": 1200,
+   "h": 828,
+   "tone": "light"
+  },
+  "oval-cut-moissanite-ring-white-gold-0211-1.webp": {
+   "w": 1200,
+   "h": 864,
+   "tone": "light"
+  },
+  "oval-pearl-necklace-white-gold-0414-1.webp": {
+   "w": 460,
+   "h": 1200,
+   "tone": "light"
+  },
+  "patrick-star-pendant-gold-0428-1.webp": {
+   "w": 747,
+   "h": 1200,
+   "tone": "light"
+  },
+  "pearl-chain-with-opal-silver-0081-1.webp": {
+   "w": 1200,
+   "h": 1040,
+   "tone": "dark"
+  },
+  "pearl-necklace-with-heart-side-0116-1.webp": {
+   "w": 1190,
+   "h": 1200,
+   "tone": "light"
+  },
+  "pearl-necklace-with-heart-side-0116-2.webp": {
+   "w": 1200,
+   "h": 1099,
+   "tone": "light"
+  },
+  "pendant-necklace-0463-1.webp": {
+   "w": 620,
+   "h": 1200,
+   "tone": "light"
+  },
+  "pendant-necklace-0463-2.webp": {
+   "w": 628,
+   "h": 1200,
+   "tone": "light"
+  },
+  "pendant-necklace-0464-1.webp": {
+   "w": 608,
+   "h": 1200,
+   "tone": "light"
+  },
+  "pendant-necklace-0464-2.webp": {
+   "w": 602,
+   "h": 1200,
+   "tone": "light"
+  },
+  "pill-pendant-gold-0433-1.webp": {
+   "w": 441,
+   "h": 1200,
+   "tone": "light"
+  },
+  "powerpuff-girl-pendant-silver-0430-1.webp": {
+   "w": 873,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rectangular-bracelet-white-gold-0002-1.webp": {
+   "w": 976,
+   "h": 924,
+   "tone": "dark"
+  },
+  "rope-anklet-0014-1.webp": {
+   "w": 1200,
+   "h": 1125,
+   "tone": "light"
+  },
+  "rope-anklet-0014-2.webp": {
+   "w": 1200,
+   "h": 1121,
+   "tone": "light"
+  },
+  "rope-anklet-0014-3.webp": {
+   "w": 1200,
+   "h": 1116,
+   "tone": "light"
+  },
+  "rope-anklet-0014-4.webp": {
+   "w": 1200,
+   "h": 1127,
+   "tone": "light"
+  },
+  "rope-bracelet-0041-1.webp": {
+   "w": 1183,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-bracelet-0041-2.webp": {
+   "w": 1139,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-bracelet-0087-1.webp": {
+   "w": 1200,
+   "h": 820,
+   "tone": "light"
+  },
+  "rope-bracelet-0087-2.webp": {
+   "w": 1200,
+   "h": 832,
+   "tone": "light"
+  },
+  "rope-bracelet-0087-3.webp": {
+   "w": 1200,
+   "h": 880,
+   "tone": "light"
+  },
+  "rope-bracelet-0087-4.webp": {
+   "w": 1200,
+   "h": 909,
+   "tone": "light"
+  },
+  "rope-bracelet-14k-gold-0087-1.webp": {
+   "w": 1172,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-chain-0014-1.webp": {
+   "w": 1179,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-chain-0014-10.webp": {
+   "w": 1078,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-chain-0014-2.webp": {
+   "w": 1192,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-chain-0014-3.webp": {
+   "w": 1090,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-chain-0014-4.webp": {
+   "w": 1081,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-chain-0014-5.webp": {
+   "w": 1200,
+   "h": 1154,
+   "tone": "dark"
+  },
+  "rope-chain-0014-6.webp": {
+   "w": 1185,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-chain-0014-7.webp": {
+   "w": 1032,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-0014-8.webp": {
+   "w": 1037,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-0014-9.webp": {
+   "w": 1067,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "rope-chain-14k-gold-0014-1.webp": {
+   "w": 1138,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-14k-gold-0014-2.webp": {
+   "w": 1130,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-14k-gold-0014-3.webp": {
+   "w": 1200,
+   "h": 1122,
+   "tone": "light"
+  },
+  "rope-chain-celtics-14k-gold-0015-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-dallas-mavericks-14k-gold-0015-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-gold-0472-1.webp": {
+   "w": 816,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-los-angeles-lakers-14k-gold-0015-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-new-york-knicks-14k-gold-0015-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-set-with-cz-0471-1.webp": {
+   "w": 682,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-set-with-cz-0471-2.webp": {
+   "w": 672,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rope-chain-warriors-14k-gold-0015-1.webp": {
+   "w": 1200,
+   "h": 1175,
+   "tone": "light"
+  },
+  "rose-flower-heart-necklace-0468-1.webp": {
+   "w": 716,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rose-flower-heart-necklace-0468-2.webp": {
+   "w": 730,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rose-flower-heart-necklace-0468-3.webp": {
+   "w": 722,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rose-heart-necklace-0469-1.webp": {
+   "w": 762,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rose-heart-necklace-0469-2.webp": {
+   "w": 744,
+   "h": 1200,
+   "tone": "light"
+  },
+  "rose-heart-necklace-0469-3.webp": {
+   "w": 730,
+   "h": 1200,
+   "tone": "light"
+  },
+  "round-earrings-0009-1.webp": {
+   "w": 1200,
+   "h": 780,
+   "tone": "dark"
+  },
+  "round-earrings-0009-2.webp": {
+   "w": 1200,
+   "h": 842,
+   "tone": "dark"
+  },
+  "round-earrings-0106-1.webp": {
+   "w": 984,
+   "h": 1200,
+   "tone": "light"
+  },
+  "round-earrings-0106-2.webp": {
+   "w": 1200,
+   "h": 603,
+   "tone": "light"
+  },
+  "round-earrings-0106-3.webp": {
+   "w": 1055,
+   "h": 1200,
+   "tone": "light"
+  },
+  "round-earrings-white-gold-0021-1.webp": {
+   "w": 1200,
+   "h": 636,
+   "tone": "light"
+  },
+  "round-pearl-necklace-0412-1.webp": {
+   "w": 794,
+   "h": 1200,
+   "tone": "light"
+  },
+  "round-pearl-necklace-0412-2.webp": {
+   "w": 775,
+   "h": 1200,
+   "tone": "light"
+  },
+  "round-pearl-stud-earrings-0308-1.webp": {
+   "w": 1118,
+   "h": 1200,
+   "tone": "light"
+  },
+  "round-pearl-stud-earrings-0308-2.webp": {
+   "w": 1099,
+   "h": 1200,
+   "tone": "light"
+  },
+  "round-shape-earrings-14k-gold-0022-1.webp": {
+   "w": 1200,
+   "h": 950,
+   "tone": "light"
+  },
+  "s925-moissanite-ring-white-gold-0112-1.webp": {
+   "w": 840,
+   "h": 1200,
+   "tone": "light"
+  },
+  "s925-moissanite-ring-white-gold-0116-1.webp": {
+   "w": 924,
+   "h": 1200,
+   "tone": "light"
+  },
+  "s925-silver-moissanite-cuban-bracelet-silver-0119-1.webp": {
+   "w": 1200,
+   "h": 461,
+   "tone": "light"
+  },
+  "shell-pearl-bracelet-steel-0106-1.webp": {
+   "w": 1200,
+   "h": 946,
+   "tone": "light"
+  },
+  "silver-plated-cuban-necklace-6-sides-polished-steel-0336-1.webp": {
+   "w": 1114,
+   "h": 1200,
+   "tone": "light"
+  },
+  "silver-plated-cuban-necklace-6-sides-polished-steel-0336-2.webp": {
+   "w": 898,
+   "h": 1200,
+   "tone": "light"
+  },
+  "silver-plated-cuban-necklace-curb-steel-0057-1.webp": {
+   "w": 1072,
+   "h": 1200,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-3-prongs-0141-1.webp": {
+   "w": 1200,
+   "h": 480,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-3-prongs-0141-2.webp": {
+   "w": 1200,
+   "h": 470,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-3-prongs-0141-3.webp": {
+   "w": 1200,
+   "h": 546,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-3-prongs-0141-4.webp": {
+   "w": 1200,
+   "h": 544,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-3-prongs-0141-5.webp": {
+   "w": 1200,
+   "h": 558,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-3-prongs-0141-6.webp": {
+   "w": 1200,
+   "h": 564,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-3-prongs-0141-7.webp": {
+   "w": 1200,
    "h": 508,
-   "tone": "dark"
-  },
-  "two-tones-crucifix-cross-pendant-two-tone-0062-1.webp": {
-   "w": 553,
-   "h": 648,
-   "tone": "dark"
-  },
-  "two-tones-crucifix-cross-pendant-two-tone-0063-1.webp": {
-   "w": 546,
-   "h": 644,
-   "tone": "dark"
-  },
-  "viking-arrow-pendant-necklace-silver-0274-1.webp": {
-   "w": 299,
-   "h": 666,
    "tone": "light"
   },
-  "vvs1-moissanite-earrings-white-gold-0059-1.webp": {
-   "w": 415,
-   "h": 343,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0063-1.webp": {
-   "w": 429,
-   "h": 482,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0064-1.webp": {
-   "w": 409,
-   "h": 452,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0065-1.webp": {
-   "w": 409,
-   "h": 451,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0066-1.webp": {
-   "w": 409,
-   "h": 452,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0067-1.webp": {
-   "w": 409,
-   "h": 452,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0068-1.webp": {
-   "w": 409,
-   "h": 452,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0069-1.webp": {
-   "w": 409,
-   "h": 452,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0070-1.webp": {
-   "w": 409,
-   "h": 451,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0071-1.webp": {
-   "w": 410,
-   "h": 453,
-   "tone": "dark"
-  },
-  "vvs1-moissanite-ring-white-gold-0072-1.webp": {
-   "w": 411,
-   "h": 390,
-   "tone": "dark"
-  },
-  "wheat-chain-0323-1.webp": {
-   "w": 430,
-   "h": 473,
+  "silver-tennis-bracelet-3-prongs-0141-8.webp": {
+   "w": 1200,
+   "h": 506,
    "tone": "light"
   },
-  "wheat-chain-0323-2.webp": {
-   "w": 429,
-   "h": 491,
+  "silver-tennis-bracelet-4-prongs-14k-gold-0139-1.webp": {
+   "w": 1200,
+   "h": 418,
    "tone": "light"
   },
-  "wheat-chain-0323-3.webp": {
-   "w": 425,
+  "silver-tennis-bracelet-4-prongs-14k-gold-0139-2.webp": {
+   "w": 1200,
+   "h": 464,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-4-prongs-14k-gold-0139-3.webp": {
+   "w": 1200,
+   "h": 472,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-4-prongs-14k-gold-0139-4.webp": {
+   "w": 1200,
+   "h": 520,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-1.webp": {
+   "w": 1200,
+   "h": 518,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-10.webp": {
+   "w": 1200,
+   "h": 530,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-11.webp": {
+   "w": 1200,
+   "h": 534,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-2.webp": {
+   "w": 1200,
+   "h": 516,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-3.webp": {
+   "w": 1200,
+   "h": 548,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-4.webp": {
+   "w": 1200,
+   "h": 548,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-5.webp": {
+   "w": 1200,
+   "h": 550,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-6.webp": {
+   "w": 1200,
+   "h": 538,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-7.webp": {
+   "w": 1200,
+   "h": 534,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-8.webp": {
+   "w": 1200,
+   "h": 536,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-bezel-0142-9.webp": {
+   "w": 1200,
+   "h": 596,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-princess-cut-0140-1.webp": {
+   "w": 1200,
+   "h": 468,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-princess-cut-0140-2.webp": {
+   "w": 1200,
+   "h": 470,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-princess-cut-0140-3.webp": {
+   "w": 1200,
+   "h": 498,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-princess-cut-0140-4.webp": {
+   "w": 1200,
+   "h": 486,
+   "tone": "light"
+  },
+  "silver-tennis-bracelet-princess-cut-0140-5.webp": {
+   "w": 1200,
+   "h": 486,
+   "tone": "light"
+  },
+  "small-cross-pendant-necklace-gold-0244-1.webp": {
+   "w": 771,
+   "h": 1200,
+   "tone": "light"
+  },
+  "snake-chain-0334-1.webp": {
+   "w": 1200,
+   "h": 991,
+   "tone": "dark"
+  },
+  "snake-chain-0334-2.webp": {
+   "w": 1200,
+   "h": 945,
+   "tone": "dark"
+  },
+  "snake-chain-0334-3.webp": {
+   "w": 1200,
+   "h": 968,
+   "tone": "dark"
+  },
+  "snake-chain-0334-4.webp": {
+   "w": 1200,
+   "h": 1003,
+   "tone": "dark"
+  },
+  "spongebob-pendant-0429-1.webp": {
+   "w": 1063,
+   "h": 1200,
+   "tone": "light"
+  },
+  "spongebob-pendant-0429-2.webp": {
+   "w": 1121,
+   "h": 1200,
+   "tone": "light"
+  },
+  "square-figaro-chain-18k-gold-0076-1.webp": {
+   "w": 1200,
+   "h": 1063,
+   "tone": "dark"
+  },
+  "square-pearl-necklace-0483-1.webp": {
+   "w": 480,
+   "h": 1200,
+   "tone": "light"
+  },
+  "square-pearl-necklace-0483-2.webp": {
+   "w": 622,
+   "h": 1200,
+   "tone": "light"
+  },
+  "square-pearl-necklace-steel-0484-1.webp": {
+   "w": 932,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "st-christopher-coin-pendant-0244-1.webp": {
+   "w": 812,
+   "h": 1200,
+   "tone": "light"
+  },
+  "st-christopher-coin-pendant-0244-2.webp": {
+   "w": 780,
+   "h": 1200,
+   "tone": "light"
+  },
+  "st-christopher-pendant-necklace-gold-0244-1.webp": {
+   "w": 683,
+   "h": 1200,
+   "tone": "light"
+  },
+  "st-michael-angel-pendant-necklace-gold-0244-1.webp": {
+   "w": 742,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stainless-steel-bead-bracelet-steel-0126-1.webp": {
+   "w": 1096,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stainless-steel-bead-bracelet-steel-0127-1.webp": {
+   "w": 1174,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stainless-steel-bead-bracelet-steel-0128-1.webp": {
+   "w": 1200,
+   "h": 1106,
+   "tone": "light"
+  },
+  "stainless-steel-bead-bracelet-steel-0128-2-1.webp": {
+   "w": 1200,
+   "h": 1189,
+   "tone": "dark"
+  },
+  "stainless-steel-bead-bracelet-steel-0128-3-1.webp": {
+   "w": 1190,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "stainless-steel-bead-bracelet-steel-0129-1.webp": {
+   "w": 1200,
+   "h": 608,
+   "tone": "light"
+  },
+  "stainless-steel-bead-bracelet-steel-0129-2-1.webp": {
+   "w": 1200,
+   "h": 632,
+   "tone": "light"
+  },
+  "stainless-steel-bead-bracelet-steel-0216-1.webp": {
+   "w": 1134,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "stainless-steel-bead-bracelet-steel-0216-2-1.webp": {
+   "w": 1136,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "stainless-steel-bead-bracelet-steel-0216-3-1.webp": {
+   "w": 1134,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "stainless-steel-bead-bracelet-steel-0216-4-1.webp": {
+   "w": 1134,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "stainless-steel-earrings-18k-gold-0440-1.webp": {
+   "w": 1200,
+   "h": 1084,
+   "tone": "dark"
+  },
+  "stainless-steel-lightning-pendant-only-white-gold-0093-1.webp": {
+   "w": 1032,
+   "h": 1040,
+   "tone": "dark"
+  },
+  "stainless-steel-tennis-bracelet-0143-1.webp": {
+   "w": 1200,
+   "h": 494,
+   "tone": "light"
+  },
+  "stainless-steel-tennis-bracelet-0143-2.webp": {
+   "w": 1200,
+   "h": 498,
+   "tone": "light"
+  },
+  "stainless-steel-tennis-bracelet-0143-3.webp": {
+   "w": 1200,
+   "h": 546,
+   "tone": "light"
+  },
+  "stainless-steel-tennis-bracelet-0143-4.webp": {
+   "w": 1200,
+   "h": 534,
+   "tone": "light"
+  },
+  "stainless-steel-tennis-bracelet-0143-5.webp": {
+   "w": 1200,
+   "h": 510,
+   "tone": "light"
+  },
+  "stainless-steel-tennis-bracelet-0143-6.webp": {
+   "w": 1200,
+   "h": 510,
+   "tone": "light"
+  },
+  "stainless-steel-tennis-bracelet-0143-7.webp": {
+   "w": 1200,
+   "h": 546,
+   "tone": "light"
+  },
+  "stainless-steel-tennis-bracelet-0143-8.webp": {
+   "w": 1200,
+   "h": 544,
+   "tone": "light"
+  },
+  "stud-earring-0274-1.webp": {
+   "w": 1200,
+   "h": 592,
+   "tone": "light"
+  },
+  "stud-earring-0274-2.webp": {
+   "w": 1200,
+   "h": 602,
+   "tone": "light"
+  },
+  "stud-earring-0276-1.webp": {
+   "w": 1200,
+   "h": 606,
+   "tone": "light"
+  },
+  "stud-earring-0276-2.webp": {
+   "w": 1200,
+   "h": 610,
+   "tone": "light"
+  },
+  "stud-earring-black-0028-1.webp": {
+   "w": 1200,
+   "h": 812,
+   "tone": "dark"
+  },
+  "stud-earring-silver-0001-1.webp": {
+   "w": 1200,
+   "h": 956,
+   "tone": "dark"
+  },
+  "stud-earring-silver-0357-1.webp": {
+   "w": 1200,
+   "h": 602,
+   "tone": "light"
+  },
+  "stud-earring-silver-0358-1.webp": {
+   "w": 1200,
+   "h": 620,
+   "tone": "light"
+  },
+  "stud-earring-silver-0361-1.webp": {
+   "w": 1200,
+   "h": 632,
+   "tone": "light"
+  },
+  "stud-earring-silver-0362-1.webp": {
+   "w": 1200,
+   "h": 630,
+   "tone": "light"
+  },
+  "stud-earring-silver-0363-1.webp": {
+   "w": 1200,
+   "h": 622,
+   "tone": "light"
+  },
+  "stud-earring-white-gold-0045-1.webp": {
+   "w": 1200,
+   "h": 596,
+   "tone": "light"
+  },
+  "stud-earring-white-gold-0275-1.webp": {
+   "w": 1200,
+   "h": 612,
+   "tone": "light"
+  },
+  "stud-earring-white-gold-0404-1.webp": {
+   "w": 1200,
+   "h": 932,
+   "tone": "light"
+  },
+  "stud-earrings-0045-1.webp": {
+   "w": 1200,
+   "h": 662,
+   "tone": "dark"
+  },
+  "stud-earrings-0045-2.webp": {
+   "w": 1200,
+   "h": 654,
+   "tone": "light"
+  },
+  "stud-earrings-0046-1.webp": {
+   "w": 1200,
+   "h": 670,
+   "tone": "dark"
+  },
+  "stud-earrings-0046-2.webp": {
+   "w": 1200,
+   "h": 692,
+   "tone": "light"
+  },
+  "stud-earrings-0130-1.webp": {
+   "w": 1200,
+   "h": 740,
+   "tone": "dark"
+  },
+  "stud-earrings-0130-2.webp": {
+   "w": 1200,
+   "h": 738,
+   "tone": "dark"
+  },
+  "stud-earrings-0364-1.webp": {
+   "w": 1200,
+   "h": 636,
+   "tone": "light"
+  },
+  "stud-earrings-0364-2.webp": {
+   "w": 1200,
+   "h": 638,
+   "tone": "light"
+  },
+  "stud-earrings-0365-1.webp": {
+   "w": 1200,
+   "h": 638,
+   "tone": "light"
+  },
+  "stud-earrings-0365-2.webp": {
+   "w": 1200,
+   "h": 668,
+   "tone": "light"
+  },
+  "stud-earrings-0366-1.webp": {
+   "w": 1200,
+   "h": 616,
+   "tone": "light"
+  },
+  "stud-earrings-0366-2.webp": {
+   "w": 1200,
+   "h": 618,
+   "tone": "light"
+  },
+  "stud-earrings-0378-1.webp": {
+   "w": 1200,
+   "h": 678,
+   "tone": "light"
+  },
+  "stud-earrings-0378-2.webp": {
+   "w": 1200,
+   "h": 678,
+   "tone": "light"
+  },
+  "stud-earrings-0379-1.webp": {
+   "w": 1200,
+   "h": 680,
+   "tone": "light"
+  },
+  "stud-earrings-0379-2.webp": {
+   "w": 1200,
+   "h": 682,
+   "tone": "light"
+  },
+  "stud-earrings-0419-1.webp": {
+   "w": 968,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0419-2.webp": {
+   "w": 1024,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0419-3.webp": {
+   "w": 972,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0420-1.webp": {
+   "w": 972,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0420-2.webp": {
+   "w": 968,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0420-3.webp": {
+   "w": 974,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0421-1.webp": {
+   "w": 966,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0421-2.webp": {
+   "w": 968,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0421-3.webp": {
+   "w": 956,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0422-1.webp": {
+   "w": 974,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0422-2.webp": {
+   "w": 968,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0422-3.webp": {
+   "w": 986,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0427-1.webp": {
+   "w": 958,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0427-2.webp": {
+   "w": 960,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0428-1.webp": {
+   "w": 984,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0428-2.webp": {
+   "w": 984,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-0442-1.webp": {
+   "w": 1200,
+   "h": 958,
+   "tone": "light"
+  },
+  "stud-earrings-0442-2.webp": {
+   "w": 1200,
+   "h": 978,
+   "tone": "light"
+  },
+  "stud-earrings-0443-1.webp": {
+   "w": 1200,
+   "h": 876,
+   "tone": "light"
+  },
+  "stud-earrings-0443-2.webp": {
+   "w": 1200,
+   "h": 876,
+   "tone": "light"
+  },
+  "stud-earrings-14k-gold-0380-1.webp": {
+   "w": 1200,
+   "h": 676,
+   "tone": "light"
+  },
+  "stud-earrings-14k-gold-0381-1.webp": {
+   "w": 1200,
+   "h": 672,
+   "tone": "light"
+  },
+  "stud-earrings-14k-gold-0423-1.webp": {
+   "w": 982,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-14k-gold-0429-1.webp": {
+   "w": 1006,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0035-1.webp": {
+   "w": 1200,
+   "h": 626,
+   "tone": "dark"
+  },
+  "stud-earrings-white-gold-0045-1.webp": {
+   "w": 1200,
+   "h": 708,
+   "tone": "dark"
+  },
+  "stud-earrings-white-gold-0106-1.webp": {
+   "w": 1200,
+   "h": 632,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0308-1.webp": {
+   "w": 1104,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0367-1.webp": {
+   "w": 1200,
+   "h": 592,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0368-1.webp": {
+   "w": 1200,
+   "h": 590,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0369-1.webp": {
+   "w": 1200,
+   "h": 582,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0370-1.webp": {
+   "w": 1200,
+   "h": 674,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0371-1.webp": {
+   "w": 1200,
+   "h": 680,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0382-1.webp": {
+   "w": 1200,
+   "h": 656,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0430-1.webp": {
+   "w": 1052,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0431-1.webp": {
+   "w": 1024,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0433-1.webp": {
+   "w": 1046,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0434-1.webp": {
+   "w": 1026,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0435-1.webp": {
+   "w": 1046,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0436-1.webp": {
+   "w": 1046,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0437-1.webp": {
+   "w": 1064,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0438-1.webp": {
+   "w": 1016,
+   "h": 1200,
+   "tone": "light"
+  },
+  "stud-earrings-white-gold-0439-1.webp": {
+   "w": 1016,
+   "h": 1200,
+   "tone": "light"
+  },
+  "tennis-anklet-0003-1.webp": {
+   "w": 1060,
+   "h": 1116,
+   "tone": "dark"
+  },
+  "tennis-anklet-0003-2.webp": {
+   "w": 1068,
+   "h": 1116,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0001-1.webp": {
+   "w": 1200,
+   "h": 974,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0001-2.webp": {
+   "w": 1200,
+   "h": 1048,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0001-3.webp": {
+   "w": 1200,
+   "h": 836,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0001-4.webp": {
+   "w": 1200,
+   "h": 846,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0001-5.webp": {
+   "w": 1200,
+   "h": 924,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0001-6.webp": {
+   "w": 1200,
+   "h": 1040,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0121-1.webp": {
+   "w": 1200,
+   "h": 882,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0121-2-1.webp": {
+   "w": 1200,
+   "h": 1110,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0121-2-2.webp": {
+   "w": 1200,
+   "h": 1122,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0121-2.webp": {
+   "w": 1200,
+   "h": 1166,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0121-3-1.webp": {
+   "w": 1200,
+   "h": 1192,
+   "tone": "light"
+  },
+  "tennis-bracelet-0121-3-2.webp": {
+   "w": 1174,
+   "h": 1200,
+   "tone": "light"
+  },
+  "tennis-bracelet-0121-4-1.webp": {
+   "w": 1200,
+   "h": 1098,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0121-4-2.webp": {
+   "w": 1200,
+   "h": 1154,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0123-1.webp": {
+   "w": 1158,
+   "h": 1200,
+   "tone": "light"
+  },
+  "tennis-bracelet-0123-2.webp": {
+   "w": 1170,
+   "h": 1200,
+   "tone": "light"
+  },
+  "tennis-bracelet-0152-1.webp": {
+   "w": 1200,
+   "h": 898,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0152-2.webp": {
+   "w": 1200,
+   "h": 928,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0152-3.webp": {
+   "w": 1200,
+   "h": 914,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0152-4.webp": {
+   "w": 1200,
+   "h": 952,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0152-5.webp": {
+   "w": 1200,
+   "h": 848,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0152-6.webp": {
+   "w": 1200,
+   "h": 868,
+   "tone": "dark"
+  },
+  "tennis-bracelet-0153-1.webp": {
+   "w": 1200,
+   "h": 452,
+   "tone": "light"
+  },
+  "tennis-bracelet-0153-2.webp": {
+   "w": 1200,
    "h": 460,
    "tone": "light"
   },
-  "wheat-chain-0323-4.webp": {
-   "w": 431,
-   "h": 382,
+  "tennis-bracelet-0153-3.webp": {
+   "w": 1200,
+   "h": 590,
    "tone": "light"
   },
-  "wheat-chain-0323-5.webp": {
-   "w": 439,
+  "tennis-bracelet-0153-4.webp": {
+   "w": 1200,
    "h": 482,
    "tone": "light"
   },
+  "tennis-bracelet-0153-5.webp": {
+   "w": 1200,
+   "h": 576,
+   "tone": "light"
+  },
+  "tennis-bracelet-0153-6.webp": {
+   "w": 1200,
+   "h": 480,
+   "tone": "light"
+  },
+  "tennis-bracelet-0153-7.webp": {
+   "w": 1200,
+   "h": 580,
+   "tone": "light"
+  },
+  "tennis-bracelet-0153-8.webp": {
+   "w": 1200,
+   "h": 512,
+   "tone": "light"
+  },
+  "tennis-bracelet-0215-1.webp": {
+   "w": 1200,
+   "h": 952,
+   "tone": "light"
+  },
+  "tennis-bracelet-0215-2.webp": {
+   "w": 1200,
+   "h": 988,
+   "tone": "light"
+  },
+  "tennis-bracelet-14k-gold-0121-1.webp": {
+   "w": 1200,
+   "h": 1098,
+   "tone": "dark"
+  },
+  "tennis-bracelet-14k-gold-0121-2-1.webp": {
+   "w": 1200,
+   "h": 1068,
+   "tone": "light"
+  },
+  "tennis-bracelet-white-gold-0123-1.webp": {
+   "w": 1168,
+   "h": 1200,
+   "tone": "light"
+  },
+  "tennis-bracelet-white-gold-0123-2-1.webp": {
+   "w": 1152,
+   "h": 1200,
+   "tone": "light"
+  },
+  "tennis-bracelet-white-gold-0123-3-1.webp": {
+   "w": 1180,
+   "h": 1200,
+   "tone": "light"
+  },
+  "tennis-bracelet-white-gold-0215-1.webp": {
+   "w": 1200,
+   "h": 966,
+   "tone": "light"
+  },
+  "tennis-bracelet-white-gold-0215-2-1.webp": {
+   "w": 1200,
+   "h": 994,
+   "tone": "light"
+  },
+  "tennis-bracelet-white-gold-0215-3-1.webp": {
+   "w": 1200,
+   "h": 990,
+   "tone": "light"
+  },
+  "tennis-necklace-0001-1.webp": {
+   "w": 1200,
+   "h": 1014,
+   "tone": "dark"
+  },
+  "tennis-necklace-0001-2.webp": {
+   "w": 1200,
+   "h": 1016,
+   "tone": "dark"
+  },
+  "tennis-necklace-0001-3.webp": {
+   "w": 1200,
+   "h": 1008,
+   "tone": "dark"
+  },
+  "tennis-necklace-0001-4.webp": {
+   "w": 1200,
+   "h": 1064,
+   "tone": "dark"
+  },
+  "tennis-necklace-0001-5.webp": {
+   "w": 1200,
+   "h": 1098,
+   "tone": "dark"
+  },
+  "tennis-necklace-0001-6.webp": {
+   "w": 1200,
+   "h": 1088,
+   "tone": "dark"
+  },
+  "tennis-necklace-0153-1.webp": {
+   "w": 1200,
+   "h": 1138,
+   "tone": "light"
+  },
+  "tennis-necklace-0153-2.webp": {
+   "w": 1200,
+   "h": 1172,
+   "tone": "light"
+  },
+  "tennis-necklace-0153-3.webp": {
+   "w": 1200,
+   "h": 1140,
+   "tone": "light"
+  },
+  "tennis-necklace-0153-4.webp": {
+   "w": 1004,
+   "h": 1200,
+   "tone": "light"
+  },
+  "tennis-necklace-0153-5.webp": {
+   "w": 1038,
+   "h": 1200,
+   "tone": "light"
+  },
+  "twist-heart-earrings-0294-1.webp": {
+   "w": 1200,
+   "h": 1068,
+   "tone": "light"
+  },
+  "twist-heart-earrings-0294-2.webp": {
+   "w": 1190,
+   "h": 1200,
+   "tone": "light"
+  },
+  "twist-texture-princess-cut-cz-stone-ear-stud-14k-gold-0035-1.webp": {
+   "w": 1200,
+   "h": 796,
+   "tone": "dark"
+  },
+  "two-tones-crucifix-cross-pendant-two-tone-0062-1.webp": {
+   "w": 1024,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "two-tones-crucifix-cross-pendant-two-tone-0063-1.webp": {
+   "w": 1018,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "viking-arrow-pendant-necklace-silver-0274-1.webp": {
+   "w": 538,
+   "h": 1200,
+   "tone": "light"
+  },
+  "vvs1-moissanite-earrings-white-gold-0059-1.webp": {
+   "w": 1200,
+   "h": 992,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0063-1.webp": {
+   "w": 1068,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0064-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0065-1.webp": {
+   "w": 1088,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0066-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0067-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0068-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0069-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0070-1.webp": {
+   "w": 1088,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0071-1.webp": {
+   "w": 1086,
+   "h": 1200,
+   "tone": "dark"
+  },
+  "vvs1-moissanite-ring-white-gold-0072-1.webp": {
+   "w": 1200,
+   "h": 1139,
+   "tone": "dark"
+  },
+  "wheat-chain-0323-1.webp": {
+   "w": 1091,
+   "h": 1200,
+   "tone": "light"
+  },
+  "wheat-chain-0323-2.webp": {
+   "w": 1048,
+   "h": 1200,
+   "tone": "light"
+  },
+  "wheat-chain-0323-3.webp": {
+   "w": 1109,
+   "h": 1200,
+   "tone": "light"
+  },
+  "wheat-chain-0323-4.webp": {
+   "w": 1200,
+   "h": 1064,
+   "tone": "light"
+  },
+  "wheat-chain-0323-5.webp": {
+   "w": 1093,
+   "h": 1200,
+   "tone": "light"
+  },
   "wheat-chain-0323-6.webp": {
-   "w": 434,
-   "h": 469,
+   "w": 1110,
+   "h": 1200,
    "tone": "light"
   },
   "white-cz-stone-black-onyx-earring-14k-gold-0128-1.webp": {
-   "w": 877,
-   "h": 473,
+   "w": 1200,
+   "h": 648,
    "tone": "dark"
   }
  },
